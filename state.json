@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.ign.com/articles/nintendo-announces-switch-2-price-rise-in-light-of-changes-in-market-conditions-issues-apology",
-    "https://www.eurogamer.net/ps6-release-plans-sony-business-model",
-    "https://www.rockpapershotgun.com/leon-must-die-forever-screams-resident-evil-requiems-new-endgame-battle-rush-mode-out-now-for-free",
-    "https://www.eurogamer.net/resident-evil-requiem-leon-must-die-forver-game-mode",
     "https://gamerant.com/best-games-parents-emotional-stories/",
     "https://www.ign.com/articles/path-of-exile-2-reveals-return-of-the-ancients-the-final-major-update-before-10-launch-later-in-2026",
     "https://www.rockpapershotgun.com/your-infidelity-will-no-longer-be-broadcasted-to-everyone-as-it-happens-declares-crusader-kings-3s-latest-patch-unless-you-made-a-baby-at-a-certain-time",
@@ -4999,13 +4995,13 @@
     "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
     "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
     "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4",
-    "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027"
+    "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+    "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+    "https://www.gematsu.com/2026/11/card-based-hacking-adventure-game-hack-95-to-be-published-by-pqube",
+    "https://www.purexbox.com/news/2026/11/witcher-3-remastered-gets-its-next-update-on-xbox-and-pc-full-patch-notes-revealed",
+    "https://www.purexbox.com/news/2026/11/10plus-xbox-games-are-releasing-today-including-a-dangerous-twist-on-mario-party-november-26"
   ],
   "seen_titles": [
-    "nintendo announces switch 2 price rise 'in light of changes in market conditions,' issues apology",
-    "sony hasn't decided on ps6 release date or price yet, and may even \"change business models\" in response to the memory crisis",
-    "\"leon must die forever\" screams resident evil requiem's new endgame battle rush mode, out now for free",
-    "resident evil requiem's new game mode is here, free to download, and it looks like bloody chaos",
     "games that hit harder once you become a parent",
     "path of exile 2 reveals return of the ancients, the final major update before 1.0 launch later in 2026",
     "\"your infidelity will no longer be broadcasted to everyone as it happens\" declares crusader kings 3's latest patch, unless you made a baby at a certain time",
@@ -10001,13 +9997,13 @@
     "subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
     "fortnite officially teases its biggest live event yet with surprise guest",
     "these 40+ games are coming to xbox next week (november 30 - december 4)",
-    "the eminence in shadow: phantom echoes launches may 13, 2027"
+    "the eminence in shadow: phantom echoes launches may 13, 2027",
+    "the eminence in shadow: phantom echoes brings anime roguelite action to switch 2 in 2027",
+    "card-based hacking adventure game hack ’95 to be published by pqube",
+    "witcher 3 remastered gets its next update on xbox & pc, full patch notes revealed",
+    "10+ xbox games are releasing today, including a dangerous twist on mario party (november 26)"
   ],
   "seen_story_keys": [
-    "9c0aa9ddfb0821956d9eef2875cd4c2b14464b03",
-    "d52af2298c9f34d1b277a93e5bb939ce4c1ad0bb",
-    "fe7388e5e677bfa1302984bd09ea4048c94816de",
-    "888abb0d88c1d9c5da5f161dd2b7eecf3eb3ff45",
     "6fc196aa2fb83cf6bd66d04c1d2284432eb4a711",
     "e6d5ca04a197d858fc1dee928374ed20029575e1",
     "01351ebdf89cc20a13d374f9406ee9405060f02e",
@@ -15003,6 +14999,10 @@
     "c6382f8f89550ff31b206e30433349e3f2a076ad",
     "059e1fb10d6df2a748fa876c4696c2fb3e805180",
     "c6692ac887986d7b4d064b18a91c6e440f6a4735",
-    "7baa246ea9474c0ef8e31fd32ed2661fa99ace5e"
+    "7baa246ea9474c0ef8e31fd32ed2661fa99ace5e",
+    "f37cd8c77db9d323b3558c83d6107f6d02237fb0",
+    "790f259d69ead15c1c4e4659571742d24add4fb7",
+    "724333a8756eb4cca6db965c32c17ed01cd050dd",
+    "f6af573920a7825c9788c61c2cacf37fbd38bf97"
   ]
 }
