@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.nintendolife.com/news/2026/05/dragon-quest-and-three-other-titles-inducted-into-video-game-hall-of-fame",
-    "https://www.ign.com/articles/new-leon-mode-released-for-resident-evil-requiem-rather-than-the-mercenaries-offering-that-fans-were-expecting",
-    "https://www.nintendolife.com/news/2026/05/nintendo-reconfirms-release-windows-for-major-upcoming-switch-2-games",
-    "https://www.gamesindustry.biz/nintendo-hikes-switch-2-prices-revises-console-costs-in-japan-us-canada-and-europe",
     "https://www.ign.com/articles/nintendo-announces-switch-2-price-rise-in-light-of-changes-in-market-conditions-issues-apology",
     "https://www.eurogamer.net/ps6-release-plans-sony-business-model",
     "https://www.rockpapershotgun.com/leon-must-die-forever-screams-resident-evil-requiems-new-endgame-battle-rush-mode-out-now-for-free",
@@ -4999,13 +4995,13 @@
     "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
     "https://www.ign.com/articles/shrek-5-teaser-reveals-first-look-at-updated-designs-for-dragon-and-more-classic-characters",
     "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-    "https://www.polygon.com/gta-6-rockstar-questioning-launch/"
+    "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
+    "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+    "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+    "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4",
+    "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027"
   ],
   "seen_titles": [
-    "dragon quest and three other titles inducted into video game hall of fame",
-    "new leon mode released for resident evil requiem, rather than the mercenaries offering that fans were expecting",
-    "nintendo reconfirms release windows for major upcoming switch 2 games",
-    "nintendo hikes switch 2 prices, revises console costs in japan, us, canada, and europe",
     "nintendo announces switch 2 price rise 'in light of changes in market conditions,' issues apology",
     "sony hasn't decided on ps6 release date or price yet, and may even \"change business models\" in response to the memory crisis",
     "\"leon must die forever\" screams resident evil requiem's new endgame battle rush mode, out now for free",
@@ -10001,13 +9997,13 @@
     "warframe is ready to welcome you to its second solar system, as its big free tau update gets an early december release date",
     "shrek 5 teaser reveals first look at updated designs for dragon and more classic characters",
     "the botanist and the translator is a planet-wide plant mystery puzzle game published by team cherry and made by hollow knight: silksong's own hornet",
-    "gta 6's long development cycle even made rockstar question if it would ever launch"
+    "gta 6's long development cycle even made rockstar question if it would ever launch",
+    "subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+    "fortnite officially teases its biggest live event yet with surprise guest",
+    "these 40+ games are coming to xbox next week (november 30 - december 4)",
+    "the eminence in shadow: phantom echoes launches may 13, 2027"
   ],
   "seen_story_keys": [
-    "7ea446ea4cbc09d057345ef0baaba8524f5ab99b",
-    "4fb5be5274dc332e2f8dade0f0f2dcf3859be9bc",
-    "1c9c12b36b3698a67ae4ed6f7b9d64e12c9ab248",
-    "f9f955e72e932e65561b60d583ce7972ce9c459a",
     "9c0aa9ddfb0821956d9eef2875cd4c2b14464b03",
     "d52af2298c9f34d1b277a93e5bb939ce4c1ad0bb",
     "fe7388e5e677bfa1302984bd09ea4048c94816de",
@@ -15003,6 +14999,10 @@
     "100735b5c647442289abadbc90355ea6ac566b8f",
     "be47522f58ecdee2baa50b38937b9c9d677ef243",
     "fe06229a02dbaadc9914a4260e2e0b4aea3d2fb1",
-    "14e3a7a43798b2f4cd1ca6115c05c6b5409a1fe1"
+    "14e3a7a43798b2f4cd1ca6115c05c6b5409a1fe1",
+    "c6382f8f89550ff31b206e30433349e3f2a076ad",
+    "059e1fb10d6df2a748fa876c4696c2fb3e805180",
+    "c6692ac887986d7b4d064b18a91c6e440f6a4735",
+    "7baa246ea9474c0ef8e31fd32ed2661fa99ace5e"
   ]
 }
