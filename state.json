@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.purexbox.com/features/talking-point-amidst-ps6-uncertainty-do-you-think-xbox-has-project-helix-all-figured-out",
-    "https://gamerant.com/helldivers-2-arrowhead-game-studios-player-feedback/",
-    "https://www.ign.com/articles/crimson-deserts-next-major-patch-adds-a-much-requested-feature-that-will-help-players-max-out-their-gear",
-    "https://www.nintendolife.com/features/talking-point-will-you-be-getting-a-switch-2-before-the-price-goes-up",
     "https://www.pcgamer.com/hardware/gaming-mice/elo-shapes-reveals-a-speedy-gaming-mouse-from-a-fresh-new-brand-that-weighs-even-less-than-the-competition/",
     "https://www.gamesindustry.biz/indie-games-have-built-a-thriving-economy-in-territory-traditional-publishers-abandoned-or-ignored-opinion",
     "https://www.gematsu.com/2026/05/cygames-trademarks-lost-order-nine-years-after-end-of-closed-beta-test",
@@ -4999,13 +4995,13 @@
     "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
     "https://gamerant.com/sunrise-on-the-reapings-rt-critics-fans-divide/",
     "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027",
-    "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab"
+    "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
+    "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
+    "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
+    "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
+    "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027"
   ],
   "seen_titles": [
-    "talking point: amidst ps6 uncertainty, do you think xbox has project helix all figured out?",
-    "helldivers 2 studio addresses future plans and player feedback",
-    "crimson desert's next major patch adds a much requested feature that will help players max out their gear",
-    "talking point: will you be getting a switch 2 before the price goes up?",
     "elo shapes reveals a speedy gaming mouse from a fresh new brand that weighs even less than the competition",
     "indie games have built a thriving economy in territory traditional publishers abandoned or ignored | opinion",
     "cygames trademarks lost order, nine years after end of closed beta test",
@@ -10001,13 +9997,13 @@
     "red dead redemption 2 reaches new steam player peak as rockstar fans await gta 6 pc port",
     "sunrise on the reaping's rt scores reveal a divide between critics and fans",
     "seasons of books and keys launches january 28, 2027",
-    "fatal fury: city of the wolves announces tekken collab"
+    "fatal fury: city of the wolves announces tekken collab",
+    "gta 6 officially gets first major patch to fix game’s biggest bug",
+    "fortnite infinite officially announced with massive changes teased",
+    "jurassic world evolution 3 dlc ‘sanctuary expansion’ announced",
+    "fatal fury's unprecedented ps5 support continues in 2027"
   ],
   "seen_story_keys": [
-    "4652072f59caf082f6c4d880138b91f5d6e1932a",
-    "53f06be1bc5119301564977dd28218c8690dc131",
-    "9a120195d85447a1dc92c34752d9e53820978ff0",
-    "6ad46a36421fe0ec1c38b222e1adf026b4771150",
     "39ab4a5b8d2328e34590e16b132dac60ced594c8",
     "1a276fb6b26e3e9f874036b5f26fc3b8acb1e302",
     "ed1d754eabbed8b6b06a4d96d3aa3d02d2150527",
@@ -15003,6 +14999,10 @@
     "cbf4afc3a164403ec5ba4125db46de41e195f172",
     "4b10d6e2ddfaf27ea166aa7b6621283e1177e230",
     "5e58a4d70aaa1e14d50ec6af73cc150b6a524018",
-    "06d2b8583b4c4ed6b33ac6cc6af491639badb59e"
+    "06d2b8583b4c4ed6b33ac6cc6af491639badb59e",
+    "fc76d3e371b2b2383855dc8f2b565ed221faf43e",
+    "6eeda7b118598396b54933a040cf1968ef42f73a",
+    "b5274f1e5b70ec9d401c0e0007afeb859a0ce7ff",
+    "5b304213fb5ab9a4f416d7dfe5ec60405a5b064e"
   ]
 }
