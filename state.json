@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pcgamer.com/hardware/gaming-mice/elo-shapes-reveals-a-speedy-gaming-mouse-from-a-fresh-new-brand-that-weighs-even-less-than-the-competition/",
-    "https://www.gamesindustry.biz/indie-games-have-built-a-thriving-economy-in-territory-traditional-publishers-abandoned-or-ignored-opinion",
-    "https://www.gematsu.com/2026/05/cygames-trademarks-lost-order-nine-years-after-end-of-closed-beta-test",
-    "https://gamerant.com/insomniac-games-wolverine-release-date/",
     "https://gamerant.com/super-mario-zelda-retires-nintendo-takashi-tezuka/",
     "https://www.rockpapershotgun.com/a-handful-of-bottlenecks-remain-for-morrowind-remake-mod-skywind-but-its-still-progressing-steadily-towards-release",
     "https://www.pushsquare.com/news/2026/05/ps5-will-soon-be-cheaper-than-switch-2-in-japan-but-is-it-going-to-make-any-difference",
@@ -4999,13 +4995,13 @@
     "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed/",
     "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
     "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
-    "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027"
+    "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027",
+    "https://www.nintendolife.com/news/2026/12/octopath-traveler-0-free-update-launches-this-week-adds-new-residents-and-secret-boss",
+    "https://www.gematsu.com/2026/11/japanese-variety-show-style-physics-puzzle-game-pururun-pose-show-announced-for-pc",
+    "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
+    "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8"
   ],
   "seen_titles": [
-    "elo shapes reveals a speedy gaming mouse from a fresh new brand that weighs even less than the competition",
-    "indie games have built a thriving economy in territory traditional publishers abandoned or ignored | opinion",
-    "cygames trademarks lost order, nine years after end of closed beta test",
-    "insomniac games gives encouraging update on wolverine",
     "super mario and zelda designer retires from nintendo",
     "\"a handful of bottlenecks\" remain for morrowind remake mod skywind, but it's still progressing steadily towards release",
     "ps5 will soon be cheaper than switch 2 in japan, but is it going to make any difference?",
@@ -10001,13 +9997,13 @@
     "gta 6 officially gets first major patch to fix game’s biggest bug",
     "fortnite infinite officially announced with massive changes teased",
     "jurassic world evolution 3 dlc ‘sanctuary expansion’ announced",
-    "fatal fury's unprecedented ps5 support continues in 2027"
+    "fatal fury's unprecedented ps5 support continues in 2027",
+    "octopath traveler 0 free update launches this week, adds new residents and secret boss",
+    "japanese variety-show-style physics puzzle game pururun pose show announced for pc",
+    "blizzard announces holly longdale to lead new development team, teasing world of warcraft expanding universe",
+    "something is wrong with the library launches december 8"
   ],
   "seen_story_keys": [
-    "39ab4a5b8d2328e34590e16b132dac60ced594c8",
-    "1a276fb6b26e3e9f874036b5f26fc3b8acb1e302",
-    "ed1d754eabbed8b6b06a4d96d3aa3d02d2150527",
-    "69bdf57f72091dbb67b78e59741120a7c1675b1f",
     "f342e19a33942f1813477731f4230b76b8646181",
     "db6923345802e4f681c98f36abcb9931dff4881b",
     "a78b0c5ebb4c98e703692bf21f1eb27125640bc3",
@@ -15003,6 +14999,10 @@
     "fc76d3e371b2b2383855dc8f2b565ed221faf43e",
     "6eeda7b118598396b54933a040cf1968ef42f73a",
     "b5274f1e5b70ec9d401c0e0007afeb859a0ce7ff",
-    "5b304213fb5ab9a4f416d7dfe5ec60405a5b064e"
+    "5b304213fb5ab9a4f416d7dfe5ec60405a5b064e",
+    "203c6a61debdc0b03707bc8d207a20a670ca8cf7",
+    "3f95d52345fd5c5e272390c44e00093aa3b7e61c",
+    "21d8f736d62376abb82f56ceaa845b3995ac836a",
+    "e3103fcac78e4c86410697001952f9a1735ed5d0"
   ]
 }
