@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/super-mario-zelda-retires-nintendo-takashi-tezuka/",
-    "https://www.rockpapershotgun.com/a-handful-of-bottlenecks-remain-for-morrowind-remake-mod-skywind-but-its-still-progressing-steadily-towards-release",
-    "https://www.pushsquare.com/news/2026/05/ps5-will-soon-be-cheaper-than-switch-2-in-japan-but-is-it-going-to-make-any-difference",
-    "https://www.ign.com/articles/slay-the-spire-2-patch-rips-act-3-boss-doormaker-out-the-game-developer-explains-decision",
     "https://gamerant.com/starfield-ps5-update-crashing/",
     "https://www.pushsquare.com/news/2026/05/forza-horizon-6s-launch-trailer-doesnt-make-the-wait-for-ps5-release-any-easier",
     "https://www.polygon.com/sony-playstation-ps5-ps6-earnings-ai-tech-digital-downloads/",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/octopath-traveler-0-free-update-launches-this-week-adds-new-residents-and-secret-boss",
     "https://www.gematsu.com/2026/11/japanese-variety-show-style-physics-puzzle-game-pururun-pose-show-announced-for-pc",
     "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
-    "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8"
+    "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8",
+    "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
+    "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+    "https://www.pushsquare.com/news/2026/12/where-winds-meets-free-xmas-day-ps5-update-looks-unfathomably-huge",
+    "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december"
   ],
   "seen_titles": [
-    "super mario and zelda designer retires from nintendo",
-    "\"a handful of bottlenecks\" remain for morrowind remake mod skywind, but it's still progressing steadily towards release",
-    "ps5 will soon be cheaper than switch 2 in japan, but is it going to make any difference?",
-    "slay the spire 2 patch rips act 3 boss doormaker out the game, developer explains decision",
     "starfield getting important ps5 update next week",
     "forza horizon 6's launch trailer doesn't make the wait for ps5 release any easier",
     "4 big things we just learned about the future of sony's playstation",
@@ -10001,13 +9997,13 @@
     "octopath traveler 0 free update launches this week, adds new residents and secret boss",
     "japanese variety-show-style physics puzzle game pururun pose show announced for pc",
     "blizzard announces holly longdale to lead new development team, teasing world of warcraft expanding universe",
-    "something is wrong with the library launches december 8"
+    "something is wrong with the library launches december 8",
+    "gta 6 graphics 'downgrade' put to the test after patch",
+    "police department reports drop in crime-related calls following gta 6 release",
+    "where winds meet's free xmas day ps5 update looks unfathomably huge",
+    "game pass adds there are no ghosts at the grand, schedule i, doki doki literature club plus!, and more in early to mid december"
   ],
   "seen_story_keys": [
-    "f342e19a33942f1813477731f4230b76b8646181",
-    "db6923345802e4f681c98f36abcb9931dff4881b",
-    "a78b0c5ebb4c98e703692bf21f1eb27125640bc3",
-    "6d331955224bec9c082121a1b8e26b63527c38ae",
     "a72e0df007b567d10508184e0eaacdc04925017f",
     "8f3d19dc3b41224fa251c2ecbc3e1124abda387c",
     "d23f1e918a440f6fc7c8fd35f710f79853453f5d",
@@ -15003,6 +14999,10 @@
     "203c6a61debdc0b03707bc8d207a20a670ca8cf7",
     "3f95d52345fd5c5e272390c44e00093aa3b7e61c",
     "21d8f736d62376abb82f56ceaa845b3995ac836a",
-    "e3103fcac78e4c86410697001952f9a1735ed5d0"
+    "e3103fcac78e4c86410697001952f9a1735ed5d0",
+    "cc524f8158c5d72a76e71e9da3775773d323d304",
+    "ff24e37470cfadb09f25b7e9ed28386f8405ac36",
+    "2ef7ed139051ca75f2ed2feb58f2a1dd14e5e17b",
+    "b2857e4ffadfdd7f80c31ff4ddff58d2067c817f"
   ]
 }
