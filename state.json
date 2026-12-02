@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/starfield-ps5-update-crashing/",
-    "https://www.pushsquare.com/news/2026/05/forza-horizon-6s-launch-trailer-doesnt-make-the-wait-for-ps5-release-any-easier",
-    "https://www.polygon.com/sony-playstation-ps5-ps6-earnings-ai-tech-digital-downloads/",
-    "https://www.pcgamer.com/games/discord-is-partially-down-many-users-are-unable-to-start-their-sessions-at-this-time/",
     "https://gamerant.com/pentagon-ufo-files-pursue-arg-video-game/",
     "https://www.pushsquare.com/news/2026/05/third-patch-for-starfield-ps5-crashing-issues-coming-next-week",
     "https://www.purexbox.com/news/2026/05/mina-the-hollower-promises-one-of-the-greatest-top-down-adventures-ever-on-xbox-this-month",
@@ -4999,13 +4995,13 @@
     "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
     "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
     "https://www.pushsquare.com/news/2026/12/where-winds-meets-free-xmas-day-ps5-update-looks-unfathomably-huge",
-    "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december"
+    "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december",
+    "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+    "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
+    "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
+    "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements"
   ],
   "seen_titles": [
-    "starfield getting important ps5 update next week",
-    "forza horizon 6's launch trailer doesn't make the wait for ps5 release any easier",
-    "4 big things we just learned about the future of sony's playstation",
-    "update: discord says it's 'seeing significant recovery' after a partial outage",
     "pentagon ufo files pursue program looks like a video game arg",
     "third patch for starfield ps5 crashing issues coming next week",
     "mina the hollower promises 'one of the greatest top-down adventures ever' on xbox this month",
@@ -10001,13 +9997,13 @@
     "gta 6 graphics 'downgrade' put to the test after patch",
     "police department reports drop in crime-related calls following gta 6 release",
     "where winds meet's free xmas day ps5 update looks unfathomably huge",
-    "game pass adds there are no ghosts at the grand, schedule i, doki doki literature club plus!, and more in early to mid december"
+    "game pass adds there are no ghosts at the grand, schedule i, doki doki literature club plus!, and more in early to mid december",
+    "despite rockstar's code-in-a-box strategy, gta 6 is the us' best-selling physical game launch since the legend of zelda: tears of the kingdom",
+    "the cozy game launches in december are sparse but there are several dlcs for games i already love",
+    "xbox announces developer updates for performance, shipping, and testing",
+    "microsoft's latest developer update makes changes to xbox achievements"
   ],
   "seen_story_keys": [
-    "a72e0df007b567d10508184e0eaacdc04925017f",
-    "8f3d19dc3b41224fa251c2ecbc3e1124abda387c",
-    "d23f1e918a440f6fc7c8fd35f710f79853453f5d",
-    "aa2056b7520ae6bb312993db2b9952315c6394ab",
     "7c8470714dba3db522f2b32b2c71191b9c03dbc4",
     "eeb1025917378f6da93db8f8cc9e0a7aa9b752da",
     "abb567750d470d91f0210edc9d367da54732d76c",
@@ -15003,6 +14999,10 @@
     "cc524f8158c5d72a76e71e9da3775773d323d304",
     "ff24e37470cfadb09f25b7e9ed28386f8405ac36",
     "2ef7ed139051ca75f2ed2feb58f2a1dd14e5e17b",
-    "b2857e4ffadfdd7f80c31ff4ddff58d2067c817f"
+    "b2857e4ffadfdd7f80c31ff4ddff58d2067c817f",
+    "1c556253146f9b9498bb4f4a8d16f8872964cbf6",
+    "34d510a50cee67f08fc962e84c053a6c4eaab807",
+    "4ce493ab80a238898210c9b72de623de3577444d",
+    "0e280a3e01ce360e5cca951336a7dd6ec243ff8c"
   ]
 }
