@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/pentagon-ufo-files-pursue-arg-video-game/",
-    "https://www.pushsquare.com/news/2026/05/third-patch-for-starfield-ps5-crashing-issues-coming-next-week",
-    "https://www.purexbox.com/news/2026/05/mina-the-hollower-promises-one-of-the-greatest-top-down-adventures-ever-on-xbox-this-month",
-    "https://www.pcgamer.com/gaming-industry/2k-games-confirms-layoffs-at-project-ethos-shooter-studio-and-hints-at-new-design-direction-its-become-clear-that-changes-need-to-be-made/",
     "https://www.pushsquare.com/news/2026/05/playstations-ai-push-raises-a-bigger-question-where-do-you-draw-the-line",
     "https://www.gamespot.com/articles/legendary-mario-and-zelda-director-is-retiring-from-nintendo-after-40-years/1100-6539864/?ftag=CAD-01-10abi2f",
     "https://www.pcgamer.com/games/action/i-love-that-crimson-deserts-latest-updates-have-effectively-transformed-it-into-a-birdwatching-simulator/",
@@ -4999,13 +4995,13 @@
     "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
     "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
     "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
-    "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements"
+    "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
+    "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
+    "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
+    "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
+    "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/"
   ],
   "seen_titles": [
-    "pentagon ufo files pursue program looks like a video game arg",
-    "third patch for starfield ps5 crashing issues coming next week",
-    "mina the hollower promises 'one of the greatest top-down adventures ever' on xbox this month",
-    "2k games confirms layoffs at project ethos shooter studio and hints at new design direction: 'it's become clear that changes need to be made'",
     "playstation's ai push raises a bigger question: where do you draw the line?",
     "legendary mario and zelda director is retiring from nintendo after 40 years",
     "'pearl abyss created 5,000,000 amateur ornithologists with one update': crimson desert's latest patches have effectively transformed it into a birdwatching simulator",
@@ -10001,13 +9997,13 @@
     "despite rockstar's code-in-a-box strategy, gta 6 is the us' best-selling physical game launch since the legend of zelda: tears of the kingdom",
     "the cozy game launches in december are sparse but there are several dlcs for games i already love",
     "xbox announces developer updates for performance, shipping, and testing",
-    "microsoft's latest developer update makes changes to xbox achievements"
+    "microsoft's latest developer update makes changes to xbox achievements",
+    "maximum thunderness launches january 12, 2027",
+    "this new pve survival game is basically like valheim if you were six inches tall, and you can try it for free now",
+    "it's worms versus birds in pecking order, an asymmetric multiplayer game that puts a big twist in the food chain",
+    "take on horrifying undead monsters with musket and saber in napoleonic extraction rpg hunger, out now in early access"
   ],
   "seen_story_keys": [
-    "7c8470714dba3db522f2b32b2c71191b9c03dbc4",
-    "eeb1025917378f6da93db8f8cc9e0a7aa9b752da",
-    "abb567750d470d91f0210edc9d367da54732d76c",
-    "063e5e07dc05cdca9738d359ceea3f1a57d8d7fe",
     "f534a34d8d263ed095d68369e2c26a2ac28f0abf",
     "66181fef29668a1b82b837c92f29d430b3317301",
     "73274982c8f6969ba2ce016be6c159f3f28368f4",
@@ -15003,6 +14999,10 @@
     "1c556253146f9b9498bb4f4a8d16f8872964cbf6",
     "34d510a50cee67f08fc962e84c053a6c4eaab807",
     "4ce493ab80a238898210c9b72de623de3577444d",
-    "0e280a3e01ce360e5cca951336a7dd6ec243ff8c"
+    "0e280a3e01ce360e5cca951336a7dd6ec243ff8c",
+    "df18b9c32e98f976c8131f3b52f2dce9b5f71af5",
+    "52993b59da9b3e05ff3d9bb2d6873c6b369e4601",
+    "d309ee3844d3206507a459dec5d7a2ef6b0217c4",
+    "45db2db7b9b7c4400625297805dbb069c1a3cce9"
   ]
 }
