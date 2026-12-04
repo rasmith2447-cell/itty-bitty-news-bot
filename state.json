@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pushsquare.com/news/2026/05/playstations-ai-push-raises-a-bigger-question-where-do-you-draw-the-line",
-    "https://www.gamespot.com/articles/legendary-mario-and-zelda-director-is-retiring-from-nintendo-after-40-years/1100-6539864/?ftag=CAD-01-10abi2f",
-    "https://www.pcgamer.com/games/action/i-love-that-crimson-deserts-latest-updates-have-effectively-transformed-it-into-a-birdwatching-simulator/",
-    "https://www.purexbox.com/news/2026/05/game-pass-platformer-replaced-sees-progression-and-chapter-select-fixes-in-new-xbox-update",
     "https://www.gamesindustry.biz/im-not-going-to-fight-the-chinese-communist-party-why-eve-online-firm-ccp-games-rebranded-to-fenris-creations",
     "https://www.polygon.com/resident-evil-requiem-dlc-leon-must-die-forever-out-now/",
     "https://www.rockpapershotgun.com/path-of-exile-2s-10-release-might-slip-beyond-2026-but-at-least-were-getting-a-crafting-system-that-summons-skeletons-to-beat-you-up-when-you-use-it",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
     "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
     "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
-    "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/"
+    "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
+    "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
+    "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+    "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
+    "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc"
   ],
   "seen_titles": [
-    "playstation's ai push raises a bigger question: where do you draw the line?",
-    "legendary mario and zelda director is retiring from nintendo after 40 years",
-    "'pearl abyss created 5,000,000 amateur ornithologists with one update': crimson desert's latest patches have effectively transformed it into a birdwatching simulator",
-    "game pass platformer replaced sees progression & chapter select fixes in new xbox update",
     "\"i'm not going to fight the chinese communist party\" – why eve online firm ccp games rebranded to fenris creations",
     "resident evil requiem free dlc leon must die forever is out now",
     "path of exile 2's 1.0 release might slip beyond 2026, but at least we're getting a crafting system that summons skeletons to beat you up when you use it",
@@ -10001,13 +9997,13 @@
     "maximum thunderness launches january 12, 2027",
     "this new pve survival game is basically like valheim if you were six inches tall, and you can try it for free now",
     "it's worms versus birds in pecking order, an asymmetric multiplayer game that puts a big twist in the food chain",
-    "take on horrifying undead monsters with musket and saber in napoleonic extraction rpg hunger, out now in early access"
+    "take on horrifying undead monsters with musket and saber in napoleonic extraction rpg hunger, out now in early access",
+    "dispatch season 2 now official, in the early stages of development",
+    "baldur's gate 3 dev says there are so many choices in its new game, divinity, it makes the 2023 rpg seem \"linear\" by comparison",
+    "new octopath traveler 0 update adds new residents & more, here are the full patch notes",
+    "dispatch season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story"
   ],
   "seen_story_keys": [
-    "f534a34d8d263ed095d68369e2c26a2ac28f0abf",
-    "66181fef29668a1b82b837c92f29d430b3317301",
-    "73274982c8f6969ba2ce016be6c159f3f28368f4",
-    "0565444148048904a870b1392df3af895018d2ff",
     "d425b0fa663aab594b4219dcf684efc756e022be",
     "bfca5a10c9994eb5273505a5ffd8d67b85fc18b3",
     "ad29d9fa806b416b1c92b9958ec372d4b7a68a9c",
@@ -15003,6 +14999,10 @@
     "df18b9c32e98f976c8131f3b52f2dce9b5f71af5",
     "52993b59da9b3e05ff3d9bb2d6873c6b369e4601",
     "d309ee3844d3206507a459dec5d7a2ef6b0217c4",
-    "45db2db7b9b7c4400625297805dbb069c1a3cce9"
+    "45db2db7b9b7c4400625297805dbb069c1a3cce9",
+    "07fea04cf60cd8009b875c21e0fa8e0a56bd9036",
+    "98ccb7819bfa1a7c17e18d03493f717f42c2c8e8",
+    "adb3e680ddbd712a670ab334ccd44815a2fbb5fe",
+    "2b73a59e6c67dda6a3cff65f90755158b165a7dd"
   ]
 }
