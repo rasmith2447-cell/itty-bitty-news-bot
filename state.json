@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gamesindustry.biz/im-not-going-to-fight-the-chinese-communist-party-why-eve-online-firm-ccp-games-rebranded-to-fenris-creations",
-    "https://www.polygon.com/resident-evil-requiem-dlc-leon-must-die-forever-out-now/",
-    "https://www.rockpapershotgun.com/path-of-exile-2s-10-release-might-slip-beyond-2026-but-at-least-were-getting-a-crafting-system-that-summons-skeletons-to-beat-you-up-when-you-use-it",
-    "https://www.eurogamer.net/sony-bandai-namco-generative-ai-initiative",
     "https://gamerant.com/games-that-course-corrected-before-too-late/",
     "https://gamerant.com/wit-studio-the-one-piece-remake-annecy-film-festival-first-look/",
     "https://www.pcgamer.com/hardware/even-seven-year-old-gpus-will-be-able-to-run-subnautica-2-according-to-its-latest-system-requirements/",
@@ -4999,13 +4995,13 @@
     "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
     "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
     "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
-    "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc"
+    "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+    "https://gamerant.com/nintendo-switch-2-payment-plan-partnership/",
+    "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
+    "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+    "https://www.ign.com/articles/gta-6-pc-release-date"
   ],
   "seen_titles": [
-    "\"i'm not going to fight the chinese communist party\" – why eve online firm ccp games rebranded to fenris creations",
-    "resident evil requiem free dlc leon must die forever is out now",
-    "path of exile 2's 1.0 release might slip beyond 2026, but at least we're getting a crafting system that summons skeletons to beat you up when you use it",
-    "playstation is partnering with bandai namco for a \"collaborative initiative\" focused on generative ai",
     "games that course corrected before it was too late",
     "wit studio's the one piece remake officially announces first look reveal date",
     "even seven-year-old gpus will be able to run subnautica 2, according to its latest system requirements",
@@ -10001,13 +9997,13 @@
     "dispatch season 2 now official, in the early stages of development",
     "baldur's gate 3 dev says there are so many choices in its new game, divinity, it makes the 2023 rpg seem \"linear\" by comparison",
     "new octopath traveler 0 update adds new residents & more, here are the full patch notes",
-    "dispatch season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story"
+    "dispatch season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+    "nintendo announces new partnership for switch 2 payment plan",
+    "denis villeneuve prays dunesday will be a 'celebration of cinema' after dune: part 3's release date was crashed by avengers: doomsday",
+    "north shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century canadian winters",
+    "gta 6 pc release date: everything we know so far"
   ],
   "seen_story_keys": [
-    "d425b0fa663aab594b4219dcf684efc756e022be",
-    "bfca5a10c9994eb5273505a5ffd8d67b85fc18b3",
-    "ad29d9fa806b416b1c92b9958ec372d4b7a68a9c",
-    "cf318db530f55a2e0fe1315e96c1911f2292cf1c",
     "022e3f241a21be61ee0c33fde303eb5ba7e510f9",
     "c1553bcdf2d357ce46003b2e2bf70c84cb2b84f4",
     "7d3405b5dcc1cfe3b3cfa6bf6b4a1230c0db9069",
@@ -15003,6 +14999,10 @@
     "07fea04cf60cd8009b875c21e0fa8e0a56bd9036",
     "98ccb7819bfa1a7c17e18d03493f717f42c2c8e8",
     "adb3e680ddbd712a670ab334ccd44815a2fbb5fe",
-    "2b73a59e6c67dda6a3cff65f90755158b165a7dd"
+    "2b73a59e6c67dda6a3cff65f90755158b165a7dd",
+    "c72b659ccb1962d23022086aff5b6fb1633d4667",
+    "780eec73e39fa14b320dad7acea9671bbb277c01",
+    "b155322fe85aaf54b102442d4d20e0f036ead729",
+    "7c3a2df4c863824b8400c06227ac9d1127add26c"
   ]
 }
