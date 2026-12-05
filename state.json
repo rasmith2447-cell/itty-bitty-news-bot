@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.eurogamer.net/mina-the-hollower-release-date",
-    "https://www.gamesindustry.biz/unity-launches-suite-of-ai-tools-to-help-creators-accelerate-game-development",
-    "https://www.rockpapershotgun.com/like-fleshy-diaper-wearing-cars-infants-in-the-sims-4-have-been-tuned-up-making-them-faster-to-feed-and-change-and-its-easier-to-clean-up-their-poop",
-    "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-9th-may",
     "https://gamerant.com/switch-2-price-increase-most-expensive-nintendo-console-since-nes/",
     "https://www.polygon.com/aliens-fireteam-elite-2-announcement/",
     "https://www.pcgamer.com/games/survival-crafting/abiotic-factor-just-got-another-massive-update-that-adds-better-pets-a-ludicrously-involved-chemistry-system-and-most-importantly-a-mop-for-cleaning-up-all-your-failed-experiments/",
@@ -4999,13 +4995,13 @@
     "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
     "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
     "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
-    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title"
+    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+    "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc",
+    "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
+    "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
+    "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc"
   ],
   "seen_titles": [
-    "pixelated zelda-like mina the hollower lands its \"final\" release date",
-    "unity launches suite of ai tools to help creators accelerate game development",
-    "like fleshy, diaper-wearing cars, infants in the sims 4 have been \"tuned up\", making them faster to feed and change, and it's easier to clean up their poop",
-    "talking point: what are you playing this weekend? (9th may)",
     "the switch 2 is officially the most expensive nintendo console since the nes",
     "before alien: isolation 2, the underrated aliens: fireteam elite is getting a sequel",
     "abiotic factor just got another massive update that adds better pets, a ludicrously involved chemistry system, and most importantly, a mop for cleaning up all your failed experiments",
@@ -10001,13 +9997,13 @@
     "marvel's digital app is officially shutting down in 2026",
     "dispatch season 2 is on the way, adhoc confirm, and you will face the consequences of your actions in season 1",
     "sanitarium enhanced launches december 15 for ps5, xbox series, ps4, and pc, shortly after for switch",
-    "activision acquires methodical games to lead development on next halo title"
+    "activision acquires methodical games to lead development on next halo title",
+    "cozy mermaid adventure game merky bay announced for pc",
+    "everbloom adds ps5, xbox series versions",
+    "kitaria fables 2 launches april 22, 2027",
+    "incremental city builder forager: kingdoms announced for pc"
   ],
   "seen_story_keys": [
-    "d1d4df6a3d9124290fca5b4171236382ea6fb07c",
-    "93762d5f1997086c2da640e46e376feeed1c9c38",
-    "785909b7682d3d78f3b97ef3e64e38c7a1509e65",
-    "9894ccda485c1e416edba96c8b8e1a3f080c0cd2",
     "e75c51a5ae1b647b4610963126cb993aadb78c42",
     "fcaf2ed8646ee3e6a79e1cc037bb37bce002ef22",
     "61f4dde4bb1d5555b105b5f49a5908fbc087c9be",
@@ -15003,6 +14999,10 @@
     "382a5ce74527aaa9540c2391190efe1f0ac621ad",
     "24eab0e173c14f60dd086fd21f324f249bfeec87",
     "99e218a88b8dcce430efc501bbb1e6092c1183c2",
-    "cf899efe3a174768b947b9f4e9e7dd5690124ec4"
+    "cf899efe3a174768b947b9f4e9e7dd5690124ec4",
+    "cdb2902e74fc74439b8f83d71beafcd1bb6b3ad9",
+    "9cc7ddf27892e421dcb33fd5c6e3f85259a6d063",
+    "03dbb3e6e7abb4803c359edf7a6aa84db8e2b683",
+    "a633184ec7aa9c7e003ed963bf81f4eb9157aa40"
   ]
 }
