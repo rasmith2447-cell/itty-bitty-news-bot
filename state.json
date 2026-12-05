@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.videogameschronicle.com/news/nintendos-takashi-tezuka-director-of-classic-mario-and-zelda-games-is-retiring/",
-    "https://www.gematsu.com/2026/05/curse-of-the-crimson-stag-formerly-the-fading-of-nicole-wilson-launches-in-2026",
-    "https://www.gematsu.com/2026/05/nacon-and-cyanide-studio-announce-first-person-puzzle-game-dracula-the-disciple-for-ps5-xbox-series-and-pc",
-    "https://www.eurogamer.net/star-fox-64-remake-fox-mccloud-design",
     "https://www.eurogamer.net/mina-the-hollower-release-date",
     "https://www.gamesindustry.biz/unity-launches-suite-of-ai-tools-to-help-creators-accelerate-game-development",
     "https://www.rockpapershotgun.com/like-fleshy-diaper-wearing-cars-infants-in-the-sims-4-have-been-tuned-up-making-them-faster-to-feed-and-change-and-its-easier-to-clean-up-their-poop",
@@ -4999,13 +4995,13 @@
     "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
     "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
     "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
-    "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+    "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
+    "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+    "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
+    "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title"
   ],
   "seen_titles": [
-    "nintendo’s takashi tezuka, director of classic mario and zelda games, is retiring",
-    "curse of the crimson stag, formerly the fading of nicole wilson, launches in 2026",
-    "nacon and cyanide studio announce first-person puzzle game dracula: the disciple for ps5, xbox series, and pc",
-    "star fox's original artist reckons fox mccloud's design is better in the super mario galaxy movie than it is in the switch 2 game",
     "pixelated zelda-like mina the hollower lands its \"final\" release date",
     "unity launches suite of ai tools to help creators accelerate game development",
     "like fleshy, diaper-wearing cars, infants in the sims 4 have been \"tuned up\", making them faster to feed and change, and it's easier to clean up their poop",
@@ -10001,13 +9997,13 @@
     "new wolverine ps5 patch adds suit, more combat trials, and permadeath mode for free",
     "two years after losing its developer and being indefinitely delayed, prison architect 2 resurfaces with a new release window - and yet another developer",
     "gallery: okami fans will go nuts over fangamer's latest merch drop",
-    "wow: forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a tuesday"
+    "wow: forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a tuesday",
+    "marvel's digital app is officially shutting down in 2026",
+    "dispatch season 2 is on the way, adhoc confirm, and you will face the consequences of your actions in season 1",
+    "sanitarium enhanced launches december 15 for ps5, xbox series, ps4, and pc, shortly after for switch",
+    "activision acquires methodical games to lead development on next halo title"
   ],
   "seen_story_keys": [
-    "f162b59edd026b736737be43fe6ad60f4e05e40c",
-    "aaa8106148daaa207b9473d95e9c46dc1bdcbf1d",
-    "f28a7f87cc680116d57ea92660e1fd6deb0f8245",
-    "fea68afc3b0e4c33fe40a6a519a9909d6ee7ac43",
     "d1d4df6a3d9124290fca5b4171236382ea6fb07c",
     "93762d5f1997086c2da640e46e376feeed1c9c38",
     "785909b7682d3d78f3b97ef3e64e38c7a1509e65",
@@ -15003,6 +14999,10 @@
     "d4951372dd7e5da6ffd406b701b547b9afea02a4",
     "f70700e8d9eb69a93f6f512cc1c72b21a8d7c7fb",
     "ddad61bdcf9e541436c7dd39f22a1f437ff17f40",
-    "bf4b19f1058b1efd3916c9b0af34506f1bdc963b"
+    "bf4b19f1058b1efd3916c9b0af34506f1bdc963b",
+    "382a5ce74527aaa9540c2391190efe1f0ac621ad",
+    "24eab0e173c14f60dd086fd21f324f249bfeec87",
+    "99e218a88b8dcce430efc501bbb1e6092c1183c2",
+    "cf899efe3a174768b947b9f4e9e7dd5690124ec4"
   ]
 }
