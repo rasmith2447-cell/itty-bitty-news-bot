@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/games-that-course-corrected-before-too-late/",
-    "https://gamerant.com/wit-studio-the-one-piece-remake-annecy-film-festival-first-look/",
-    "https://www.pcgamer.com/hardware/even-seven-year-old-gpus-will-be-able-to-run-subnautica-2-according-to-its-latest-system-requirements/",
-    "https://www.nintendolife.com/news/2026/05/nintendo-legend-takashi-tezuka-is-retiring-from-his-role-in-june",
     "https://www.videogameschronicle.com/news/nintendos-takashi-tezuka-director-of-classic-mario-and-zelda-games-is-retiring/",
     "https://www.gematsu.com/2026/05/curse-of-the-crimson-stag-formerly-the-fading-of-nicole-wilson-launches-in-2026",
     "https://www.gematsu.com/2026/05/nacon-and-cyanide-studio-announce-first-person-puzzle-game-dracula-the-disciple-for-ps5-xbox-series-and-pc",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/nintendo-switch-2-payment-plan-partnership/",
     "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
     "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-    "https://www.ign.com/articles/gta-6-pc-release-date"
+    "https://www.ign.com/articles/gta-6-pc-release-date",
+    "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
+    "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+    "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
   ],
   "seen_titles": [
-    "games that course corrected before it was too late",
-    "wit studio's the one piece remake officially announces first look reveal date",
-    "even seven-year-old gpus will be able to run subnautica 2, according to its latest system requirements",
-    "nintendo legend takashi tezuka is retiring from his role in june",
     "nintendo’s takashi tezuka, director of classic mario and zelda games, is retiring",
     "curse of the crimson stag, formerly the fading of nicole wilson, launches in 2026",
     "nacon and cyanide studio announce first-person puzzle game dracula: the disciple for ps5, xbox series, and pc",
@@ -10001,13 +9997,13 @@
     "nintendo announces new partnership for switch 2 payment plan",
     "denis villeneuve prays dunesday will be a 'celebration of cinema' after dune: part 3's release date was crashed by avengers: doomsday",
     "north shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century canadian winters",
-    "gta 6 pc release date: everything we know so far"
+    "gta 6 pc release date: everything we know so far",
+    "new wolverine ps5 patch adds suit, more combat trials, and permadeath mode for free",
+    "two years after losing its developer and being indefinitely delayed, prison architect 2 resurfaces with a new release window - and yet another developer",
+    "gallery: okami fans will go nuts over fangamer's latest merch drop",
+    "wow: forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a tuesday"
   ],
   "seen_story_keys": [
-    "022e3f241a21be61ee0c33fde303eb5ba7e510f9",
-    "c1553bcdf2d357ce46003b2e2bf70c84cb2b84f4",
-    "7d3405b5dcc1cfe3b3cfa6bf6b4a1230c0db9069",
-    "5b9f0fe4f2bac77eadbdbd58aed262ea6c2088d4",
     "f162b59edd026b736737be43fe6ad60f4e05e40c",
     "aaa8106148daaa207b9473d95e9c46dc1bdcbf1d",
     "f28a7f87cc680116d57ea92660e1fd6deb0f8245",
@@ -15003,6 +14999,10 @@
     "c72b659ccb1962d23022086aff5b6fb1633d4667",
     "780eec73e39fa14b320dad7acea9671bbb277c01",
     "b155322fe85aaf54b102442d4d20e0f036ead729",
-    "7c3a2df4c863824b8400c06227ac9d1127add26c"
+    "7c3a2df4c863824b8400c06227ac9d1127add26c",
+    "d4951372dd7e5da6ffd406b701b547b9afea02a4",
+    "f70700e8d9eb69a93f6f512cc1c72b21a8d7c7fb",
+    "ddad61bdcf9e541436c7dd39f22a1f437ff17f40",
+    "bf4b19f1058b1efd3916c9b0af34506f1bdc963b"
   ]
 }
