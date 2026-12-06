@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pcgamer.com/games/action/the-next-world-of-darkness-game-to-be-revealed-is-a-werewolf-metroidvania-and-i-respect-the-hustle/",
-    "https://www.pushsquare.com/news/2026/05/sony-wants-to-turn-your-ps5-gameplay-into-highlight-reels-using-ai",
-    "https://gamerant.com/007-first-light-how-long-to-beat-longest-james-bond-game/",
-    "https://www.gematsu.com/2026/05/idol-manager-virtual-venture-announced-for-pc",
     "https://www.gematsu.com/2026/05/playism-and-rusted-moss-developer-announce-momentum-metroidvania-game-iron-bramble-for-pc",
     "https://www.gematsu.com/2026/05/deckbuilding-autobattler-samurai-bringer-rampage-announced-for-pc",
     "https://www.gematsu.com/2026/05/the-dream-of-a-cockspur-launches-this-summer",
@@ -4999,13 +4995,13 @@
     "https://www.purexbox.com/news/2026/12/seven-games-expected-to-join-xbox-game-pass-over-the-next-few-days",
     "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
     "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
-    "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified"
+    "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+    "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+    "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+    "https://www.purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
+    "https://www.eurogamer.net/uk-government-loot-boxes-report"
   ],
   "seen_titles": [
-    "the next world of darkness game to be revealed is a werewolf metroidvania, and i respect the hustle",
-    "sony wants to turn your ps5 gameplay into highlight reels - using ai",
-    "how long it takes to beat 007 first light compared to other james bond games",
-    "idol manager: virtual venture announced for pc",
     "playism and rusted moss developer announce ‘momentum metroidvania’ game iron bramble for pc",
     "deckbuilding autobattler samurai bringer: rampage announced for pc",
     "the dream of a cockspur launches this summer",
@@ -10001,13 +9997,13 @@
     "seven games expected to join xbox game pass over the next few days",
     "silver palace version 1.0 ‘burned to cinders’ launch trailer, details",
     "genshin impact version version 7.3 update ‘the world she loves’ launches december 16",
-    "guilty gear strive takes a leaf out of street fighter 6's book, reintroduces its own version of capcom's controversial 'modern controls'"
+    "guilty gear strive takes a leaf out of street fighter 6's book, reintroduces its own version of capcom's controversial 'modern controls'",
+    "bethesda invites sick fan to play the elder scrolls 6: sentinel early after they feared they wouldn't make it to launch",
+    "playerunknown productions are seemingly no more, having filed for bankruptcy mere months after ending development on prologue: go wayback",
+    "six xbox game pass titles get new reveals at most wanted 2026 showcase",
+    "uk government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children"
   ],
   "seen_story_keys": [
-    "93ca17cefca41b7ad38a7c9ca6f6edf1f76134cd",
-    "69fb05a2d594b73cb4fe8862cc257a361f40bfd3",
-    "e54cf0161fa0085732aa887188a68d1b8415500a",
-    "faac79023626a3dc6abcf2f49cdd90a13f61806b",
     "520321c184621ebc17210dd6f0e5877750c581b6",
     "b14da68988899b5ff135a08322e5a9366d015296",
     "3a59e0bdc6b78ff48112ea96632c6ef49331f53b",
@@ -15003,6 +14999,10 @@
     "34cab29ef3debd9a0916c95c3d542d9b08ce6ffd",
     "010aa62ed5c0091219456d66b9cb73709c5d5f3f",
     "97ae5bd724505e51f0e7322149bac1e13ae7216c",
-    "e510a94fe59f38fdadad2058fefcaec6a90d97d7"
+    "e510a94fe59f38fdadad2058fefcaec6a90d97d7",
+    "3b1babcdc45e31ee01e89a95ac6be9321cdec8cb",
+    "6cef5ba278b97e14aca71bfd0483afa703883c1c",
+    "9236b9c3c83ee734ed892f7460df4547770b3af9",
+    "1e8fd601cb7a9456695959c346f144bd5bde2418"
   ]
 }
