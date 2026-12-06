@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/switch-2-price-increase-most-expensive-nintendo-console-since-nes/",
-    "https://www.polygon.com/aliens-fireteam-elite-2-announcement/",
-    "https://www.pcgamer.com/games/survival-crafting/abiotic-factor-just-got-another-massive-update-that-adds-better-pets-a-ludicrously-involved-chemistry-system-and-most-importantly-a-mop-for-cleaning-up-all-your-failed-experiments/",
-    "https://gamerant.com/will-switch-2-survive-this-new-price-increase/",
     "https://www.rockpapershotgun.com/paranormal-activity-threshold-is-as-dead-as-its-ghosts-as-the-game-gets-canned-because-paramount-couldnt-wait-any-longer",
     "https://www.polygon.com/dragon-quests-creator-spoils-new-livestream/",
     "https://www.rockpapershotgun.com/europa-universalis-5s-latest-patch-notes-took-up-72-pages-on-a-google-doc-so-i-think-it-might-be-a-big-one",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc",
     "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
     "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
-    "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc"
+    "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
+    "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+    "https://gamerant.com/geoff-keighley-teases-announcement-game-awards/",
+    "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
+    "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles"
   ],
   "seen_titles": [
-    "the switch 2 is officially the most expensive nintendo console since the nes",
-    "before alien: isolation 2, the underrated aliens: fireteam elite is getting a sequel",
-    "abiotic factor just got another massive update that adds better pets, a ludicrously involved chemistry system, and most importantly, a mop for cleaning up all your failed experiments",
-    "will switch 2 survive this new price increase?",
     "paranormal activity: threshold is as dead as its ghosts, as the game gets canned because paramount couldn't wait any longer",
     "dragon quest's creator accidentally revealed when we'll learn more about dragon quest 12",
     "europa universalis 5's latest patch notes took up 72 pages on a google doc so i think it might be a big one",
@@ -10001,13 +9997,13 @@
     "cozy mermaid adventure game merky bay announced for pc",
     "everbloom adds ps5, xbox series versions",
     "kitaria fables 2 launches april 22, 2027",
-    "incremental city builder forager: kingdoms announced for pc"
+    "incremental city builder forager: kingdoms announced for pc",
+    "fortnite infinite officially launches and rewrites the rules for a 'victory royale'",
+    "geoff keighley teases life-changing announcement at the game awards",
+    "the boys prequel vought rising officially sets early 2027 release date",
+    "vought rising reveals early 2027 release date with trailer teasing america's early supe struggles"
   ],
   "seen_story_keys": [
-    "e75c51a5ae1b647b4610963126cb993aadb78c42",
-    "fcaf2ed8646ee3e6a79e1cc037bb37bce002ef22",
-    "61f4dde4bb1d5555b105b5f49a5908fbc087c9be",
-    "1acd2a4326cb9b6c7ec72df0ae12ccb9b75b40d5",
     "373b914c243b1d4876810eb203a0441a5652e9b0",
     "33e357fc5d2004ea5ba5cf3ac0ee5c1a3aa9e143",
     "38003e9f75c423e61686d8b3f016bbad2e3601a2",
@@ -15003,6 +14999,10 @@
     "cdb2902e74fc74439b8f83d71beafcd1bb6b3ad9",
     "9cc7ddf27892e421dcb33fd5c6e3f85259a6d063",
     "03dbb3e6e7abb4803c359edf7a6aa84db8e2b683",
-    "a633184ec7aa9c7e003ed963bf81f4eb9157aa40"
+    "a633184ec7aa9c7e003ed963bf81f4eb9157aa40",
+    "236ced605cc06bef9dc21a8a2f494bfdfad85577",
+    "3d2b2d32ee31b35c4e8b0e6d51f3f88b194552ed",
+    "9ec70cbe68cdd66c2500db545791e313e00178b7",
+    "2a5c4189ac40e0edd350342937b21755faba8d32"
   ]
 }
