@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/playism-and-rusted-moss-developer-announce-momentum-metroidvania-game-iron-bramble-for-pc",
-    "https://www.gematsu.com/2026/05/deckbuilding-autobattler-samurai-bringer-rampage-announced-for-pc",
-    "https://www.gematsu.com/2026/05/the-dream-of-a-cockspur-launches-this-summer",
-    "https://gamerant.com/diablo-4-lord-of-hatred-update-patch-notes-may-2026/",
     "https://www.gematsu.com/2026/05/3d-psychological-horror-adventure-game-a-passing-in-the-night-announced-for-pc",
     "https://www.gematsu.com/2026/05/comedic-text-based-adventure-game-theres-something-wrong-with-the-heros-choices-announced-for-pc",
     "https://www.gematsu.com/2026/05/2d-exploration-horror-adventure-game-remake-midnight-train-new-moon-announced-for-pc",
@@ -4999,13 +4995,13 @@
     "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
     "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
     "https://www.purexbox.com/news/2026/12/six-xbox-game-pass-titles-get-new-reveals-at-most-wanted-2026-showcase",
-    "https://www.eurogamer.net/uk-government-loot-boxes-report"
+    "https://www.eurogamer.net/uk-government-loot-boxes-report",
+    "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
+    "https://www.pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year",
+    "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
+    "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/"
   ],
   "seen_titles": [
-    "playism and rusted moss developer announce ‘momentum metroidvania’ game iron bramble for pc",
-    "deckbuilding autobattler samurai bringer: rampage announced for pc",
-    "the dream of a cockspur launches this summer",
-    "diablo 4: lord of hatred releases patch notes for first major update",
     "3d psychological horror adventure game a passing in the night announced for pc",
     "comedic text-based adventure game there’s something wrong with the hero’s choices announced for pc",
     "2d exploration horror adventure game remake midnight train: new moon announced for pc",
@@ -10001,13 +9997,13 @@
     "bethesda invites sick fan to play the elder scrolls 6: sentinel early after they feared they wouldn't make it to launch",
     "playerunknown productions are seemingly no more, having filed for bankruptcy mere months after ending development on prologue: go wayback",
     "six xbox game pass titles get new reveals at most wanted 2026 showcase",
-    "uk government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children"
+    "uk government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+    "fire emblem: fortune’s weave dlc ‘expansion pass wave 2: godly aid’ launches december 16",
+    "the highly acclaimed mouse: p.i. for hire is getting story dlc early next year",
+    "dispatch will serve up more superhero drama in upcoming 'season 2'",
+    "dispatch season 2 is in development, and 'your choices from season 1' will matter"
   ],
   "seen_story_keys": [
-    "520321c184621ebc17210dd6f0e5877750c581b6",
-    "b14da68988899b5ff135a08322e5a9366d015296",
-    "3a59e0bdc6b78ff48112ea96632c6ef49331f53b",
-    "f4333b33065b7aa9bfafc1a8e9892d783e95637a",
     "7fbbde061d02f45b3d3ccddd7972ce33b08ee9e9",
     "45f8343af2aa8c89f499cfe64424a3eb5a4f9441",
     "1ff283c75346ae2cc2c0b076b008b5722bc216a3",
@@ -15003,6 +14999,10 @@
     "3b1babcdc45e31ee01e89a95ac6be9321cdec8cb",
     "6cef5ba278b97e14aca71bfd0483afa703883c1c",
     "9236b9c3c83ee734ed892f7460df4547770b3af9",
-    "1e8fd601cb7a9456695959c346f144bd5bde2418"
+    "1e8fd601cb7a9456695959c346f144bd5bde2418",
+    "ac6cca9c441e4146bb72f3da97dc507705bfdb2c",
+    "56d7976509a972e06e59ab3a87c5de0bae3da430",
+    "6b0f33e5d85eea7e4b529fb518f846928410fea9",
+    "245e3041275f25a9c50aba7409a95f4f6667f780"
   ]
 }
