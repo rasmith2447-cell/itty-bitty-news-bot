@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/fantasy-globetrotting-minesweeper-game-dungeon-sweeper-plus-announced-for-pc",
-    "https://www.gematsu.com/2026/05/rose-camellia-collection-online-battle-mode-update-launches-in-june",
-    "https://www.pcgamer.com/games/strategy/two-point-museums-latest-dlc-features-a-buildable-studio-where-artists-can-create-millions-of-unique-artworks-and-theres-no-generative-ai-involved-whatsoever/",
-    "https://www.eurogamer.net/gta-6-hopefuls-encouraged-by-sony-to-upgrade-to-ps5-now",
     "https://gamerant.com/star-fox-switch-2-amiibo-support/",
     "https://gamerant.com/switch-2-price-increase-more-games-nintendo-president-comment/",
     "https://www.ign.com/articles/lego-batman-legacy-of-the-dark-knight-quietly-adds-denuvo-drm-weeks-before-launch",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/steam-new-fps-games-december-2026/",
     "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
     "https://www.nintendolife.com/news/2026/12/inazuma-eleven-victory-road-finally-scores-a-free-demo-over-a-year-after-release",
-    "https://gamerant.com/dispatch-season-2-choices-carry-over/"
+    "https://gamerant.com/dispatch-season-2-choices-carry-over/",
+    "https://www.pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay",
+    "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
+    "https://gamerant.com/gta-6-6-7-meme-rockstar-rob-nelson/",
+    "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/"
   ],
   "seen_titles": [
-    "‘fantasy globetrotting minesweeper’ game dungeon sweeper plus announced for pc",
-    "rose & camellia collection ‘online battle mode’ update launches in june",
-    "two point museum's latest dlc features a buildable studio where artists can create 'millions' of unique artworks, and there's 'no generative ai involved' whatsoever",
-    "gta 6 hopefuls encouraged by sony to upgrade to ps5 now",
     "nintendo reveals star fox switch 2 amiibo support",
     "nintendo president wants to ‘enhance the switch 2 ownership value’ to make up for console price increase",
     "lego batman: legacy of the dark knight quietly adds denuvo drm weeks before launch",
@@ -10001,13 +9997,13 @@
     "steam gets 5 new fps games before christmas day",
     "'what year is it?': colossal ps5 rpg where winds meet reveals collaboration with 2018's detroit: become human",
     "inazuma eleven victory road finally scores a free demo, over a year after release",
-    "dispatch season 2 choices carry over, creating a story problem"
+    "dispatch season 2 choices carry over, creating a story problem",
+    "after gta 6, ananta reveals enormous open world in 8 minutes of ps5 gameplay",
+    "time-loop rpg rewinding cadence ‘first loop closed beta test’ sign-ups now available",
+    "gta 6 skips the 6-7 meme on purpose, says rockstar's rob nelson",
+    "the simpsons officially returns to movie theaters in 2027 to battle the simpsons"
   ],
   "seen_story_keys": [
-    "2c61a8be1f356e6e0b2752624055a5f19800a016",
-    "9dc5346d9a63d03a00f1dba5c48aabfacb531b97",
-    "80a9ef9b801d3531c7820e244756777ae5bd21d9",
-    "aaa2de6d1d1b5345b40d65fa7f5fce79256a93ab",
     "78c1c9c9b03df357cb3f5a4778d8acd0fc208601",
     "a9ce0c66022435cae2fdf617cc82a69c0fb8d04a",
     "0118111c888eefe764ed11c450564cbed9496e1c",
@@ -15003,6 +14999,10 @@
     "e2f906b44c5be120b68e4eedd530a89f7801345e",
     "898ad9dd878d7b76856ae8317cd215e9963768f7",
     "d3f2c950d204039e6c739685c0e227c05ec7a6bd",
-    "322c587542b691b4e1c791ddfa91e87cb3528ee6"
+    "322c587542b691b4e1c791ddfa91e87cb3528ee6",
+    "0e797dab4414386eca6dc4b086e04bdcc36e3ffe",
+    "104e4de0ff731b0ce9fbb02b687b6c5e6fc32fda",
+    "f6abdaad319a4fbfd36e6cb8ce43016c2500fa93",
+    "d5e63b77cc250b93ceb6d0a878057d8c90900366"
   ]
 }
