@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gamesindustry.biz/industry-veteran-arjan-brussee-announces-plans-to-build-european-based-games-engine",
-    "https://www.videogameschronicle.com/news/gears-of-war-e-day-is-sponsoring-an-upcoming-wwe-event-shedding-light-on-a-potential-release-window/",
-    "https://www.nintendolife.com/news/2026/05/my-nintendo-store-is-changing-its-name-this-month",
-    "https://www.videogameschronicle.com/news/nintendo-says-switch-2-price-increase-doesnt-cover-all-costs-hopes-its-upcoming-games-will-help-to-overcome-this-barrier/",
     "https://www.purexbox.com/news/2026/05/discord-partners-with-xbox-for-starter-edition-of-game-pass-includes-50plus-titles",
     "https://www.ign.com/articles/stellar-blade-2-wont-be-published-by-sony-potentially-hinting-at-multiplatform-launch",
     "https://www.pushsquare.com/news/2026/05/see-the-alternate-version-of-uncharted-4-you-never-got-to-play-in-eye-opening-video",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
     "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc",
     "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
-    "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
+    "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+    "https://gamerant.com/gta-6-vice-city-dreamin-circoloco-album-date/",
+    "https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23",
+    "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/"
   ],
   "seen_titles": [
-    "industry veteran arjan brussee announces plans to build european-based games engine",
-    "gears of war e-day is sponsoring an upcoming wwe event, shedding light on a potential release window",
-    "my nintendo store is changing its name this month",
-    "nintendo says switch 2 price increase doesn’t cover all costs, hopes its upcoming games will help to ‘overcome this barrier’",
     "discord partners with xbox for 'starter edition' of game pass, includes 50+ titles",
     "stellar blade 2 won't be published by sony, potentially hinting at multiplatform launch",
     "see the alternate version of uncharted 4 you never got to play in eye-opening video",
@@ -10001,13 +9997,13 @@
     "talaka launches january 21, 2027",
     "gunny ascend launches february 11, 2027 for xbox series, switch, and pc",
     "anime-inspired beat ’em up rpg unrivaled under the sun announced for pc",
-    "nvidia is being sued for rehiring jensen huang as ceo"
+    "nvidia is being sued for rehiring jensen huang as ceo",
+    "rockstar confirms new gta 6 album for march 2027",
+    "neverness to everness version 1.6 update ‘crimson vows and final bows’ launches december 23",
+    "after half a decade in the making, the antitrust lawsuit against valve over their alleged steam monopoly is getting put to trial next year",
+    "wow: forever makes one of its new systems actually worthwhile in its latest hotfix"
   ],
   "seen_story_keys": [
-    "ec4e64f8c16b63c486fa9b69e286b3aaaf52a55e",
-    "595f570fee87faec0c7ffd95091b9d09602d0f3d",
-    "f5ef1e9bb348e9d54da38e73a5c62ea56a37ad62",
-    "0202b726cb8901115c4e83a123f56ed4bc3e4c30",
     "706c1658ec8311e46507c04bd1544d74a28d2f0c",
     "0bedb3c86332b89af8787b563e1694f261684c59",
     "47e60979bf2f6ebf46f53c78e98d52d7e3cc1d26",
@@ -15003,6 +14999,10 @@
     "9f4a0c64fb36c67d8a050fe6dce84bed698deb58",
     "13883ce26f6cdf8f44274e0c1f7ff8dfc690ed63",
     "ad38a64d4fec6bb74ad6cea3c75355f749563a43",
-    "06823ea98f03e726c397566f6ca370594a967ae0"
+    "06823ea98f03e726c397566f6ca370594a967ae0",
+    "cf8646e47b6c81d2d8e229de44b9dfb0bd4088af",
+    "1fa92b2217bc02988208e33d50d002c24ddc4dae",
+    "ba928bb8b42426dd83fb2e93f199fa4e1d4dc0fa",
+    "e0d157315aaeab281d2b2c6e3b3a9fd8b58082ab"
   ]
 }
