@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/pokemon-tcg-chaos-rising-promos-ho-oh-keldeo-delphox/",
-    "https://gamerant.com/gears-of-war-eday-release-window-wwe/",
-    "https://gamerant.com/heart-eyes-2-release-date/",
-    "https://www.gamesindustry.biz/atari-acquires-rights-to-first-five-wizardry-rpgs",
     "https://www.gamesindustry.biz/industry-veteran-arjan-brussee-announces-plans-to-build-european-based-games-engine",
     "https://www.videogameschronicle.com/news/gears-of-war-e-day-is-sponsoring-an-upcoming-wwe-event-shedding-light-on-a-potential-release-window/",
     "https://www.nintendolife.com/news/2026/05/my-nintendo-store-is-changing-its-name-this-month",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/nickelodeon-cozy-adventures-announced/",
     "https://www.pushsquare.com/news/2026/12/another-ps5-live-service-game-is-shutting-down-and-it-hasnt-even-left-early-access",
     "https://gamerant.com/pokemon-pokopia-dlc-part-2-release-date/",
-    "https://www.purexbox.com/news/2026/12/cyberpunk-2077s-latest-update-adds-70plus-mods-and-two-specific-xbox-fixes"
+    "https://www.purexbox.com/news/2026/12/cyberpunk-2077s-latest-update-adds-70plus-mods-and-two-specific-xbox-fixes",
+    "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
+    "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc",
+    "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
+    "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
   ],
   "seen_titles": [
-    "pokemon tcg reveals three new chaos rising promos",
-    "gears of war e-day fans think new sponsorship could be teasing the game’s release window",
-    "heart eyes 2 gets a scream-worthy release date",
-    "atari acquires rights to first five wizardry rpgs",
     "industry veteran arjan brussee announces plans to build european-based games engine",
     "gears of war e-day is sponsoring an upcoming wwe event, shedding light on a potential release window",
     "my nintendo store is changing its name this month",
@@ -10001,13 +9997,13 @@
     "nickelodeon announces new animal crossing-like cozy game",
     "another ps5 live service game is shutting down, and it hasn't even left early access",
     "new official pokemon release confirmed for december 9",
-    "cyberpunk 2077's latest update adds 70+ mods and two specific xbox fixes"
+    "cyberpunk 2077's latest update adds 70+ mods and two specific xbox fixes",
+    "talaka launches january 21, 2027",
+    "gunny ascend launches february 11, 2027 for xbox series, switch, and pc",
+    "anime-inspired beat ’em up rpg unrivaled under the sun announced for pc",
+    "nvidia is being sued for rehiring jensen huang as ceo"
   ],
   "seen_story_keys": [
-    "fbb490b93eee5b39ef8663ca69d553488a2afe87",
-    "71462062d61b10383668fc92b632b111d3140a65",
-    "18d4bbee8bbba259cc6186bf45acc697fbf72c5d",
-    "e13a8b94eeb0aad985d9b4cf3bb965eef2c7e34a",
     "ec4e64f8c16b63c486fa9b69e286b3aaaf52a55e",
     "595f570fee87faec0c7ffd95091b9d09602d0f3d",
     "f5ef1e9bb348e9d54da38e73a5c62ea56a37ad62",
@@ -15003,6 +14999,10 @@
     "eda030ea13b88d7ff51137628636667bfaed7ae5",
     "ed1a66ce765eddd3119f9e30e24ab32fc0b94a6d",
     "4ba6d0703fb066e7eafa4f07a95ab76832980079",
-    "ed777f7a6de80b1f3e923b131d3e4c5d59475adf"
+    "ed777f7a6de80b1f3e923b131d3e4c5d59475adf",
+    "9f4a0c64fb36c67d8a050fe6dce84bed698deb58",
+    "13883ce26f6cdf8f44274e0c1f7ff8dfc690ed63",
+    "ad38a64d4fec6bb74ad6cea3c75355f749563a43",
+    "06823ea98f03e726c397566f6ca370594a967ae0"
   ]
 }
