@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.purexbox.com/news/2026/05/discord-partners-with-xbox-for-starter-edition-of-game-pass-includes-50plus-titles",
-    "https://www.ign.com/articles/stellar-blade-2-wont-be-published-by-sony-potentially-hinting-at-multiplatform-launch",
-    "https://www.pushsquare.com/news/2026/05/see-the-alternate-version-of-uncharted-4-you-never-got-to-play-in-eye-opening-video",
-    "https://www.eurogamer.net/gears-of-war-e-day-release-window",
     "https://www.nintendolife.com/news/2026/05/nintendo-isnt-ruling-out-further-switch-2-price-changes-just-yet",
     "https://www.purexbox.com/news/2026/05/gears-of-war-e-day-might-release-in-september-2026-as-xbox-shooter-sponsors-upcoming-event",
     "https://www.ign.com/articles/wwe-teaser-might-have-revealed-the-gears-of-war-e-day-release-date",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/gta-6-vice-city-dreamin-circoloco-album-date/",
     "https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23",
     "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/"
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+    "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027",
+    "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
+    "https://www.gematsu.com/2026/12/pixel-art-survival-horror-game-zero-hope-announced-for-pc",
+    "https://www.gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc"
   ],
   "seen_titles": [
-    "discord partners with xbox for 'starter edition' of game pass, includes 50+ titles",
-    "stellar blade 2 won't be published by sony, potentially hinting at multiplatform launch",
-    "see the alternate version of uncharted 4 you never got to play in eye-opening video",
-    "gears of war: e-day's release window might have been revealed through a wwe triplemania advert",
     "nintendo isn't ruling out further switch 2 price changes just yet",
     "gears of war: e-day might release in september 2026 as xbox shooter sponsors upcoming event",
     "wwe teaser might have revealed the gears of war: e-day release date",
@@ -10001,13 +9997,13 @@
     "rockstar confirms new gta 6 album for march 2027",
     "neverness to everness version 1.6 update ‘crimson vows and final bows’ launches december 23",
     "after half a decade in the making, the antitrust lawsuit against valve over their alleged steam monopoly is getting put to trial next year",
-    "wow: forever makes one of its new systems actually worthwhile in its latest hotfix"
+    "wow: forever makes one of its new systems actually worthwhile in its latest hotfix",
+    "psa: switch game vouchers expire at the end of january 2027",
+    "the duskbloods switch 2 release has been rated in brazil",
+    "pixel art survival horror game zero hope announced for pc",
+    "cozy magic decorating game design & conjure launches april 23, 2027 for ps5, xbox series, switch, and pc"
   ],
   "seen_story_keys": [
-    "706c1658ec8311e46507c04bd1544d74a28d2f0c",
-    "0bedb3c86332b89af8787b563e1694f261684c59",
-    "47e60979bf2f6ebf46f53c78e98d52d7e3cc1d26",
-    "c405ea51625d3a8aff30372bf531418cfc8b62c2",
     "c05635938952d2f647f695318f37de3624b38ebe",
     "49f4cb941d746a8eb424549e7d3b2fabc79f9d86",
     "cd2f656954a7dc962c60d24de1e28a8f42229bd6",
@@ -15003,6 +14999,10 @@
     "cf8646e47b6c81d2d8e229de44b9dfb0bd4088af",
     "1fa92b2217bc02988208e33d50d002c24ddc4dae",
     "ba928bb8b42426dd83fb2e93f199fa4e1d4dc0fa",
-    "e0d157315aaeab281d2b2c6e3b3a9fd8b58082ab"
+    "e0d157315aaeab281d2b2c6e3b3a9fd8b58082ab",
+    "c3318c150c9315519b64d98a67f9d6c7d5459a12",
+    "c1bd45fc2c7d088899dfc379bd3807f968e4c91e",
+    "989c7cc8c9a75a4763b7bb2129339f34574d8b33",
+    "17fa3d381cc4d236f781f63c5cf74df2c43a509f"
   ]
 }
