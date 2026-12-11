@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.ign.com/articles/fallout-season-3-adds-breaking-bad-star-aaron-paul-to-cast",
-    "https://www.ign.com/articles/friday-the-13th-prequel-series-crystal-lake-gets-release-date",
-    "https://www.ign.com/articles/nintendo-sent-a-cease-and-desist-to-wwe-champion-cody-rhodes",
-    "https://www.gamespot.com/articles/mortal-kombat-2-writer-reveals-a-character-who-got-cut-from-the-script/1100-6539881/?ftag=CAD-01-10abi2f",
     "https://gamerant.com/daemons-of-the-shadow-realm-episode-7-release-date/",
     "https://www.gamespot.com/articles/mortal-kombat-movie-writer-reveals-the-one-franchise-he-wants-to-work-on-above-all-others/1100-6539886/?ftag=CAD-01-10abi2f",
     "https://www.polygon.com/ghost-in-the-shell-2026-release-date-july/",
@@ -4999,13 +4995,13 @@
     "https://www.pushsquare.com/news/2026/12/playstation-wrap-up-2026-available-now-share-your-year-in-gaming",
     "https://gamerant.com/palworld-game-awards-2026-snub-why-early-access/",
     "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
-    "https://gamerant.com/cyberpunk-2077-patch-2-51-adds-18-modders-credits/"
+    "https://gamerant.com/cyberpunk-2077-patch-2-51-adds-18-modders-credits/",
+    "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
+    "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
+    "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+    "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
   ],
   "seen_titles": [
-    "fallout season 3 adds breaking bad star aaron paul to cast",
-    "friday the 13th prequel series crystal lake gets release date",
-    "nintendo sent a cease and desist to wwe champion cody rhodes",
-    "mortal kombat 2 writer reveals a character who got cut from the script",
     "daemons of the shadow realm episode 7 release date",
     "mortal kombat movie writer reveals the one franchise he wants to work on above all others",
     "ghost in the shell 2026 release date revealed in new trailer for the science saru anime",
@@ -10001,13 +9997,13 @@
     "playstation wrap-up 2026 available now, share your year in gaming",
     "palworld misses the game awards again after its 1.0 launch",
     "rizz dungeon: skeleton key to my heart's name still makes my millenial heart cringe, but with its release date now in sight i'm still looking forward to it",
-    "cyberpunk 2077 patch 2.51 officially adds 18 modders to the credits"
+    "cyberpunk 2077 patch 2.51 officially adds 18 modders to the credits",
+    "it takes two sequel is bringing more co-op chaos to switch 2 in 2028",
+    "mega man: dual override release date coming next week in new presentation",
+    "former bioware devs say studio's closure and cancellation of mass effect 5 was \"sad\", but creates a \"void\" for their game exodus to fill",
+    "after 24 years and cancellation worries, the simpsons: hit & run remaster is real and coming from activision's crash team racing studio"
   ],
   "seen_story_keys": [
-    "69a0e779c8e72f22c69d7b220e5d21366cef46fb",
-    "1cada193a10325fe05a3de810a35a86e5df8a572",
-    "06f70f5c65846a2e34c452eafe45ed791db57db5",
-    "b8dd6c551ec4e12bacf0f239548c28818ecdfe53",
     "cdcb5ff2db5591487afe06c90e48daacff1614d4",
     "05c1f60a1b37f9f1ae9b8a960aa152f40948cc5e",
     "88cf55659356696ca7f75c2acd612ccb356995c7",
@@ -15003,6 +14999,10 @@
     "28a18f05df0cc2cc7dae5f7d235ddcb70d15f2ac",
     "8711b6f8f9a9cb11a49afec01eade7762710e4fb",
     "94a35c724717ec3c2acaa44fba6b8f2e165e9295",
-    "a6cea06726876ef512e9716de7ae6f63e3fe81c2"
+    "a6cea06726876ef512e9716de7ae6f63e3fe81c2",
+    "e30575979261665fcf8399940bfc97b70df1bfdf",
+    "188f88b5a54de70ba12aeeab0bdbaaea2677c56d",
+    "8c996df1d2460f0398d8029eb1054d1b5b10b35d",
+    "2ec1e81489114b986cf104d8e6c08e11533d5ca1"
   ]
 }
