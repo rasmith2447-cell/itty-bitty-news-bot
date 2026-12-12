@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/daemons-of-the-shadow-realm-episode-7-release-date/",
-    "https://www.gamespot.com/articles/mortal-kombat-movie-writer-reveals-the-one-franchise-he-wants-to-work-on-above-all-others/1100-6539886/?ftag=CAD-01-10abi2f",
-    "https://www.polygon.com/ghost-in-the-shell-2026-release-date-july/",
-    "https://www.ign.com/articles/xbox-game-pass-for-discord-nitro-subscribers-officially-announced",
     "https://www.polygon.com/stellar-blade-2-multiplatform-launch-ps5-xbox-pc/",
     "https://www.gematsu.com/2026/05/fading-echo-antagonist-trailer",
     "https://www.purexbox.com/news/2026/05/xbox-adds-nine-titles-to-game-pass-essential-in-new-surprise-update",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
     "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
     "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-    "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
+    "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+    "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
+    "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+    "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
+    "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players"
   ],
   "seen_titles": [
-    "daemons of the shadow realm episode 7 release date",
-    "mortal kombat movie writer reveals the one franchise he wants to work on above all others",
-    "ghost in the shell 2026 release date revealed in new trailer for the science saru anime",
-    "xbox game pass for discord nitro subscribers officially announced",
     "stellar blade 2 might not be a ps5 exclusive at launch",
     "fading echo ‘antagonist’ trailer",
     "xbox adds nine titles to game pass essential in new surprise update",
@@ -10001,13 +9997,13 @@
     "it takes two sequel is bringing more co-op chaos to switch 2 in 2028",
     "mega man: dual override release date coming next week in new presentation",
     "former bioware devs say studio's closure and cancellation of mass effect 5 was \"sad\", but creates a \"void\" for their game exodus to fill",
-    "after 24 years and cancellation worries, the simpsons: hit & run remaster is real and coming from activision's crash team racing studio"
+    "after 24 years and cancellation worries, the simpsons: hit & run remaster is real and coming from activision's crash team racing studio",
+    "gamespot breaks down the latest announcements for warframe and soulframe",
+    "sea of sorrow sends silksong back up the steam charts with over 250,000 concurrent patch day players",
+    "resident evil fragments is an anthology anime from different studios and directors",
+    "path of exile 2 servers aren't even up yet, but it already has over 200,000 concurrent players"
   ],
   "seen_story_keys": [
-    "cdcb5ff2db5591487afe06c90e48daacff1614d4",
-    "05c1f60a1b37f9f1ae9b8a960aa152f40948cc5e",
-    "88cf55659356696ca7f75c2acd612ccb356995c7",
-    "5d46ee653f644cc26cf595eeb6a46d6283c77014",
     "25d27200f2d34e1e4d176f725c844371268ecae1",
     "49224bd8bc442436532a3dfdf1d4c2f734a9831c",
     "96af3d94287d37ff2e1b105e8b0261d09b2ee14f",
@@ -15003,6 +14999,10 @@
     "e30575979261665fcf8399940bfc97b70df1bfdf",
     "188f88b5a54de70ba12aeeab0bdbaaea2677c56d",
     "8c996df1d2460f0398d8029eb1054d1b5b10b35d",
-    "2ec1e81489114b986cf104d8e6c08e11533d5ca1"
+    "2ec1e81489114b986cf104d8e6c08e11533d5ca1",
+    "00be170f59c88c48bd6cd9212824ee461ea8892d",
+    "fe53933abd2996e2fb8e7ebdde4e96ee99cabee5",
+    "8c1313c96873c2826efe9a9c755014e87e759394",
+    "092a014a9735ff6be1e8d343531d8239b84d6b58"
   ]
 }
