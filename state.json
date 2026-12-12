@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/stellar-blade-2-multiplatform-launch-ps5-xbox-pc/",
-    "https://www.gematsu.com/2026/05/fading-echo-antagonist-trailer",
-    "https://www.purexbox.com/news/2026/05/xbox-adds-nine-titles-to-game-pass-essential-in-new-surprise-update",
-    "https://www.purexbox.com/news/2026/05/lucky-xbox-owners-accidentally-given-early-access-to-lego-batman-legacy-of-the-dark-knight",
     "https://www.gamespot.com/articles/devil-may-cry-netflix-creator-has-good-advice-for-bloodborne-movie-team/1100-6539889/?ftag=CAD-01-10abi2f",
     "https://www.polygon.com/crimson-desert-patch-notes-pearl-abyss/",
     "https://www.pcgamer.com/movies-tv/16-years-after-attending-a-fallout-new-vegas-launch-event-aaron-paul-gets-cast-in-fallout-season-3/",
@@ -4999,13 +4995,13 @@
     "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
     "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
     "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-    "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players"
+    "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+    "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+    "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+    "https://www.polygon.com/control-resonant-protagonist-switch-planned/",
+    "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"
   ],
   "seen_titles": [
-    "stellar blade 2 might not be a ps5 exclusive at launch",
-    "fading echo ‘antagonist’ trailer",
-    "xbox adds nine titles to game pass essential in new surprise update",
-    "lucky xbox owners accidentally given early access to lego batman: legacy of the dark knight",
     "devil may cry netflix creator has good advice for bloodborne movie team",
     "crimson desert's latest patch is huge, includes surprise minigame",
     "16 years after attending a fallout: new vegas launch event, aaron paul gets cast in fallout season 3",
@@ -10001,13 +9997,13 @@
     "gamespot breaks down the latest announcements for warframe and soulframe",
     "sea of sorrow sends silksong back up the steam charts with over 250,000 concurrent patch day players",
     "resident evil fragments is an anthology anime from different studios and directors",
-    "path of exile 2 servers aren't even up yet, but it already has over 200,000 concurrent players"
+    "path of exile 2 servers aren't even up yet, but it already has over 200,000 concurrent players",
+    "wolverine’s ending was filmed multiple ways, leaving narrative room for a sequel",
+    "fortnite officially reveals big plans for the future",
+    "control resonant director reveals remedy planned its major protagonist switch from the beginning",
+    "digimon story time stranger: a hero's eternal legacy 'story trailer' released"
   ],
   "seen_story_keys": [
-    "25d27200f2d34e1e4d176f725c844371268ecae1",
-    "49224bd8bc442436532a3dfdf1d4c2f734a9831c",
-    "96af3d94287d37ff2e1b105e8b0261d09b2ee14f",
-    "feba27a806ebd111105d327e34782962ad00c9bf",
     "f41a28a13b5a08040bd2944dfb4d7ccb3d8e1912",
     "dd6c91e6e498ce8ce82bb032a1598468825ea2a6",
     "b42412cae00d083fa327443ecbd5680a74f0c2fa",
@@ -15003,6 +14999,10 @@
     "00be170f59c88c48bd6cd9212824ee461ea8892d",
     "fe53933abd2996e2fb8e7ebdde4e96ee99cabee5",
     "8c1313c96873c2826efe9a9c755014e87e759394",
-    "092a014a9735ff6be1e8d343531d8239b84d6b58"
+    "092a014a9735ff6be1e8d343531d8239b84d6b58",
+    "ddd212bfe61b7041990bf890386d64216629d7b8",
+    "e85ef2500e42731fafafa472f25873b322eaa98c",
+    "1a25741ddcb6baae3cf3250c8a7c066efe838c93",
+    "765c15ebb82433565570287ae028997c802612e3"
   ]
 }
