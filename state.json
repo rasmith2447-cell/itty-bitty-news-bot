@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/lord-of-the-rings-the-rings-of-power-season-3-release-date-officially/",
-    "https://www.pushsquare.com/news/2026/05/stellar-blade-2-ps5-reveal-this-year-but-sony-wont-publish-it",
-    "https://www.rockpapershotgun.com/the-latest-crimson-desert-patch-lets-you-ride-a-special-lion-to-a-claw-machine-which-spits-out-chairs-and-special-hats",
-    "https://www.eurogamer.net/star-fox-character-design-takaya-imamura-realistic",
     "https://gamerant.com/one-piece-manga-chapter-1182-delay-eiichiro-oda-update/",
     "https://www.gematsu.com/2026/05/the-legend-of-zelda-tears-of-the-kingdom-minerus-construct-amiibo-launches-september-17",
     "https://www.nintendolife.com/news/2026/05/the-legend-of-zelda-tears-of-the-kingdom-minerus-construct-amiibo-is-finally-getting-released",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/silver-palace-release-date-time-countdown-when-come-out-coming/",
     "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
     "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-    "https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/"
+    "https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/",
+    "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+    "https://www.polygon.com/post-malone-sundown-announcement-context/",
+    "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
   ],
   "seen_titles": [
-    "lord of the rings: the rings of power season 3 release date officially revealed",
-    "stellar blade 2 ps5 reveal this year, but sony won't publish it",
-    "the latest crimson desert patch lets you ride a special lion to a claw machine which spits out chairs and special hats",
-    "despite previous comments, star fox's original creator thinks switch 2 version is \"exactly\" what he \"had in mind\" in the 90s",
     "one piece manga chapter 1182 faces a delay after eiichiro oda's update",
     "the legend of zelda: tears of the kingdom – mineru’s construct amiibo launches september 17",
     "the legend of zelda: tears of the kingdom 'mineru's construct' amiibo is finally getting released",
@@ -10001,13 +9997,13 @@
     "silver palace release date, time, & countdown",
     "ps5's nte adds spider-man traversal before ananta, teases 'biggest expansion since launch'",
     "spyro: a realm beyond is a game-key card release for switch 2, according to activision",
-    "gta 6 money glitch (working after patch)"
+    "gta 6 money glitch (working after patch)",
+    "fortnite officially teams up with avengers: doomsday for exclusive trailer",
+    "post malone's weird card game announcement actually makes a lot of sense",
+    "phasmophobia's final update of 2026 reworks 42 edgefield road and brings back krampus",
+    "the witcher 4 racks up 1 million wishlists in less than a day after lady gaga reveal"
   ],
   "seen_story_keys": [
-    "bd34e96874839fb4de2f00a057b31a0f42b6cb9e",
-    "93c0c1f2378a2de7f99ba2a384e4ec33deb98597",
-    "eed44b9a5c509097d76b25fb41ecbac67ddd5b13",
-    "81acb739bcebfd0300ffc386d0a57b44b289365e",
     "da04a79361a02e0b63400fa8d1d5312206497a08",
     "6db2aea7bb694e1ece4e418973629b0cc50e57df",
     "471de45144cd445cee1c8b8b2c0f6eafec845bed",
@@ -15003,6 +14999,10 @@
     "c7359728b77369e1ec3e813cae20ea4c58012659",
     "e05a84c8db7e80ab941d67623b5c73d730411a27",
     "411d8e995eb22131d80312a90f6f75328221bfd6",
-    "d5a624185766792eb2b14ea611346cf6a7a9f444"
+    "d5a624185766792eb2b14ea611346cf6a7a9f444",
+    "f7ffbe0ee655ca2eceb43b9e6d246c2d52e5d5f1",
+    "cc60d91978f27aef7e77c0688b22769058c42ee3",
+    "54b8ebcfa2541ec65aa789a6264a3c38dee4a545",
+    "cf91cd6fac630c69cd929280d4efbb66af476255"
   ]
 }
