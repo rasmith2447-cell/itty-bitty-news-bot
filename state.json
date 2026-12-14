@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/one-piece-manga-chapter-1182-delay-eiichiro-oda-update/",
-    "https://www.gematsu.com/2026/05/the-legend-of-zelda-tears-of-the-kingdom-minerus-construct-amiibo-launches-september-17",
-    "https://www.nintendolife.com/news/2026/05/the-legend-of-zelda-tears-of-the-kingdom-minerus-construct-amiibo-is-finally-getting-released",
-    "https://gamerant.com/rings-of-power-season-3-release-date-first-look/",
     "https://www.gematsu.com/2026/05/tokyo-game-show-2026-teaser-video-giveaway-campaign-and-first-wave-of-influencers-announced",
     "https://www.gematsu.com/2026/05/patlabor-the-case-files-launches-this-summer",
     "https://gamerant.com/one-piece-manga-chapter-1183-delay-eiichiro-oda-update/",
@@ -4999,13 +4995,13 @@
     "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
     "https://www.polygon.com/post-malone-sundown-announcement-context/",
     "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
+    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+    "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+    "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+    "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+    "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now"
   ],
   "seen_titles": [
-    "one piece manga chapter 1182 faces a delay after eiichiro oda's update",
-    "the legend of zelda: tears of the kingdom – mineru’s construct amiibo launches september 17",
-    "the legend of zelda: tears of the kingdom 'mineru's construct' amiibo is finally getting released",
-    "the rings of power officially reveals first look at sauron & confirms season 3 release date",
     "tokyo game show 2026 teaser video; giveaway campaign and first wave of influencers announced",
     "patlabor the case files launches this summer",
     "one piece manga chapter 1183 faces a delay after eiichiro oda's update",
@@ -10001,13 +9997,13 @@
     "fortnite officially teams up with avengers: doomsday for exclusive trailer",
     "post malone's weird card game announcement actually makes a lot of sense",
     "phasmophobia's final update of 2026 reworks 42 edgefield road and brings back krampus",
-    "the witcher 4 racks up 1 million wishlists in less than a day after lady gaga reveal"
+    "the witcher 4 racks up 1 million wishlists in less than a day after lady gaga reveal",
+    "escape from tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+    "ubisoft is officially shutting down its new rainbow six game in 2027",
+    "nway, dev behind power rangers: battle for the grid, is shutting down",
+    "final fantasy tactics writer's next game lost order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
   ],
   "seen_story_keys": [
-    "da04a79361a02e0b63400fa8d1d5312206497a08",
-    "6db2aea7bb694e1ece4e418973629b0cc50e57df",
-    "471de45144cd445cee1c8b8b2c0f6eafec845bed",
-    "e854a60f126c08aac2e19dfa4df21baa5a3477ad",
     "b38955ec9bc987bc1b072454773fdf2ed236aba9",
     "c0846d2e01b4918a643fab91a3eb39da9f813dfe",
     "9aed0d1e88bd0f905cf3be9899f8a7718775df70",
@@ -15003,6 +14999,10 @@
     "f7ffbe0ee655ca2eceb43b9e6d246c2d52e5d5f1",
     "cc60d91978f27aef7e77c0688b22769058c42ee3",
     "54b8ebcfa2541ec65aa789a6264a3c38dee4a545",
-    "cf91cd6fac630c69cd929280d4efbb66af476255"
+    "cf91cd6fac630c69cd929280d4efbb66af476255",
+    "769f101001e8c240f82e29434e9068dc4e5a3b25",
+    "7a51d813309662ce7c9496664e7dec214d3ac135",
+    "330844c4d0407e39acd385a894f97f61d641999a",
+    "f1a8c87262016325e197bf09d9688029abb2fde5"
   ]
 }
