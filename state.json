@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/next-stellar-blade-and-project-spirits-details-to-be-revealed-in-2026",
-    "https://gamerant.com/zelda-tears-of-the-kingdom-mineru-amiibo/",
-    "https://www.pushsquare.com/news/2026/05/sega-cancels-super-game-project-and-moves-away-from-live-service",
-    "https://www.rockpapershotgun.com/war-is-coming-to-whiskerwood-the-city-builders-next-patch-brings-ship-construction-naval-combat-and-island-defences",
     "https://www.videogameschronicle.com/news/sega-has-canceled-development-of-its-super-game-as-it-pivots-away-from-f2p/",
     "https://gamerant.com/arc-raiders-patch-notes-may-2026-update/",
     "https://www.gematsu.com/2026/05/two-player-co-op-roguelite-city-builder-kingfish-announced-for-consoles-pc",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/genshin-impact-7-3-release-date-time-maintenance-countdown-tsaritsa-banner/",
     "https://www.gamespot.com/articles/46-years-later-pac-mans-world-is-getting-much-bigger/",
     "https://www.purexbox.com/news/2026/12/heres-your-first-look-at-gameplay-of-racers-paradise-forza-horizons-biggest-expansion-map-to-date",
-    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+    "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+    "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
+    "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
+    "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
+    "https://gamerant.com/fortnite-cyclops-doctor-doom-skins-item-shop-release-time-date-avengers-doomsday/"
   ],
   "seen_titles": [
-    "next stellar blade and project spirits details to be revealed in 2026",
-    "nintendo reveals new zelda amiibo",
-    "sega cancels super game project and moves away from live service",
-    "war is coming to whiskerwood: the city builder's next patch brings ship construction, naval combat, and island defences",
     "sega has canceled development of its ‘super game’, as it pivots away from live service games",
     "arc raiders reveals patch notes for 1.28.0 update",
     "two-player co-op roguelite city-builder kingfish announced for consoles, pc",
@@ -10001,13 +9997,13 @@
     "genshin 7.3 countdown (release date & time)",
     "46 years later, pac-man’s world is getting much bigger",
     "here's your first look at gameplay of racers paradise, forza horizon's biggest expansion map to date",
-    "larian sets divinity gameplay reveal, says it ‘makes baldurâ€™s gate 3 look like a linear game’"
+    "larian sets divinity gameplay reveal, says it ‘makes baldurâ€™s gate 3 look like a linear game’",
+    "monster jam mania looks like goofy ps5 fun",
+    "fire emblem: fortune's weave (version 1.2.0) now live, here are the full patch notes",
+    "new york game awards 2027 nominees revealed alongside three new categories",
+    "fortnite doctor doom & cyclops skins release time (avengers: doomsday collaboration)"
   ],
   "seen_story_keys": [
-    "6ab520c44735fecddf46a97d17619e88d270796f",
-    "76787c22d4ccb698dd48cfbc4f0020dd6310ddfc",
-    "ec21b8ef2324f1232965911e77db4a47b668ec72",
-    "295e66b57f5b4ed0fdcdfef06311eb5a2068cfaf",
     "0240bdac2350065768ff905cb2116a399ff096fb",
     "acce7987a892adc1bfb79a3525625b77b41ed6ae",
     "c0ef5f58d5e22b56dfc9737b874e7c23a3177a31",
@@ -15003,6 +14999,10 @@
     "7f5de01fc4dc9bc9175ad63c0f66008753da5928",
     "a242c883f425b630bad93ed47973384f1e5ea06c",
     "dcd928b3daf146c0b0c4cd9d640dfc6fb2564654",
-    "5bc33652562fd9406c4461aa13a19d82be0be29a"
+    "5bc33652562fd9406c4461aa13a19d82be0be29a",
+    "0e3da1b04ed4854028aa038e05edc892877d9aae",
+    "bf53fddfb63bc51083a232f4201656e258a3ac2f",
+    "2853cf320c624d9feda8aed795c148fe95e272ff",
+    "665cc5605e3390e1209590f1304af8db8114bff3"
   ]
 }
