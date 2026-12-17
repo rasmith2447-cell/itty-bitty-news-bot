@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pushsquare.com/news/2026/05/excellent-co-op-brawler-absolum-now-has-full-cross-play-support-across-all-platforms",
-    "https://www.pcgamer.com/gaming-industry/after-his-shock-retirement-last-year-legendary-former-tekken-boss-has-landed-at-one-of-japans-biggest-fighting-game-publishers/",
-    "https://www.polygon.com/avatar-fire-and-ash-streaming-release-date-disney-plus/",
-    "https://www.polygon.com/marvel-visionquest-release-date-disney-plus-wandavision-mcu/",
     "https://www.polygon.com/sega-super-game-officially-canceled/",
     "https://www.pcgamer.com/gaming-industry/sega-has-canceled-its-live-service-super-game-due-to-intensifying-market-competition-and-i-really-really-hope-its-a-sign-that-the-industry-is-finally-correcting-itself/",
     "https://www.nintendolife.com/news/2026/05/captain-tsubasa-2-world-fighters-reveals-august-2026-kick-off-for-switch",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/sony-shows-how-playstation-5-tests-protect-your-console/",
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
     "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
-    "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes"
+    "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+    "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+    "https://www.gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6/",
+    "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+    "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch"
   ],
   "seen_titles": [
-    "excellent co-op brawler absolum now has full cross-play support across all platforms",
-    "after his shock retirement last year, legendary former tekken boss has landed at one of japan's biggest fighting game publishers",
-    "james cameron’s avatar: fire and ash is finally heading to disney plus in june",
-    "marvel's wandavision sequel gets a disney plus release date",
     "sega's \"super game\" is canceled, but classic reboots live on",
     "sega has canceled its live service 'super game' due to 'intensifying market competition,' and i really, really hope it's a sign that the industry is finally correcting itself",
     "captain tsubasa 2: world fighters reveals august 2026 kick-off for switch",
@@ -10001,13 +9997,13 @@
     "sony shows how playstation 5 tests protect your console",
     "the first 10 gta 6 mods we want when it comes to pc",
     "path of exile 2 patch should make your armies much less expensive",
-    "professor layton and the new world of steam update incoming, here are the patch notes"
+    "professor layton and the new world of steam update incoming, here are the patch notes",
+    "'this is going to be a bloodbath': wow: forever's upcoming permadeath mode has players worried blizzard is dropping it too early",
+    "first person fighter jet gameplay in gta 6",
+    "gta 6 stole the most players from minecraft",
+    "stranger than heaven unusually leaves would-be pc players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch"
   ],
   "seen_story_keys": [
-    "d6d222654571df2d7c9e1f690327c43acc10d9d1",
-    "a8a275edb6aec041787bb6bfff6e25dd4471e5eb",
-    "d82f074c2b3f593006334f9f40a8bddaa71119b5",
-    "22adc022e58c95d5dd3ab49686946d62ea1f5f87",
     "f24c7f244ad69bf60114e7492cd161ad15514929",
     "fbc2c8c4f0071cc66941bbd0d9e6309b1eb4d5d7",
     "d573082f5d1747aee8f89c6acf5b039476416f01",
@@ -15003,6 +14999,10 @@
     "b86dfed935186d1cb7f68b09d5a69a82fedfc763",
     "99fad4c4ab0f9ed2eeda63cc46205fb81e30ff1b",
     "eb76a2d29c92614f3b880bf5b9cc141d747eb010",
-    "5c99e75c1f7715be97aa12022d558b66332a5e40"
+    "5c99e75c1f7715be97aa12022d558b66332a5e40",
+    "e7ac78dc3795ee2d15101e085b6ded0e006daa16",
+    "63e0d6f2df41ba825640169b34a9060e1e159d1e",
+    "0f2cfa4f6e8a6cff8ccb07a7b77a3025b916b3b1",
+    "1c8c59994e1b30c6d37383b1ed9f38314d5a37bc"
   ]
 }
