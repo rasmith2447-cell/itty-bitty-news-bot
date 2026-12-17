@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/project-hail-mary-ryan-gosling-streaming-debut-surprise/",
-    "https://gamerant.com/marvel-rivals-season-8-devil-dinosaur-cyclops-release/",
-    "https://gamerant.com/metroid-dread-mercurysteam-dev-layoffs/",
-    "https://www.polygon.com/henry-cavills-live-action-voltron-movie-is-reportedly-skipping-theaters-and-fans-arent-happy/",
     "https://www.gamespot.com/articles/gang-of-dragon-developers-website-gets-whacked/1100-6539904/?ftag=CAD-01-10abi2f",
     "https://www.gematsu.com/2026/05/captain-tsubasa-ii-world-fighters-launches-august-27-in-japan-august-28-worldwide",
     "https://www.pcgamer.com/gaming-industry/gang-of-dragon-studio-website-disappears-without-notice-as-netease-funding-dries-up/",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
     "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
     "https://www.gematsu.com/2026/12/anime-rilakkuma-goyururi-chara-cross-announced-for-switch-2-switch",
-    "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes"
+    "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+    "https://www.gematsu.com/2026/12/village-in-the-shade-dlc-invasive-species-announced",
+    "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
+    "https://www.gematsu.com/2026/12/disgaea-7-vows-of-the-virtueless-dlc-even-more-bonus-stories-and-ultimate-edition-announced",
+    "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027"
   ],
   "seen_titles": [
-    "project hail mary's streaming release date has finally arrived on amazon prime video",
-    "marvel rivals confirms two new heroes for season 8",
-    "metroid dread developer hit with layoffs",
-    "amazon’s voltron reboot is headed straight to prime video",
     "gang of dragon developer's website gets whacked",
     "captain tsubasa ii: world fighters launches august 27 in japan, august 28 worldwide",
     "gang of dragon studio website disappears without notice as netease funding dries up",
@@ -10001,13 +9997,13 @@
     "gungrave g.o.r.e: blood heat launches march 25, 2027",
     "the legend of heroes: trails beyond the horizon ii announced for ps5, switch 2, and pc",
     "anime rilakkuma goyururi chara cross announced for switch 2, switch",
-    "path of exile 2 hasn't even been out for a week, but grinding gear games is already supporting it with a long list of fixes"
+    "path of exile 2 hasn't even been out for a week, but grinding gear games is already supporting it with a long list of fixes",
+    "village in the shade dlc ‘invasive species’ announced",
+    "the detectorist guild launches february 25, 2027",
+    "disgaea 7: vows of the virtueless dlc ‘even more bonus stories’ and ultimate edition announced",
+    "toxic crusaders launches april 1, 2027"
   ],
   "seen_story_keys": [
-    "9f091874e6cd78a044fec8df0e39ee1e6dbad66b",
-    "7cc7e0ee6cbabd18cf82288ceef7604681ad2d2b",
-    "34dc1d90816814ab956e134afe5112cda5784e9a",
-    "2059c959d636491d3c80fc036a6523a2589cb263",
     "323dbc4cf4b397324e6b3179e135317cd12696c8",
     "ae89fe908fbd2ed8aa868f9128a17d6c42a9321a",
     "81b1b0462f73e6750e02818742c5232ec83c1bac",
@@ -15003,6 +14999,10 @@
     "6fe4c0e7c4e05415d1fa57cc733b73dffcb8e375",
     "0f24848619e4d588ec7977ea39eabd88afb63896",
     "2779c718c21c1aacb610e4fcaef820d0ce0c9c3a",
-    "b3b94692fe27638b4539088c338ba56819bc0ce1"
+    "b3b94692fe27638b4539088c338ba56819bc0ce1",
+    "32c1fe0fbf58c846b3f164777c9c9e6261561afc",
+    "ab9ebbc6d4748376b6c055dab921fad56b5c4f8f",
+    "aef9ae8e280ed53cac1005b939ca0aaa2254367a",
+    "c1da9c8bdc8da86eb491d6f0774034c7801e474e"
   ]
 }
