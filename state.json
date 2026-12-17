@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.eurogamer.net/harada-vs-studio-snk-tekken",
-    "https://www.pushsquare.com/news/2026/05/with-stellar-blade-2s-reveal-near-real-life-eve-returned-to-dev-shift-up",
-    "https://www.polygon.com/marvel-rivals-season-8-devil-dinosaur-cyclops-doomsday/",
-    "https://www.gematsu.com/2026/05/deadzone-rogue-2-announced-for-ps5-xbox-series-and-pc",
     "https://www.polygon.com/project-hail-mary-ryan-gosling-streaming-debut-surprise/",
     "https://gamerant.com/marvel-rivals-season-8-devil-dinosaur-cyclops-release/",
     "https://gamerant.com/metroid-dread-mercurysteam-dev-layoffs/",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
     "https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc",
     "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-    "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set"
+    "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+    "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
+    "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
+    "https://www.gematsu.com/2026/12/anime-rilakkuma-goyururi-chara-cross-announced-for-switch-2-switch",
+    "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes"
   ],
   "seen_titles": [
-    "tekken director katsuhiro harada is back, but this time at his own studio backed by old fighting game rival snk",
-    "with stellar blade 2's reveal near, real-life eve returned to dev shift up",
-    "marvel rivals season 8 adds devil dinosaur in major update",
-    "deadzone: rogue 2 announced for ps5, xbox series, and pc",
     "project hail mary's streaming release date has finally arrived on amazon prime video",
     "marvel rivals confirms two new heroes for season 8",
     "metroid dread developer hit with layoffs",
@@ -10001,13 +9997,13 @@
     "castlevania: belmont's curse update (version 1.1.5) out now for switch",
     "sunsoft is back! retro game selection 3 announced for ps5, switch, and pc",
     "mega man: dual override english voice actors officially revealed",
-    "mega man: dual override's ps5, ps4 release date has been set"
+    "mega man: dual override's ps5, ps4 release date has been set",
+    "gungrave g.o.r.e: blood heat launches march 25, 2027",
+    "the legend of heroes: trails beyond the horizon ii announced for ps5, switch 2, and pc",
+    "anime rilakkuma goyururi chara cross announced for switch 2, switch",
+    "path of exile 2 hasn't even been out for a week, but grinding gear games is already supporting it with a long list of fixes"
   ],
   "seen_story_keys": [
-    "17a40056d2feffd48fc43379c52296255ac74124",
-    "faf34aebfc22250c50afbd5c66379ac6a1d64028",
-    "0190edc258dd128ed636390dde323201106c62ec",
-    "7e378282332ef45146ac5aba7219b5bce94a1067",
     "9f091874e6cd78a044fec8df0e39ee1e6dbad66b",
     "7cc7e0ee6cbabd18cf82288ceef7604681ad2d2b",
     "34dc1d90816814ab956e134afe5112cda5784e9a",
@@ -15003,6 +14999,10 @@
     "fb09d390c890e554057d64e793c3c83b81bc8c0c",
     "4c689cab2b666c8292e346c9cad711da84fdc400",
     "03ddf792c8f6d7fe2eb13fff99ab0bc5f43ee443",
-    "b3fe7bf1e81af7a2007e3442b5211077a0e9bafd"
+    "b3fe7bf1e81af7a2007e3442b5211077a0e9bafd",
+    "6fe4c0e7c4e05415d1fa57cc733b73dffcb8e375",
+    "0f24848619e4d588ec7977ea39eabd88afb63896",
+    "2779c718c21c1aacb610e4fcaef820d0ce0c9c3a",
+    "b3b94692fe27638b4539088c338ba56819bc0ce1"
   ]
 }
