@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/snk-establishes-vs-studio-led-by-katsuhiro-harada",
-    "https://www.gematsu.com/2026/05/nba-the-run-launches-june-9",
-    "https://www.rockpapershotgun.com/hark-segas-mysterious-and-vague-super-game-is-dead-though-its-jet-set-radio-and-crazy-taxi-reboots-live-on",
-    "https://www.eurogamer.net/gta-6-developer-rockstar-union-busting-legal-proceedings",
     "https://www.eurogamer.net/harada-vs-studio-snk-tekken",
     "https://www.pushsquare.com/news/2026/05/with-stellar-blade-2s-reveal-near-real-life-eve-returned-to-dev-shift-up",
     "https://www.polygon.com/marvel-rivals-season-8-devil-dinosaur-cyclops-doomsday/",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
     "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
     "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
-    "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of"
+    "https://www.pushsquare.com/news/2026/12/bungies-next-step-in-saving-marathon-is-to-make-it-free-to-play-kind-of",
+    "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+    "https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc",
+    "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+    "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set"
   ],
   "seen_titles": [
-    "snk establishes vs studio led by katsuhiro harada",
-    "nba the run launches june 9",
-    "hark! sega's mysterious and vague \"super game\" is dead, though its jet set radio and crazy taxi reboots live on",
-    "mps accuse gta 6 developer rockstar of obstructing legal processes, as battle over 'union-busting' dismissals continues",
     "tekken director katsuhiro harada is back, but this time at his own studio backed by old fighting game rival snk",
     "with stellar blade 2's reveal near, real-life eve returned to dev shift up",
     "marvel rivals season 8 adds devil dinosaur in major update",
@@ -10001,13 +9997,13 @@
     "mega man: dual override launches april 23, 2027",
     "world of warcraft forever's hardcore mode launches february 4",
     "marathon ‘free starter edition’ announced",
-    "bungie's next step in saving marathon is to make it free-to-play, kind of"
+    "bungie's next step in saving marathon is to make it free-to-play, kind of",
+    "castlevania: belmont's curse update (version 1.1.5) out now for switch",
+    "sunsoft is back! retro game selection 3 announced for ps5, switch, and pc",
+    "mega man: dual override english voice actors officially revealed",
+    "mega man: dual override's ps5, ps4 release date has been set"
   ],
   "seen_story_keys": [
-    "9d21df2922f612e1b1c4b1d182c5437208a4944c",
-    "28ce9c4d6ce569413a1dfeeda7ce3c4fad56c476",
-    "c4a0c3d8f9480370b6a1253fbd05c2564f74ff87",
-    "b1fd660cf664a5fd574c5b64a8e527aabd02b9e2",
     "17a40056d2feffd48fc43379c52296255ac74124",
     "faf34aebfc22250c50afbd5c66379ac6a1d64028",
     "0190edc258dd128ed636390dde323201106c62ec",
@@ -15003,6 +14999,10 @@
     "b368ddaf4b2dfb1e8b6d33fcd942439ace42adca",
     "cac8b03e62347e6addce167fc4c05cf25eb8fe27",
     "a233a6986050dddee4d0f38bca829731643cac41",
-    "ea2f91579d672cebc06d4035bfd02bad6a7f5a4b"
+    "ea2f91579d672cebc06d4035bfd02bad6a7f5a4b",
+    "fb09d390c890e554057d64e793c3c83b81bc8c0c",
+    "4c689cab2b666c8292e346c9cad711da84fdc400",
+    "03ddf792c8f6d7fe2eb13fff99ab0bc5f43ee443",
+    "b3fe7bf1e81af7a2007e3442b5211077a0e9bafd"
   ]
 }
