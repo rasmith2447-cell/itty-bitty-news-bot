@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gamespot.com/articles/gang-of-dragon-developers-website-gets-whacked/1100-6539904/?ftag=CAD-01-10abi2f",
-    "https://www.gematsu.com/2026/05/captain-tsubasa-ii-world-fighters-launches-august-27-in-japan-august-28-worldwide",
-    "https://www.pcgamer.com/gaming-industry/gang-of-dragon-studio-website-disappears-without-notice-as-netease-funding-dries-up/",
-    "https://gamerant.com/judas-game-update-ken-levine-bioshock/",
     "https://www.pushsquare.com/news/2026/05/excellent-co-op-brawler-absolum-now-has-full-cross-play-support-across-all-platforms",
     "https://www.pcgamer.com/gaming-industry/after-his-shock-retirement-last-year-legendary-former-tekken-boss-has-landed-at-one-of-japans-biggest-fighting-game-publishers/",
     "https://www.polygon.com/avatar-fire-and-ash-streaming-release-date-disney-plus/",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/village-in-the-shade-dlc-invasive-species-announced",
     "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
     "https://www.gematsu.com/2026/12/disgaea-7-vows-of-the-virtueless-dlc-even-more-bonus-stories-and-ultimate-edition-announced",
-    "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027"
+    "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027",
+    "https://gamerant.com/sony-shows-how-playstation-5-tests-protect-your-console/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+    "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
+    "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes"
   ],
   "seen_titles": [
-    "gang of dragon developer's website gets whacked",
-    "captain tsubasa ii: world fighters launches august 27 in japan, august 28 worldwide",
-    "gang of dragon studio website disappears without notice as netease funding dries up",
-    "where is judas, the upcoming first-person shooter from bioshock creator ken levine?",
     "excellent co-op brawler absolum now has full cross-play support across all platforms",
     "after his shock retirement last year, legendary former tekken boss has landed at one of japan's biggest fighting game publishers",
     "james cameron’s avatar: fire and ash is finally heading to disney plus in june",
@@ -10001,13 +9997,13 @@
     "village in the shade dlc ‘invasive species’ announced",
     "the detectorist guild launches february 25, 2027",
     "disgaea 7: vows of the virtueless dlc ‘even more bonus stories’ and ultimate edition announced",
-    "toxic crusaders launches april 1, 2027"
+    "toxic crusaders launches april 1, 2027",
+    "sony shows how playstation 5 tests protect your console",
+    "the first 10 gta 6 mods we want when it comes to pc",
+    "path of exile 2 patch should make your armies much less expensive",
+    "professor layton and the new world of steam update incoming, here are the patch notes"
   ],
   "seen_story_keys": [
-    "323dbc4cf4b397324e6b3179e135317cd12696c8",
-    "ae89fe908fbd2ed8aa868f9128a17d6c42a9321a",
-    "81b1b0462f73e6750e02818742c5232ec83c1bac",
-    "2d82b8e993f992babdf00106b35290b7a7038624",
     "d6d222654571df2d7c9e1f690327c43acc10d9d1",
     "a8a275edb6aec041787bb6bfff6e25dd4471e5eb",
     "d82f074c2b3f593006334f9f40a8bddaa71119b5",
@@ -15003,6 +14999,10 @@
     "32c1fe0fbf58c846b3f164777c9c9e6261561afc",
     "ab9ebbc6d4748376b6c055dab921fad56b5c4f8f",
     "aef9ae8e280ed53cac1005b939ca0aaa2254367a",
-    "c1da9c8bdc8da86eb491d6f0774034c7801e474e"
+    "c1da9c8bdc8da86eb491d6f0774034c7801e474e",
+    "b86dfed935186d1cb7f68b09d5a69a82fedfc763",
+    "99fad4c4ab0f9ed2eeda63cc46205fb81e30ff1b",
+    "eb76a2d29c92614f3b880bf5b9cc141d747eb010",
+    "5c99e75c1f7715be97aa12022d558b66332a5e40"
   ]
 }
