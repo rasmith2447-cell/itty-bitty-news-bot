@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gamespot.com/articles/one-of-steams-breakout-roguelites-is-getting-a-sequel/1100-6539884/?ftag=CAD-01-10abi2f",
-    "https://www.nintendolife.com/news/2026/05/former-tekken-boss-establishes-new-studio-under-snk-corporation",
-    "https://gamerant.com/steam-machine-features-price-apps-emulation-new-valve-game/",
-    "https://www.gematsu.com/2026/05/2-5d-story-driven-turn-based-rpg-echoes-of-the-flame-announced-for-pc",
     "https://www.nintendolife.com/news/2026/05/sega-explains-why-exactly-it-cancelled-its-super-game",
     "https://www.gematsu.com/2026/05/pixel-art-2-5d-narrative-adventure-beyond-the-plastic-wall-announced-for-pc",
     "https://www.gematsu.com/2026/05/high-octane-2d-gun-fu-action-game-noir-bloom-announced-for-pc",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
     "https://gamerant.com/world-of-warcraft-wow-forever-raid-changes-boss-buffs-wild-king-nythus/",
     "https://www.gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027",
-    "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2"
+    "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+    "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
+    "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
+    "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027",
+    "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month"
   ],
   "seen_titles": [
-    "one of steam’s breakout roguelites is getting a sequel",
-    "former tekken boss establishes new studio under snk corporation",
-    "after 181 days of waiting, it’s clear as day that valve’s steam machine needs to tick these 4 boxes",
-    "2.5d story-driven turn-based rpg echoes of the flame announced for pc",
     "sega explains why exactly it cancelled its \"super game\"",
     "pixel art 2.5d narrative adventure beyond the plastic wall announced for pc",
     "‘high-octane 2d gun-fu action game’ noir bloom announced for pc",
@@ -10001,13 +9997,13 @@
     "touhou project fighting game touhou niku danmaku announced for pc",
     "new world of warcraft: forever patch actually made the game harder",
     "ever after again: a stories adventure adds switch 2 version, launches january 28, 2027",
-    "caves of qud gets a surprise free upgrade for switch 2"
+    "caves of qud gets a surprise free upgrade for switch 2",
+    "injustice 3 \"first broadcast\" teased for january 2027",
+    "konosuba – god’s blessing on this wonderful world! prosperity to this beloved town! launches february 28, 2027 in japan",
+    "dragon quest monsters: the withered world free update announced for early january 2027",
+    "dragon quest monsters: the withered world is getting a free update early next month"
   ],
   "seen_story_keys": [
-    "8b68174471aa93f2500d722fac15879a8f1f6026",
-    "09d3e863bb2402c218a8bf0c7df671ef9d240206",
-    "e3b03e527ea102eb79d04e8f224c2dbae10d0e62",
-    "b84cc47813b0d259bf250a57bd69471567e23349",
     "8b0b64cecc6d46e8adf55bfa8aefd574b04a2c7a",
     "46cc633fbf4fd46fe5084073f53cad3c78aca966",
     "11d461c8efa1d1ef70c54186efa4fbf7252ea157",
@@ -15003,6 +14999,10 @@
     "696377c9bf591f9d5f2585aaab0ea247b413c57e",
     "9e5e213cdcddaf9ca8a48999237d65306bb6c079",
     "8d73a1a59e8d53852dc8c435eb2f8c805843966e",
-    "871653bb4d3c56eab187a24fd2bba49c74cbc98e"
+    "871653bb4d3c56eab187a24fd2bba49c74cbc98e",
+    "253ee259e349f8acf988a187aa02d55594dfd9f8",
+    "1c91f95521b54f07fd95c175c50c4f91e220e169",
+    "71c6b11f7e35bd59bd996055f3a7ca39dc6840e2",
+    "56a0fe73d51a21dd939882277efd626267ea18d6"
   ]
 }
