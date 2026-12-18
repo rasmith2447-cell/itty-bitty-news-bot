@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.nintendolife.com/news/2026/05/sega-explains-why-exactly-it-cancelled-its-super-game",
-    "https://www.gematsu.com/2026/05/pixel-art-2-5d-narrative-adventure-beyond-the-plastic-wall-announced-for-pc",
-    "https://www.gematsu.com/2026/05/high-octane-2d-gun-fu-action-game-noir-bloom-announced-for-pc",
-    "https://www.polygon.com/henry-cavill-live-action-voltron-movie-streaming-release/",
     "https://www.purexbox.com/features/talking-point-one-year-later-what-do-you-think-of-doom-the-dark-ages",
     "https://www.nintendolife.com/news/2026/05/we-will-continue-to-pay-close-attention-level-5-issues-a-warning-against-piracy",
     "https://www.purexbox.com/news/2026/05/forza-horizon-6-progression-methods-detailed-including-a-new-horizon-play-feature",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
     "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
     "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027",
-    "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month"
+    "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
+    "https://gamerant.com/legend-zelda-nintendo-direct-release-time-date-when/",
+    "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+    "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/",
+    "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep"
   ],
   "seen_titles": [
-    "sega explains why exactly it cancelled its \"super game\"",
-    "pixel art 2.5d narrative adventure beyond the plastic wall announced for pc",
-    "‘high-octane 2d gun-fu action game’ noir bloom announced for pc",
-    "amazon’s voltron reboot is headed straight to prime video",
     "talking point: one year later, what do you think of doom: the dark ages?",
     "\"we will continue to pay close attention\" - level-5 issues a warning against piracy",
     "forza horizon 6 progression methods detailed, including a new 'horizon play' feature",
@@ -10001,13 +9997,13 @@
     "injustice 3 \"first broadcast\" teased for january 2027",
     "konosuba – god’s blessing on this wonderful world! prosperity to this beloved town! launches february 28, 2027 in japan",
     "dragon quest monsters: the withered world free update announced for early january 2027",
-    "dragon quest monsters: the withered world is getting a free update early next month"
+    "dragon quest monsters: the withered world is getting a free update early next month",
+    "new legend of zelda nintendo direct officially announced",
+    "007 first light sequel in development",
+    "the legend of zelda movie's official reveal coming in new nintendo direct",
+    "'competition keeps you sharp' — io interactive ceo reacts to gta 6's game awards sweep"
   ],
   "seen_story_keys": [
-    "8b0b64cecc6d46e8adf55bfa8aefd574b04a2c7a",
-    "46cc633fbf4fd46fe5084073f53cad3c78aca966",
-    "11d461c8efa1d1ef70c54186efa4fbf7252ea157",
-    "2059c959d636491d3c80fc036a6523a2589cb263",
     "5caee1acbaf23164394eb2108cff81d72f810d6e",
     "fbf3a438ce513983c4478ee44b6fb50123cea0fa",
     "17de511b602927067860ce7fa851ff38d360f9a3",
@@ -15003,6 +14999,10 @@
     "253ee259e349f8acf988a187aa02d55594dfd9f8",
     "1c91f95521b54f07fd95c175c50c4f91e220e169",
     "71c6b11f7e35bd59bd996055f3a7ca39dc6840e2",
-    "56a0fe73d51a21dd939882277efd626267ea18d6"
+    "56a0fe73d51a21dd939882277efd626267ea18d6",
+    "549baee143242973d28fb6d2838f4810f0da0504",
+    "cd92f56700057633ec8b67712800d0440e3f2274",
+    "6c51418d0af395411e2621fce058b8d5841992d7",
+    "bba90ad836c53c97e78f6a6eaa3709a85cd4c49f"
   ]
 }
