@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.purexbox.com/features/talking-point-one-year-later-what-do-you-think-of-doom-the-dark-ages",
-    "https://www.nintendolife.com/news/2026/05/we-will-continue-to-pay-close-attention-level-5-issues-a-warning-against-piracy",
-    "https://www.purexbox.com/news/2026/05/forza-horizon-6-progression-methods-detailed-including-a-new-horizon-play-feature",
-    "https://www.nintendolife.com/news/2026/05/absolums-latest-patch-sees-full-cross-play-support-join-the-fight",
     "https://www.gamespot.com/articles/sega-cancels-super-game-but-new-crazy-taxi-and-jet-set-radio-are-still-coming/1100-6539891/?ftag=CAD-01-10abi2f",
     "https://www.gematsu.com/2026/05/garfield-escape-from-monday-announced-for-ps5-xbox-series-switch-and-pc",
     "https://www.gematsu.com/2026/05/serpents-gaze-launches-in-early-access-on-may-25",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/legend-zelda-nintendo-direct-release-time-date-when/",
     "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
     "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/",
-    "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep"
+    "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+    "https://gamerant.com/the-apothecary-diaries-season-3-part-2-release-date-what-to-expect/",
+    "https://gamerant.com/bioshock-remake-passed-milestone/",
+    "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing",
+    "https://gamerant.com/final-fantasy-10-producer-influence-25-years-later/"
   ],
   "seen_titles": [
-    "talking point: one year later, what do you think of doom: the dark ages?",
-    "\"we will continue to pay close attention\" - level-5 issues a warning against piracy",
-    "forza horizon 6 progression methods detailed, including a new 'horizon play' feature",
-    "absolum's latest patch sees full cross-play support join the fight",
     "sega cancels super game, but new crazy taxi and jet set radio are still coming",
     "garfield: escape from monday announced for ps5, xbox series, switch, and pc",
     "serpent’s gaze launches in early access on may 25",
@@ -10001,13 +9997,13 @@
     "new legend of zelda nintendo direct officially announced",
     "007 first light sequel in development",
     "the legend of zelda movie's official reveal coming in new nintendo direct",
-    "'competition keeps you sharp' — io interactive ceo reacts to gta 6's game awards sweep"
+    "'competition keeps you sharp' — io interactive ceo reacts to gta 6's game awards sweep",
+    "the apothecary diaries season 3 part 2 release date and what to expect",
+    "bioshock remake has already passed a major milestone",
+    "new sony patent suggests ps6 may go even harder on ray tracing",
+    "final fantasy x producer discusses its influence 25 years later"
   ],
   "seen_story_keys": [
-    "5caee1acbaf23164394eb2108cff81d72f810d6e",
-    "fbf3a438ce513983c4478ee44b6fb50123cea0fa",
-    "17de511b602927067860ce7fa851ff38d360f9a3",
-    "fc16ad031000be98c092e72645770ed4a4d543d7",
     "03cdfcb18b18044aa10da94d933884e639aced92",
     "90c238426dd62c778e7a8a39f174b3fdfdfdc01d",
     "c246d4381d9672a6bd9c11b01e89084c29f3264d",
@@ -15003,6 +14999,10 @@
     "549baee143242973d28fb6d2838f4810f0da0504",
     "cd92f56700057633ec8b67712800d0440e3f2274",
     "6c51418d0af395411e2621fce058b8d5841992d7",
-    "bba90ad836c53c97e78f6a6eaa3709a85cd4c49f"
+    "bba90ad836c53c97e78f6a6eaa3709a85cd4c49f",
+    "ceb8e16f410f9eaf8df56cbfc00a6bf4702a6e99",
+    "d1c038d1db97a04ab64b9833bad1c30ee41ab3a2",
+    "7bcf5464a7f83b70e759159beb7ca92ee862be5b",
+    "26b59050ca32aec63a7aaa03bc4e6e015cbb457f"
   ]
 }
