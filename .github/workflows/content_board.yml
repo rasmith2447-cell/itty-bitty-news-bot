@@ -2,8 +2,17 @@ name: Itty Bitty Gaming News - Digest
 on:
   workflow_dispatch:
   schedule:
-    # Run every 30 minutes; digest.py guard allows posting near 7pm PT only.
-    - cron: "*/30 * * * *"
+    # GitHub throttles busy schedules (a "*/30" cron was only running 2-3 times a day),
+    # so aim every trigger at the evening send window instead, on odd minutes
+    # (the top/bottom of the hour is the busiest and gets delayed most).
+    # Hours are UTC; 0-7 UTC covers the evening in both PST and PDT.
+    # digest.py's guard decides whether it is actually time to post.
+    - cron: "11,41 0-7 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: digest-run
+  cancel-in-progress: false
 jobs:
   digest:
     runs-on: ubuntu-latest
@@ -23,6 +32,9 @@ jobs:
           CONTENT_BOARD_WEBHOOK_URL: ${{ secrets.CONTENT_BOARD_WEBHOOK_URL }}
         run: |
           echo "CONTENT_BOARD_WEBHOOK_URL=$([ -n "$CONTENT_BOARD_WEBHOOK_URL" ] && echo PRESENT || echo MISSING)"
+      # Posting window is 5:00pm-11:30pm Pacific (20:15 +/- 195 min). The FIRST run inside it
+      # posts; the once-per-day cache then blocks the rest. A wide window means a
+      # delayed/dropped GitHub run no longer means a missed day.
       - name: Run digest (posts to Discord)
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.CONTENT_BOARD_WEBHOOK_URL }}
@@ -31,9 +43,9 @@ jobs:
           DIGEST_TOP_N: "5"
           DIGEST_MAX_PER_SOURCE: "1"
           DIGEST_GUARD_TZ: "America/Los_Angeles"
-          DIGEST_GUARD_LOCAL_HOUR: "19"
-          DIGEST_GUARD_LOCAL_MINUTE: "0"
-          DIGEST_GUARD_WINDOW_MINUTES: "90"
+          DIGEST_GUARD_LOCAL_HOUR: "20"
+          DIGEST_GUARD_LOCAL_MINUTE: "15"
+          DIGEST_GUARD_WINDOW_MINUTES: "195"
           DIGEST_POST_ONCE_PER_DAY: "true"
           DIGEST_CACHE_FILE: ".digest_cache.json"
           DIGEST_EXPORT_FILE: "digest_latest.json"
@@ -46,13 +58,6 @@ jobs:
           FEED_URLS: ${{ vars.FEED_URLS }}
         run: |
           python digest.py
-      - name: Save digest cache
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add .digest_cache.json .gotw_cache.json .mailchimp_sent.json || true
-          git diff --staged --quiet || git commit -m "chore: update digest cache [skip ci]"
-          git push || true
       - name: Post to social media (OnlySocial)
         env:
           ONLYSOCIAL_TOKEN: ${{ secrets.ONLYSOCIAL_TOKEN }}
@@ -76,3 +81,28 @@ jobs:
           PODCAST_URL: "https://podcasts.apple.com/us/podcast/itty-bitty-gaming-news/id1711880008"
         run: |
           python mailchimp_send.py
+      - name: Save caches (runs last, even if an earlier step failed)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Add each file only if it exists. A single missing file used to make
+          # `git add` abort and stage NOTHING, which silently froze the cache.
+          for f in .digest_cache.json .gotw_cache.json .mailchimp_sent.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --staged --quiet; then
+            echo "No cache changes to save."
+            exit 0
+          fi
+          git commit -m "chore: update digest cache [skip ci]"
+          # The other bots push state.json all day, so rebase first and retry.
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Cache saved."
+              exit 0
+            fi
+            echo "Push attempt $i failed, retrying..."
+            sleep 5
+          done
+          echo "::warning::Could not save cache files after 3 attempts."
