@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/sega-super-game-officially-canceled/",
-    "https://www.pcgamer.com/gaming-industry/sega-has-canceled-its-live-service-super-game-due-to-intensifying-market-competition-and-i-really-really-hope-its-a-sign-that-the-industry-is-finally-correcting-itself/",
-    "https://www.nintendolife.com/news/2026/05/captain-tsubasa-2-world-fighters-reveals-august-2026-kick-off-for-switch",
-    "https://gamerant.com/phasmophobia-player-character-update-fixes-patch/",
     "https://www.gamespot.com/articles/one-of-steams-breakout-roguelites-is-getting-a-sequel/1100-6539884/?ftag=CAD-01-10abi2f",
     "https://www.nintendolife.com/news/2026/05/former-tekken-boss-establishes-new-studio-under-snk-corporation",
     "https://gamerant.com/steam-machine-features-price-apps-emulation-new-valve-game/",
@@ -4999,13 +4995,13 @@
     "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
     "https://www.gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6/",
     "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-    "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch"
+    "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+    "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+    "https://gamerant.com/world-of-warcraft-wow-forever-raid-changes-boss-buffs-wild-king-nythus/",
+    "https://www.gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027",
+    "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2"
   ],
   "seen_titles": [
-    "sega's \"super game\" is canceled, but classic reboots live on",
-    "sega has canceled its live service 'super game' due to 'intensifying market competition,' and i really, really hope it's a sign that the industry is finally correcting itself",
-    "captain tsubasa 2: world fighters reveals august 2026 kick-off for switch",
-    "phasmophobia devs promise fixes after recent player character update",
     "one of steam’s breakout roguelites is getting a sequel",
     "former tekken boss establishes new studio under snk corporation",
     "after 181 days of waiting, it’s clear as day that valve’s steam machine needs to tick these 4 boxes",
@@ -10001,13 +9997,13 @@
     "'this is going to be a bloodbath': wow: forever's upcoming permadeath mode has players worried blizzard is dropping it too early",
     "first person fighter jet gameplay in gta 6",
     "gta 6 stole the most players from minecraft",
-    "stranger than heaven unusually leaves would-be pc players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch"
+    "stranger than heaven unusually leaves would-be pc players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+    "touhou project fighting game touhou niku danmaku announced for pc",
+    "new world of warcraft: forever patch actually made the game harder",
+    "ever after again: a stories adventure adds switch 2 version, launches january 28, 2027",
+    "caves of qud gets a surprise free upgrade for switch 2"
   ],
   "seen_story_keys": [
-    "f24c7f244ad69bf60114e7492cd161ad15514929",
-    "fbc2c8c4f0071cc66941bbd0d9e6309b1eb4d5d7",
-    "d573082f5d1747aee8f89c6acf5b039476416f01",
-    "551a279febcc5c532341649934a192667c1bc714",
     "8b68174471aa93f2500d722fac15879a8f1f6026",
     "09d3e863bb2402c218a8bf0c7df671ef9d240206",
     "e3b03e527ea102eb79d04e8f224c2dbae10d0e62",
@@ -15003,6 +14999,10 @@
     "e7ac78dc3795ee2d15101e085b6ded0e006daa16",
     "63e0d6f2df41ba825640169b34a9060e1e159d1e",
     "0f2cfa4f6e8a6cff8ccb07a7b77a3025b916b3b1",
-    "1c8c59994e1b30c6d37383b1ed9f38314d5a37bc"
+    "1c8c59994e1b30c6d37383b1ed9f38314d5a37bc",
+    "696377c9bf591f9d5f2585aaab0ea247b413c57e",
+    "9e5e213cdcddaf9ca8a48999237d65306bb6c079",
+    "8d73a1a59e8d53852dc8c435eb2f8c805843966e",
+    "871653bb4d3c56eab187a24fd2bba49c74cbc98e"
   ]
 }
