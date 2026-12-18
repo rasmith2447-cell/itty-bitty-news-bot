@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gamespot.com/articles/sega-cancels-super-game-but-new-crazy-taxi-and-jet-set-radio-are-still-coming/1100-6539891/?ftag=CAD-01-10abi2f",
-    "https://www.gematsu.com/2026/05/garfield-escape-from-monday-announced-for-ps5-xbox-series-switch-and-pc",
-    "https://www.gematsu.com/2026/05/serpents-gaze-launches-in-early-access-on-may-25",
-    "https://www.pushsquare.com/news/2026/05/lies-of-p-2-still-at-early-stage-but-the-potential-is-promising",
     "https://www.eurogamer.net/star-wars-fate-of-the-old-republic-gen-ai-investment",
     "https://www.gematsu.com/2026/05/playstation-plus-game-catalog-and-classics-catalog-lineup-for-may-2026-announced",
     "https://www.rockpapershotgun.com/subnautica-2-is-steam-deck-verified-as-is-forza-horizon-6-mina-the-hollower-and-lego-batman-legacy-of-the-dark-knight",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/the-apothecary-diaries-season-3-part-2-release-date-what-to-expect/",
     "https://gamerant.com/bioshock-remake-passed-milestone/",
     "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing",
-    "https://gamerant.com/final-fantasy-10-producer-influence-25-years-later/"
+    "https://gamerant.com/final-fantasy-10-producer-influence-25-years-later/",
+    "https://gamerant.com/world-of-warcraft-forever-hotfix-live-2-new-cosmetics/",
+    "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+    "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+    "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
   ],
   "seen_titles": [
-    "sega cancels super game, but new crazy taxi and jet set radio are still coming",
-    "garfield: escape from monday announced for ps5, xbox series, switch, and pc",
-    "serpent’s gaze launches in early access on may 25",
-    "lies of p 2 still at early stage, but the potential is promising",
     "star wars: fate of the old republic secures large investment as director casey hudson seems to reject the use of gen-ai",
     "playstation plus game catalog and classics catalog lineup for may 2026 announced",
     "subnautica 2 is steam deck verified, as is forza horizon 6, mina the hollower, and lego batman: legacy of the dark knight",
@@ -10001,13 +9997,13 @@
     "the apothecary diaries season 3 part 2 release date and what to expect",
     "bioshock remake has already passed a major milestone",
     "new sony patent suggests ps6 may go even harder on ray tracing",
-    "final fantasy x producer discusses its influence 25 years later"
+    "final fantasy x producer discusses its influence 25 years later",
+    "world of warcraft: forever hotfix is now live with 2 new cosmetics",
+    "ace combat 8: wings of theve launches a free demo on steam",
+    "poncle announces four-player party game vampire party for pc, now available",
+    "'we messed something up,' epic says, as it removes palworld from its store just 3 days after launch and cancels a planned fortnite crossover"
   ],
   "seen_story_keys": [
-    "03cdfcb18b18044aa10da94d933884e639aced92",
-    "90c238426dd62c778e7a8a39f174b3fdfdfdc01d",
-    "c246d4381d9672a6bd9c11b01e89084c29f3264d",
-    "7750f177f405c6e86c902d34bc5d3a649ca9c025",
     "5aa16a8e3301d9fcf9ec0ad66eaa7546ed8a1332",
     "f853ace8848a6173cf61699f5380e9c76dbdb38f",
     "c5d23e46bc2cc43c1f4808659a798974a09acce6",
@@ -15003,6 +14999,10 @@
     "ceb8e16f410f9eaf8df56cbfc00a6bf4702a6e99",
     "d1c038d1db97a04ab64b9833bad1c30ee41ab3a2",
     "7bcf5464a7f83b70e759159beb7ca92ee862be5b",
-    "26b59050ca32aec63a7aaa03bc4e6e015cbb457f"
+    "26b59050ca32aec63a7aaa03bc4e6e015cbb457f",
+    "da287da03aad4fadb9ab592606edde7b1a384ec4",
+    "53b4d17643977bc24552c6116dcbb72bb69e9690",
+    "d9215ba337a9007a12b864f6c3ebfe9aba768db3",
+    "c423cc33bd343ef92d77360b500317522118d17d"
   ]
 }
