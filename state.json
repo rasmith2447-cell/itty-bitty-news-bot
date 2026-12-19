@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pushsquare.com/news/2026/05/007-first-light-now-ready-for-action-james-bond-ps5-game-goes-gold",
-    "https://www.pcgamer.com/games/strategy/turn-based-tactics-game-warhammer-40-000-mechanicus-2-will-release-next-week-to-coincide-with-a-warhammer-skulls-event-stacked-with-reveals/",
-    "https://www.gamesindustry.biz/night-street-games-cuts-jobs-after-last-flag-fails-to-achieve-the-financial-success-we-anticipated",
-    "https://www.nintendolife.com/news/2026/05/man-who-distributed-mario-shaped-illegal-drugs-gets-6-year-prison-sentence",
     "https://www.ign.com/articles/avatar-fire-and-ash-streaming-release-date",
     "https://www.polygon.com/zelda-movie-2027-release-date-change-nintendo/",
     "https://www.gematsu.com/2026/05/the-legend-of-zelda-live-action-film-release-date-moved-up-to-april-30-2027",
@@ -4999,13 +4995,13 @@
     "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
     "https://gamerant.com/world-of-warcraft-wow-blood-elves-red-eye-arcane-torrent-glyph-12-2-ptr/",
     "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-    "https://gamerant.com/runescape-dragonwilds-update-111-january-2027/"
+    "https://gamerant.com/runescape-dragonwilds-update-111-january-2027/",
+    "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+    "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+    "https://www.purexbox.com/news/2026/12/retro-fighters-unveils-s4-pro-controller-inc-tmr-sticks-and-ultra-low-latency-connection",
+    "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
   ],
   "seen_titles": [
-    "007 first light now ready for action, james bond ps5 game goes gold",
-    "turn-based tactics game warhammer 40,000: mechanicus 2 will release next week to coincide with a warhammer skulls event stacked with reveals",
-    "night street games cuts jobs after last flag fails to \"achieve the financial success we anticipated\"",
-    "man who distributed mario-shaped illegal drugs gets 6 year prison sentence",
     "disney sets an avatar: fire and ash streaming release date before the next movie is confirmed",
     "the legend of zelda movie just got a release date change, again",
     "the legend of zelda live-action film release date moved up to april 30, 2027",
@@ -10001,13 +9997,13 @@
     "naruto creator reveals story details for new manga, promises 2027 release",
     "world of warcraft officially adding 2 long-requested customization options in new patch",
     "bioshock remake passes 1 million wishlists less than a week after its game awards reveal",
-    "runescape: dragonwilds officially reveals big january 2027 update"
+    "runescape: dragonwilds officially reveals big january 2027 update",
+    "megabonk creator finally reveals their secret identity",
+    "megabonk developer's secret identity revealed to be youtuber danidev",
+    "retro fighters unveils s4 pro controller inc. tmr sticks and ultra low-latency connection",
+    "guild wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series"
   ],
   "seen_story_keys": [
-    "1c734775ca26e2fc52cc9fe09bd66099d7d7d9f3",
-    "36c9613b92746d5207332c60f1e879d24b2650ab",
-    "f2ed481a1f067f35101a8949b3faa50809cb2b07",
-    "b0e5eafe5539deb8ca0143de1b2f4ecda43dbcd8",
     "5ad183d13a6931f5a9ca7978bd872b4f1afa9a65",
     "5b17f00fcce800ed6583a85729fcabe969187360",
     "cf1b6b6bc3c9172654f64e03234c4e3df6d15dbe",
@@ -15003,6 +14999,10 @@
     "76cc2556e6af4ba436de20b212db36a58765514e",
     "c8621b2db8e1e7a0e59077b4aa12bcdd447e9e11",
     "6ba61fa9461a3d323178d5e2356c8ba4dbbe3515",
-    "db49f49096d3506530bacdc72299bf3cbe4c68bb"
+    "db49f49096d3506530bacdc72299bf3cbe4c68bb",
+    "7d3356c9576eef0125af26b9748e0116807c53eb",
+    "c4dd814d7cfef2f9922fe29e4f43e5a47d6748b8",
+    "f681f9877a08d00a7c944f2aba938e993825971e",
+    "1dac7cfa3cceb3c1affabe7e351caf8ef8834c68"
   ]
 }
