@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/bills-must-be-paid-steam-demo-chinese-clone-release-controversy/",
-    "https://www.gamespot.com/articles/capcom-is-excited-about-genai-is-still-ramping-up-hiring/1100-6539927/?ftag=CAD-01-10abi2f",
-    "https://www.polygon.com/playstation-plus-game-catalog-may-2026-star-wars-outlaws-red-dead-redemption-2/",
-    "https://www.purexbox.com/news/2026/05/judas-is-a-huge-amount-of-work-bioshock-creator-opens-up-about-making-new-xbox-fps",
     "https://www.gamespot.com/articles/forza-horizon-6-ps5-release-date/1100-6539924/?ftag=CAD-01-10abi2f",
     "https://www.gamesindustry.biz/mouse-pi-for-hire-publisher-playside-recoups-all-expenses-since-april-launch",
     "https://gamerant.com/ps5-scuf-omega-controller/",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/pokemon-go-tour-ultra-necrozma-silvally/",
     "https://gamerant.com/jujutsu-kaisen-season-4-release-date-october-2027-trailer/",
     "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
-    "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
+    "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+    "https://gamerant.com/world-of-warcraft-wow-forever-new-barrow-deeps-gear-items-how-to-get/",
+    "https://gamerant.com/halo-movie-warcraft-tv-show-skydance-announced/",
+    "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+    "https://www.purexbox.com/news/2026/12/talking-point-how-much-time-have-you-spent-gaming-on-xbox-consoles-this-year"
   ],
   "seen_titles": [
-    "the drama behind a steam game stolen two months before launch",
-    "capcom is excited about genai, is still ramping up hiring",
-    "playstation plus extra may 2026 free game catalog additions announced",
-    "'judas is a huge amount of work' - bioshock creator opens up about making new xbox fps",
     "when is forza horizon 6 ps5 release date? here is what microsoft has said",
     "mouse: p.i. for hire publisher playside recoups all expenses since april launch",
     "brand-new ps5 controller revealed",
@@ -10001,13 +9997,13 @@
     "pokemon go secretly confirms one of its strongest pokemon is coming",
     "jujutsu kaisen season 4 confirms october 2027 release date with new trailer",
     "naruto: ninja duel launches in 2027 worldwide",
-    "we're finally getting our first legend of zelda trailer, courtesy of a dedicated nintendo direct next week"
+    "we're finally getting our first legend of zelda trailer, courtesy of a dedicated nintendo direct next week",
+    "world of warcraft: forever patch adds new raid items",
+    "halo movie, warcraft tv show in development at skydance",
+    "vampire survivors dev surprise launches a party game where you throw rocks as each other, and it's free until sunday",
+    "talking point: how much time have you spent gaming on xbox consoles this year?"
   ],
   "seen_story_keys": [
-    "22839d947b3f1be5e119115782c81f61c46a0bc8",
-    "05232a6414a04c62baa41637c97b60893e88ea60",
-    "e769b517220b0e30dd0c99e9d28f0848c41aebff",
-    "092dbb91b980c9a10ba027083b652e45dcdb8b46",
     "29b7f619360a6aa5f5cb6e0ea122253d453486ae",
     "d7bc8744fbb71b62a08ea1e0d6a39b14651a643b",
     "ae7a4454b8249945f1868b4c8d142a205d3fa1e5",
@@ -15003,6 +14999,10 @@
     "a8fcde03310ab815106daa2a81117dc8c3c6e864",
     "88108511eb7d293c02b7721019d27a26ee6a8a21",
     "216b37d6f9de7ca5437a168f60706c8b0c929c64",
-    "264a8e4a6f6b0ac0804b54eb222f6a2d10380f0f"
+    "264a8e4a6f6b0ac0804b54eb222f6a2d10380f0f",
+    "4fadbd2b04c44a52e6453057e42839b99c25f08a",
+    "5550b309ca0d94a2904c5757c05a09cd0f48b1e0",
+    "01eddad3c7c9048b8b774bcfccc0b50d6b06cc30",
+    "882d1f14e5977f422426a33017fa56dacea9314e"
   ]
 }
