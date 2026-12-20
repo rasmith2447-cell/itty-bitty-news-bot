@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/arcade-archives-mr-do-launches-may-15",
-    "https://gamerant.com/xbox-achievements-badges/",
-    "https://www.gamesindustry.biz/snk-announces-new-studio-lead-by-tekken-veteran-katsuhiro-harada",
-    "https://www.videogameschronicle.com/news/playstation-exec-says-next-few-years-of-unannounced-games-is-unbelievably-positive-there-are-no-dire-times-ahead-for-the-industry/",
     "https://www.eurogamer.net/sega-cancels-super-game-teases-classics-revivals",
     "https://www.rockpapershotgun.com/warhammer-40000-mechanicus-ii-releases-next-week-strategically-spicing-up-warhammer-skulls-barrage-of-battletool-bignumber-news",
     "https://www.nintendolife.com/news/2026/05/turn-based-mech-rpg-starbites-gets-last-minute-delay-on-switch-2",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
     "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
     "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-    "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
+    "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+    "https://www.polygon.com/one-piece-film-god-valley/",
+    "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+    "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+    "https://www.eurogamer.net/queens-domain-500000-copies-sold"
   ],
   "seen_titles": [
-    "arcade archives mr. do! launches may 15",
-    "xbox just announced the wrong new achievement feature",
-    "snk announces new studio lead by tekken veteran katsuhiro harada",
-    "playstation exec says next few years of unannounced games is ‘unbelievably’ positive: ‘there are no dire times ahead for the industry’",
     "sega's \"super game\" has been cancelled, but revivals of classics like crazy taxi and golden axe are still moving forward",
     "warhammer 40,000: mechanicus ii releases next week, strategically spicing up warhammer skulls' barrage of battletool bignumber news",
     "turn-based mech rpg 'starbites' gets last-minute delay on switch 2",
@@ -10001,13 +9997,13 @@
     "﻿pokémon champions﻿ producer outlines plans for future game updates",
     "avatar legends: the fighting game bolsters roster with new dlc fighter",
     "gamemaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
-    "gamemaker announces layoffs as it says it needs 'to change our business model and restructure the company'"
+    "gamemaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+    "one piece's next movie gets an official japanese release date",
+    "free ps5 open world ananta's microtransactions revealed",
+    "megabonk's secretive creator revealed to be youtuber danidev, who made the action roguelike to prove that his games aren't popular because he is",
+    "two-person indie hit queen's domain sells 500,000 copies in less than two months"
   ],
   "seen_story_keys": [
-    "c8224432f1747bf0f2b4c6ce9f79f26339283086",
-    "1ac3e8e0864d43699613ae390fa9625a52e5d682",
-    "7d8a5a44afc1172255815304e64680c511f6f315",
-    "c503c26b952f50a0205f862a9963045ddc51cf51",
     "92258cf591a5cbd093ed6bb2405e410142528ac6",
     "c906b3bdea963c524086f410ed7b1225c4bd7961",
     "3f4160a79ca0bf776d19a4dc3c6706ba0d4613d1",
@@ -15003,6 +14999,10 @@
     "2794870a1a2e5d81350387efbf7d30a764095a8e",
     "f6d707fc0c904b451ca9d3363b65e33632316537",
     "b801e92150ee585ff04cb817cf9989276a15e9c7",
-    "f2c0417109b3aea184ee49707f02d04630bda741"
+    "f2c0417109b3aea184ee49707f02d04630bda741",
+    "88ab639afd4701b3aa3dc3cd9605f56b06270039",
+    "f0f7e45d96d5e266094cbd44980c1bfc996a8486",
+    "2439b4662e3f6de8fa41924fa9c2cb57ac64dd66",
+    "d700c101df3d7fa34f817e9c7ba7aaf2e66c7e9e"
   ]
 }
