@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/warhammer-40000-mechanicus-ii-launches-may-21",
-    "https://www.nintendolife.com/news/2026/05/the-live-action-zelda-movie-has-a-new-worldwide-release-date",
-    "https://www.gematsu.com/2026/05/the-talos-principle-iii-announced-for-ps5-pc",
-    "https://www.pushsquare.com/news/2026/05/the-talos-principle-3-revealed-as-the-grand-finale-to-great-puzzle-series",
     "https://www.gamesindustry.biz/sensor-tower-acquires-appmagic",
     "https://www.gematsu.com/2026/05/drecom-establishes-indie-game-studio-drecom-creators-studio",
     "https://www.purexbox.com/features/talking-point-what-dream-reveal-would-you-like-to-see-at-the-xbox-games-showcase-2026",
@@ -4999,13 +4995,13 @@
     "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
     "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
     "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-    "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series"
+    "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
+    "https://www.polygon.com/carrie-season-2-prime-video-stephen-king-mike-flanagan/",
+    "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+    "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/"
   ],
   "seen_titles": [
-    "warhammer 40,000: mechanicus ii launches may 21",
-    "the live-action zelda movie has a new worldwide release date",
-    "the talos principle iii announced for ps5, pc",
-    "the talos principle 3 revealed as the 'grand finale' to great puzzle series",
     "sensor tower acquires appmagic",
     "drecom establishes indie game studio drecom creators studio",
     "talking point: what dream reveal would you like to see at the xbox games showcase 2026?",
@@ -10001,13 +9997,13 @@
     "undertale and spelunky engine builders gamemaker lay off staff, citing need to \"change our business model\"",
     "methodical games, the new halo stewards, hire a bungie veteran of 13 years to lead new game's story, as halo studios sees leadership shake-up",
     "after being snubbed in the witcher 3, cd projekt red is doing iorveth justice and making him a key character in the witcher 4",
-    "trails beyond the horizon 2 plus sky 3rd, zero, and azure remakes announced in massive moment for jrpg series"
+    "trails beyond the horizon 2 plus sky 3rd, zero, and azure remakes announced in massive moment for jrpg series",
+    "stephen king's carrie officially coming back for season 2 on prime video",
+    "pokémon free-to-play game officially shutting down in 2027",
+    "sony preparing 'enhanced shopping experience' in 2027 as many pre-orders get cancelled",
+    "gigabyte is teasing a new 'ultra-thin' nova lake gaming laptop, but the ai marketing is putting me off"
   ],
   "seen_story_keys": [
-    "c39581521e063db6ea19f921d9ae519779663144",
-    "8bcdfc45bfeca0ceb0c237d5c8b14b9a500aca2b",
-    "b6903bee068729c679b721eccd6701d0a8d9703f",
-    "00a1bd63114071f81499f595f4a18da4cd1cfabe",
     "e0feec30ad651d34ad6e037f1bca34ad9e35d9cc",
     "991fd62d1a381909e02d722af9b28a7fa093853d",
     "2ca8ef49fdd947af764e55928e4f74932772a8ee",
@@ -15003,6 +14999,10 @@
     "233f474ed55de18e03ba9740447d102fc0b34b93",
     "2561488944e88df12020cc3e1bfcdb37efe6c44d",
     "c50f0f49bd15876c46ab663efb16429ec4196084",
-    "458020032df9eed55d5106708c6eb3b793ec24c9"
+    "458020032df9eed55d5106708c6eb3b793ec24c9",
+    "b4e7b7f4ec35128c0eac39b6640ac0cbeab471dc",
+    "839ce2552d4581f9a37207d37c5c364f5c4fbead",
+    "5699a05465dc33ce2ffb8f4793d35397316e857b",
+    "6ebf98fee37dd24fdf44a2d91962f2ad7b429dc9"
   ]
 }
