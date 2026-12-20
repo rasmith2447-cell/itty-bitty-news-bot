@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.ign.com/articles/avatar-fire-and-ash-streaming-release-date",
-    "https://www.polygon.com/zelda-movie-2027-release-date-change-nintendo/",
-    "https://www.gematsu.com/2026/05/the-legend-of-zelda-live-action-film-release-date-moved-up-to-april-30-2027",
-    "https://www.rockpapershotgun.com/i-dunno-if-im-cooking-or-becoming-cooked-iron-lung-and-dusk-dev-david-szymanski-is-making-a-giant-ant-shooter-set-inside-mountains-of-trash",
     "https://www.gematsu.com/2026/05/warhammer-40000-mechanicus-ii-launches-may-21",
     "https://www.nintendolife.com/news/2026/05/the-live-action-zelda-movie-has-a-new-worldwide-release-date",
     "https://www.gematsu.com/2026/05/the-talos-principle-iii-announced-for-ps5-pc",
@@ -4999,13 +4995,13 @@
     "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
     "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
     "https://www.purexbox.com/news/2026/12/retro-fighters-unveils-s4-pro-controller-inc-tmr-sticks-and-ultra-low-latency-connection",
-    "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
+    "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+    "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
+    "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+    "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+    "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series"
   ],
   "seen_titles": [
-    "disney sets an avatar: fire and ash streaming release date before the next movie is confirmed",
-    "the legend of zelda movie just got a release date change, again",
-    "the legend of zelda live-action film release date moved up to april 30, 2027",
-    "\"i dunno if i'm cooking or becoming cooked\": iron lung and dusk dev david szymanski is making a giant ant shooter set inside mountains of trash",
     "warhammer 40,000: mechanicus ii launches may 21",
     "the live-action zelda movie has a new worldwide release date",
     "the talos principle iii announced for ps5, pc",
@@ -10001,13 +9997,13 @@
     "megabonk creator finally reveals their secret identity",
     "megabonk developer's secret identity revealed to be youtuber danidev",
     "retro fighters unveils s4 pro controller inc. tmr sticks and ultra low-latency connection",
-    "guild wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series"
+    "guild wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+    "undertale and spelunky engine builders gamemaker lay off staff, citing need to \"change our business model\"",
+    "methodical games, the new halo stewards, hire a bungie veteran of 13 years to lead new game's story, as halo studios sees leadership shake-up",
+    "after being snubbed in the witcher 3, cd projekt red is doing iorveth justice and making him a key character in the witcher 4",
+    "trails beyond the horizon 2 plus sky 3rd, zero, and azure remakes announced in massive moment for jrpg series"
   ],
   "seen_story_keys": [
-    "5ad183d13a6931f5a9ca7978bd872b4f1afa9a65",
-    "5b17f00fcce800ed6583a85729fcabe969187360",
-    "cf1b6b6bc3c9172654f64e03234c4e3df6d15dbe",
-    "9b512aec494ec724bfaeebcd1a728f1663dbafe1",
     "c39581521e063db6ea19f921d9ae519779663144",
     "8bcdfc45bfeca0ceb0c237d5c8b14b9a500aca2b",
     "b6903bee068729c679b721eccd6701d0a8d9703f",
@@ -15003,6 +14999,10 @@
     "7d3356c9576eef0125af26b9748e0116807c53eb",
     "c4dd814d7cfef2f9922fe29e4f43e5a47d6748b8",
     "f681f9877a08d00a7c944f2aba938e993825971e",
-    "1dac7cfa3cceb3c1affabe7e351caf8ef8834c68"
+    "1dac7cfa3cceb3c1affabe7e351caf8ef8834c68",
+    "233f474ed55de18e03ba9740447d102fc0b34b93",
+    "2561488944e88df12020cc3e1bfcdb37efe6c44d",
+    "c50f0f49bd15876c46ab663efb16429ec4196084",
+    "458020032df9eed55d5106708c6eb3b793ec24c9"
   ]
 }
