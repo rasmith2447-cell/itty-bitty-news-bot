@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.eurogamer.net/legend-of-zelda-film-release-date-change",
-    "https://www.ign.com/articles/nintendo-shifts-the-legend-of-zelda-live-action-movie-release-date",
-    "https://www.ign.com/articles/forza-horizon-6-global-release-times-early-access-and-preload-details-confirmed",
-    "https://www.gematsu.com/2026/05/the-caribou-trail-for-ps5-delayed-to-july-7",
     "https://www.gamespot.com/articles/zelda-movie-gets-a-new-release-date-again/1100-6539951/?ftag=CAD-01-10abi2f",
     "https://www.polygon.com/dead-meat-games-james-a-janisse-zoran-gvojic/",
     "https://www.polygon.com/super-mario-galaxy-movie-digital-release/",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/demon-slayer-infinity-castle-part-2-update-jump-festa-2027-fail/",
     "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
     "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-    "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+    "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+    "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+    "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+    "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+    "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash"
   ],
   "seen_titles": [
-    "you'll be able to see the live-action legend of zelda film sooner than expected, as release date gets moved up",
-    "nintendo shifts the legend of zelda live-action movie release date",
-    "forza horizon 6 global release times, early access, and preload details confirmed",
-    "the caribou trail for ps5 delayed to july 7",
     "zelda movie gets a new release date (again)",
     "dead meat expands into horror gaming with new youtube channel",
     "super mario galaxy gets digital release date with bonus content",
@@ -10001,13 +9997,13 @@
     "demon slayer infinity castle part 2 fails to deliver an update at jump festa 2027",
     "ps1 classics show up on steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
     "soulcalibur's 30th anniversary begins with official logo reveal",
-    "here's a look at hyrule warriors: age of calamity box art for switch 2"
+    "here's a look at hyrule warriors: age of calamity box art for switch 2",
+    "after being laid off by xbox in 2024, portal designer kim swift has founded a new studio",
+    "lady gaga won’t sing in the witcher 4, but you’ll be impressed by her presence, director says",
+    "bioshock creator ken levine 'wasn't stunned' microsoft discarded arkane studios",
+    "judge sides with sony on ps5 tariff refunds, tosses case in the trash"
   ],
   "seen_story_keys": [
-    "f093ff93efa3e8b610fa3d5164579824915b10ef",
-    "5102c3d5e52585ce28f37320549b0d124c2a7916",
-    "8a72e135f6ccbe732fb404f4fa51b71cefedb4cf",
-    "453bbc14a9f668dd9a0410efcabfa266e47d81ff",
     "df1267ae4d7ecaec9a8d50eda56ac80d42c83c3b",
     "dd9deb7c7d94af8f992c06f3da54bf44241a0cfe",
     "374b1809632bb9282cb16f2b70223ed9a44f4d28",
@@ -15003,6 +14999,10 @@
     "e980ca09f508749217f7107e5815afaa7f6e4492",
     "fcd667ac655abcb9a868c14e66cd958939059a54",
     "0294a5888252abbaace26888a618ed0b1fe1af33",
-    "744e08ee4502590847b06171d9be608922955728"
+    "744e08ee4502590847b06171d9be608922955728",
+    "e768bf7b635b08f091ee9aa949c12b953dd437ae",
+    "2b5167d394bf942243b0055cc8e28954858657a2",
+    "695cb7a8c29f67b820bf1edd8ad8b7b32dca5fb4",
+    "1b017b14ab451a3f1198cdcbcb6252b95d14ed6d"
   ]
 }
