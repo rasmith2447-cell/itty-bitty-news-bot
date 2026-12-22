@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "week": "2026-W50",
+  "date": "2026-12-21",
+  "week": "2026-W51",
   "gotw": {
-    "title": "Path of Exile 2",
-    "description": "After two years of early access, Grinding Gear Games' highly anticipated dark fantasy ARPG finally launches its full 1.0 release on December 11, 2026. Journey across the deadly continent of Wraeclast in solo or co-op mode with new classes, weapons, and the complete six-act campaign. With free-to-play access and over 629,000 concurrent players at launch, it's the most talked-about release of the week.",
-    "platform": "Available on PC, PS5, Xbox Series X|S, macOS",
-    "url": "https://store.steampowered.com/app/2694490/",
-    "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/2694490/header.jpg"
+    "title": "Silver Palace",
+    "description": "Silver Palace is a free-to-play Victorian detective action RPG that blends case-solving investigations with real-time combat. Set in the industrialized city of Silvernia, players uncover hidden conspiracies through detective work, crime scene analysis, and high-stakes action sequences, delivering a fresh take on the ARPG genre.",
+    "platform": "Available on PC, PlayStation 5, iOS, Android",
+    "url": "https://www.epicgames.com/store/en-US/p/silver-palace",
+    "image_url": "https://cdn1.epicgames.com/offer/silverpalace/silver-palace-key-art-en"
   }
 }
