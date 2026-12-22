@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/moss-the-forgotten-relic-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-    "https://www.gematsu.com/2026/05/hell-let-loose-vietnam-launches-june-18",
-    "https://www.ign.com/articles/moss-the-forgotten-relic-announced-for-pc-and-consoles-no-vr-headset-needed",
-    "https://gamerant.com/the-next-game-like-baldurs-gate-3-bg3-original-ideas/",
     "https://www.rockpapershotgun.com/canned-lord-of-the-rings-mmo-now-formally-cast-aside-amazon-claim-theyve-still-got-a-game-that-does-justice-to-tolkiens-world-in-the-works",
     "https://www.gematsu.com/2026/05/suri-the-seventh-note-demo-launches-may-21",
     "https://www.gematsu.com/2026/05/high-times-launches-july-23",
@@ -4999,13 +4995,13 @@
     "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
     "https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile",
     "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
-    "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026"
+    "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
+    "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+    "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+    "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
+    "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000"
   ],
   "seen_titles": [
-    "moss: the forgotten relic announced for ps5, xbox series, switch 2, switch, and pc",
-    "hell let loose: vietnam launches june 18",
-    "moss: the forgotten relic announced for pc and consoles – no vr headset needed",
-    "the quest for the \"next\" baldur's gate 3 will end in failure",
     "canned lord of the rings mmo now formally cast aside, amazon claim they've still got a game \"that does justice to tolkien's world\" in the works",
     "suri: the seventh note demo launches may 21",
     "high times launches july 23",
@@ -10001,13 +9997,13 @@
     "organisers of parallels indie game event apologise to unpacking developer after investigation found zionism allegations were \"baseless\"",
     "xbox live servers are going down across console, pc & mobile",
     "the gta 6 mapping project is over, but for the people behind it, the work has only just begun",
-    "3 new ps plus extra games available now in final update of 2026"
+    "3 new ps plus extra games available now in final update of 2026",
+    "solo dev speaks out after streamer xqc cloned their game with ai during livestream",
+    "star citizen's alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+    "xbox cto explains what caused the december 22nd server outage",
+    "after a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike dez mil (10,000)"
   ],
   "seen_story_keys": [
-    "3f2c5515f4df5e0af65a7f2328f0539ce303ed76",
-    "26fdd4126e6bd63a6b723eecf550742f31ca9e21",
-    "adce5e7dd1a018021ca1232290509881afc28410",
-    "e2ee576b3a5c9a3e00d0a512d29aec3c9e435853",
     "4bbc11a2ebad6e961347f3e778971b46eeb60c36",
     "45790ce969a90bc81f6ccc20e79ca250f0601ae1",
     "6a13ec55ca8f4f997dc20e3fda8dcdf552ecafb8",
@@ -15003,6 +14999,10 @@
     "5caf5a4f31ece77ab9ababb6c4a61d393decb771",
     "f01f413ec164efe509b42420f2bd54f30a010ee5",
     "2f6081dfb9ebb919fd38bdfa2dacd258136d68b4",
-    "921ad56feead9dc69587c034895d899bcc19c228"
+    "921ad56feead9dc69587c034895d899bcc19c228",
+    "d129601382d71ac6c8064948bae1002f1ddd8820",
+    "27afe9e49f2d3f206a9a7a8cad95a443e470f8e7",
+    "fad70c8212e8f788e1d7ae926dcbed4b62ed4a39",
+    "f9ebfd0f4cd8d42be76368ca8837fc58346d6213"
   ]
 }
