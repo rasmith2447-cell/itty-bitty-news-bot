@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.ign.com/articles/crimson-desert-gets-yet-another-major-patch-adds-blinding-flash-finisher-for-unarmed-combat-so-you-can-live-out-your-batman-fantasies",
-    "https://gamerant.com/new-amazon-prime-gaming-free-games-available-now/",
-    "https://www.pushsquare.com/news/2026/05/crimson-desert-gets-second-ps5-patch-in-a-week-update-1-07-out-now",
-    "https://www.ign.com/articles/subnautica-2-is-already-making-waves-selling-2-million-copies-in-just-12-hours",
     "https://www.eurogamer.net/crimson-desert-patch-boss-rematches-damiane-unarmed-combat",
     "https://www.eurogamer.net/bioware-swtor-old-republic-reboot-ohlen",
     "https://www.pushsquare.com/news/2026/05/ps5-ps4-racer-lego-2k-drive-is-getting-bricked-ps-store-removal-and-online-server-shutdown",
@@ -4999,13 +4995,13 @@
     "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
     "https://www.polygon.com/hollow-knight-silksong-steelslayer-announcement/",
     "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+    "https://gamerant.com/hollow-knight-silksong-steelslayer-dlc/",
+    "https://gamerant.com/ps5-exclusives-list-no-kotor-remake/",
+    "https://gamerant.com/resident-evil-requiem-update-denuvo-removed-pc/",
+    "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/"
   ],
   "seen_titles": [
-    "crimson desert gets yet another major patch, adds blinding flash finisher for unarmed combat so you can live out your batman fantasies",
-    "new amazon prime gaming free games are available now",
-    "crimson desert gets second ps5 patch in a week, update 1.07 out now",
-    "subnautica 2 is already making waves, selling 2 million copies in just 12 hours",
     "crimson desert's latest update adds more bosses for rematches as well as new unarmed combat skills for damiane",
     "bioware had a plan to reboot star wars: the old republic and make it more kotor like, but ea's board of directors shut it down",
     "ps5, ps4 racer lego 2k drive is getting bricked: ps store removal and online server shutdown",
@@ -10001,13 +9997,13 @@
     "level-5's inazuma eleven remake has been delayed",
     "hollow knight: silksong closes out the year with a new free dlc reveal",
     "hollow knight: silksong's next expansion steelslayer sees hornet hunted by mysterious assassins",
-    "unsurprisingly, platinumgames halts development on project g.g."
+    "unsurprisingly, platinumgames halts development on project g.g.",
+    "hollow knight: silksong steelslayer free dlc officially revealed",
+    "playstation 5 lost one of its biggest upcoming exclusives",
+    "new resident evil requiem update is a game-changer",
+    "platinumgames finally gives an official update on hideki kamiya's project gg, and it's not good"
   ],
   "seen_story_keys": [
-    "3853ef4aef4b85f9fbd0bdc32e9ce1cff87f35ec",
-    "7a5e4d5afd138bbe65fe7c1ed5f96e875ab61923",
-    "4a16c3c2ccdab885f420ca871f2ed97017c28c8a",
-    "7538b49b003a8e135c3ba7147ecb88c3df5f9fd8",
     "29f7916f96b0dae0411171ff0944892ff08834c6",
     "367786d57929f988e8efd620dd5d46853edc01c6",
     "3bd4311439d503bd98bd5a195b29803411e923c9",
@@ -15003,6 +14999,10 @@
     "30bd94937b6e51652c202151a587bb5406f34803",
     "9e3dca5f45abf7c64553e25a6b5ffcfbe4cdef1c",
     "53a1a7cc56bdaa97d90d702a47d0526036336449",
-    "b74e1c96f178dc1c658e77562fab8ad7e6d63c4f"
+    "b74e1c96f178dc1c658e77562fab8ad7e6d63c4f",
+    "146b0181ade86c98f12aa7668411eb3367876a55",
+    "1f2d72dab975ed7bf1605b758df0c26b7d76bbe5",
+    "1faaefe266513b9278ad150eaacf2a9901ace46f",
+    "2d98a97ae25cbe5e26a135c24e7827c4cb7b34dc"
   ]
 }
