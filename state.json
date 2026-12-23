@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.eurogamer.net/crimson-desert-patch-boss-rematches-damiane-unarmed-combat",
-    "https://www.eurogamer.net/bioware-swtor-old-republic-reboot-ohlen",
-    "https://www.pushsquare.com/news/2026/05/ps5-ps4-racer-lego-2k-drive-is-getting-bricked-ps-store-removal-and-online-server-shutdown",
-    "https://www.pushsquare.com/news/2026/05/saros-ps5-making-of-video-reveals-the-relatable-reason-behind-arjuns-rage",
     "https://www.rockpapershotgun.com/this-is-gonna-break-your-mods-stellaris-is-getting-nomad-empires-aka-moving-planets-despite-paradox-previously-deeming-this-impossible",
     "https://www.purexbox.com/news/2026/05/hell-let-loose-vietnam-finally-brings-another-vietnam-themed-fps-to-xbox-next-month",
     "https://www.rockpapershotgun.com/lego-2k-drive-is-being-delisted-in-a-matter-of-days-despite-only-being-a-few-years-old-grab-it-before-its-bricked-over",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/hollow-knight-silksong-steelslayer-dlc/",
     "https://gamerant.com/ps5-exclusives-list-no-kotor-remake/",
     "https://gamerant.com/resident-evil-requiem-update-denuvo-removed-pc/",
-    "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/"
+    "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+    "https://gamerant.com/mortal-shell-2-milestone/",
+    "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+    "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+    "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
   ],
   "seen_titles": [
-    "crimson desert's latest update adds more bosses for rematches as well as new unarmed combat skills for damiane",
-    "bioware had a plan to reboot star wars: the old republic and make it more kotor like, but ea's board of directors shut it down",
-    "ps5, ps4 racer lego 2k drive is getting bricked: ps store removal and online server shutdown",
-    "saros ps5 making of video reveals the relatable reason behind arjun's rage",
     "\"this is gonna break your mods\": stellaris is getting nomad empires, aka \"moving planets\", despite paradox previously deeming this \"impossible\"",
     "hell let loose: vietnam finally brings another vietnam-themed fps to xbox next month",
     "lego 2k drive is being delisted in a matter of days despite only being a few years old - grab it before it's bricked over",
@@ -10001,13 +9997,13 @@
     "hollow knight: silksong steelslayer free dlc officially revealed",
     "playstation 5 lost one of its biggest upcoming exclusives",
     "new resident evil requiem update is a game-changer",
-    "platinumgames finally gives an official update on hideki kamiya's project gg, and it's not good"
+    "platinumgames finally gives an official update on hideki kamiya's project gg, and it's not good",
+    "mortal shell 2 just passed a major milestone",
+    "'thank you for your admirable patience': truck simulator devs give update on ps5 ports",
+    "resident evil requiem's grace becomes the fourth member of babymetal in ps5 dlc",
+    "haruka: beyond the stars delayed to 2027, crowdfunding campaign announced"
   ],
   "seen_story_keys": [
-    "29f7916f96b0dae0411171ff0944892ff08834c6",
-    "367786d57929f988e8efd620dd5d46853edc01c6",
-    "3bd4311439d503bd98bd5a195b29803411e923c9",
-    "4a08f6f2eadd2eae078f8007e989e66c5051398b",
     "65bb2a933d0ace2ed637c2b33068bd212a8d0bb5",
     "01640ad73e800b549ccb54dd0aff2bf9cfa5c865",
     "c5b6041e21fa667559328b806986f0a71b2b78d5",
@@ -15003,6 +14999,10 @@
     "146b0181ade86c98f12aa7668411eb3367876a55",
     "1f2d72dab975ed7bf1605b758df0c26b7d76bbe5",
     "1faaefe266513b9278ad150eaacf2a9901ace46f",
-    "2d98a97ae25cbe5e26a135c24e7827c4cb7b34dc"
+    "2d98a97ae25cbe5e26a135c24e7827c4cb7b34dc",
+    "f2e80a59eacbc3d1c012c47f1da3ce9943ea39b1",
+    "0eb55e8327a612b328e7640a551e46c6e3f327ce",
+    "18a8dd65dea75df1f312de95c291161d871ab107",
+    "1ba611a1a8bc1680b07ed408e62b19804ec36e9f"
   ]
 }
