@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/order-of-the-sinking-star-adds-switch-2-version",
-    "https://www.eurogamer.net/marathon-season-2-release-date-details",
-    "https://www.gematsu.com/2026/05/goonect%e2%88%9a2-launches-may-21",
-    "https://www.pushsquare.com/news/2026/05/playstation-shutting-something-else-down-but-its-not-a-studio-this-time",
     "https://www.rockpapershotgun.com/microsoft-israel-boss-leaves-after-investigation-into-whether-idf-contracts-broke-microsofts-code-of-ethics",
     "https://www.gamesindustry.biz/discord-nitro-subscribers-to-receive-starter-edition-of-xbox-game-pass-through-new-partnership",
     "https://www.gematsu.com/2026/05/expelled-from-paradise-the-stellar-angel-announced-for-switch-pc",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/capcom-game-shutting-down-february/",
     "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
     "https://www.polygon.com/beekeeper-2-arg-cipher-1/",
-    "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+    "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+    "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+    "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
+    "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
   ],
   "seen_titles": [
-    "order of the sinking star adds switch 2 version",
-    "prepare for marathon's first major progress wipe as bungie announces season 2 start date and details",
-    "goonect√2 launches may 21",
-    "playstation shutting something else down, but it's not a studio this time",
     "microsoft israel boss leaves after investigation into whether idf contracts broke microsoft's code of ethics",
     "discord nitro subscribers to receive \"starter edition\" of xbox game pass through new partnership",
     "expelled from paradise: the stellar angel announced for switch, pc",
@@ -10001,13 +9997,13 @@
     "capcom game shutting down in february",
     "rockstar reveals it tried to have gta 6's endgame extend past the final mission, but it wasn't working",
     "jason statham's the beekeeper 2 is officially expanding its universe before release",
-    "legend of zelda movie gets a proper trailer, cast reveals, and nintendo's miyamoto pays tribute to actor sam neill"
+    "legend of zelda movie gets a proper trailer, cast reveals, and nintendo's miyamoto pays tribute to actor sam neill",
+    "hollow knight: silksong free expansion ‘steelslayer’ announced",
+    "sonic racing: crossworlds x evangelion year two dlc launches next month",
+    "pokémon pokopia updated to version 3.0.1, here are the full patch notes",
+    "sonic racing: crossworlds dlc ‘evangelion pack’ launches january 13, 2027"
   ],
   "seen_story_keys": [
-    "420c1ba641c5b99b693956f33d01217242f24d37",
-    "974aa07e29a004e348a0e09ed6d2a42d6031939f",
-    "6bfea2089b6c8a3a2635342ba5d68af17c7f9067",
-    "c2cf9da6bc8c1245e367cfa45276372c68704972",
     "d9f9cbc16f8a4b654d15f471e7e3a08268d3d00f",
     "9967021fce2650b49e4ba98a5ab09bbf80dace65",
     "029e2098171cc523b6d814bcccc4d9fccba1ed4e",
@@ -15003,6 +14999,10 @@
     "6a9e76e4aaf91a573ccff71af01056c916fd758d",
     "521a4f078433f3a7aa893e4cb81a886dbab2fb05",
     "5b8bc16f9c8af6734be8994427e89ee2f3ef86c0",
-    "4ee61083a20876963e43f9768bd635f19344c949"
+    "4ee61083a20876963e43f9768bd635f19344c949",
+    "7a1fc2804b5adf7324f93b176541c61b4e2242cb",
+    "984a9ea69814853020f621537332e286015453cf",
+    "a9d177331f0248fd24e7f951837efe8fbabf9696",
+    "0701674c5b2e339435d08295fdd502372b08b9a0"
   ]
 }
