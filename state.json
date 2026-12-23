@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.rockpapershotgun.com/microsoft-israel-boss-leaves-after-investigation-into-whether-idf-contracts-broke-microsofts-code-of-ethics",
-    "https://www.gamesindustry.biz/discord-nitro-subscribers-to-receive-starter-edition-of-xbox-game-pass-through-new-partnership",
-    "https://www.gematsu.com/2026/05/expelled-from-paradise-the-stellar-angel-announced-for-switch-pc",
-    "https://www.gematsu.com/2026/05/tumblepop-reimagining-tumblepop-memories-announced-for-switch",
     "https://www.ign.com/articles/crimson-desert-gets-yet-another-major-patch-adds-blinding-flash-finisher-for-unarmed-combat-so-you-can-live-out-your-batman-fantasies",
     "https://gamerant.com/new-amazon-prime-gaming-free-games-available-now/",
     "https://www.pushsquare.com/news/2026/05/crimson-desert-gets-second-ps5-patch-in-a-week-update-1-07-out-now",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
     "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
-    "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
+    "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
+    "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
+    "https://www.polygon.com/hollow-knight-silksong-steelslayer-announcement/",
+    "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+    "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
   ],
   "seen_titles": [
-    "microsoft israel boss leaves after investigation into whether idf contracts broke microsoft's code of ethics",
-    "discord nitro subscribers to receive \"starter edition\" of xbox game pass through new partnership",
-    "expelled from paradise: the stellar angel announced for switch, pc",
-    "tumblepop reimagining tumblepop: memories announced for switch",
     "crimson desert gets yet another major patch, adds blinding flash finisher for unarmed combat so you can live out your batman fantasies",
     "new amazon prime gaming free games are available now",
     "crimson desert gets second ps5 patch in a week, update 1.07 out now",
@@ -10001,13 +9997,13 @@
     "hollow knight: silksong free expansion ‘steelslayer’ announced",
     "sonic racing: crossworlds x evangelion year two dlc launches next month",
     "pokémon pokopia updated to version 3.0.1, here are the full patch notes",
-    "sonic racing: crossworlds dlc ‘evangelion pack’ launches january 13, 2027"
+    "sonic racing: crossworlds dlc ‘evangelion pack’ launches january 13, 2027",
+    "level-5's inazuma eleven remake has been delayed",
+    "hollow knight: silksong closes out the year with a new free dlc reveal",
+    "hollow knight: silksong's next expansion steelslayer sees hornet hunted by mysterious assassins",
+    "unsurprisingly, platinumgames halts development on project g.g."
   ],
   "seen_story_keys": [
-    "d9f9cbc16f8a4b654d15f471e7e3a08268d3d00f",
-    "9967021fce2650b49e4ba98a5ab09bbf80dace65",
-    "029e2098171cc523b6d814bcccc4d9fccba1ed4e",
-    "93d8a2e4e917d76cd5ac4eab6f70c8d975c9425a",
     "3853ef4aef4b85f9fbd0bdc32e9ce1cff87f35ec",
     "7a5e4d5afd138bbe65fe7c1ed5f96e875ab61923",
     "4a16c3c2ccdab885f420ca871f2ed97017c28c8a",
@@ -15003,6 +14999,10 @@
     "7a1fc2804b5adf7324f93b176541c61b4e2242cb",
     "984a9ea69814853020f621537332e286015453cf",
     "a9d177331f0248fd24e7f951837efe8fbabf9696",
-    "0701674c5b2e339435d08295fdd502372b08b9a0"
+    "0701674c5b2e339435d08295fdd502372b08b9a0",
+    "30bd94937b6e51652c202151a587bb5406f34803",
+    "9e3dca5f45abf7c64553e25a6b5ffcfbe4cdef1c",
+    "53a1a7cc56bdaa97d90d702a47d0526036336449",
+    "b74e1c96f178dc1c658e77562fab8ad7e6d63c4f"
   ]
 }
