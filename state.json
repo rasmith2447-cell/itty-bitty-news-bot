@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.ign.com/articles/subnautica-2-dev-reveals-early-access-roadmap-teases-new-region-new-vehicle-and-next-chapter-of-the-story",
-    "https://gamerant.com/forza-horizon-6-series-1-reward-car-pass-list/",
-    "https://www.gematsu.com/2026/05/roguelike-2d-platformer-pit-panic-announced-for-ps5-xbox-series-switch-2-and-pc",
-    "https://www.purexbox.com/news/2026/05/xbox-investigating-issue-with-passwords-not-working-on-consoles",
     "https://www.pcgamer.com/gaming-industry/the-world-of-videogames-is-currently-not-well-understood-with-major-decisions-based-on-a-limited-partial-view-say-industry-organisations-ukie-and-okre/",
     "https://gamerant.com/tomodachi-life-ltd-update-1-0-2-patch-notes/",
     "https://www.gamespot.com/articles/forza-horizon-6-crushes-franchise-record-on-steam-despite-the-need-to-pay-extra/1100-6539998/?ftag=CAD-01-10abi2f",
@@ -4999,13 +4995,13 @@
     "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
     "https://www.polygon.com/the-legend-of-vox-machina-final-season-5-release-date/",
     "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-    "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
+    "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24",
+    "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+    "https://www.gematsu.com/2026/12/serial-world-delayed-to-2027",
+    "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+    "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released"
   ],
   "seen_titles": [
-    "subnautica 2 dev reveals early access roadmap, teases new region, new vehicle, and next chapter of the story",
-    "forza horizon 6 reveals festival series 1 reward cars and car pass additions",
-    "roguelike 2d platformer pit panic announced for ps5, xbox series, switch 2, and pc",
-    "xbox 'investigating' issue with passwords not working on consoles",
     "the world of videogames is 'currently not well understood' with major decisions based on 'a limited, partial view', say industry organisations ukie and okre",
     "tomodachi life: living the dream reveals update 1.0.2 patch notes",
     "forza horizon 6 crushes franchise record on steam despite the need to pay extra",
@@ -10001,13 +9997,13 @@
     "crimson desert is coming to switch 2, and studio pearl abyss is making a brand new \"desert mmo\"",
     "the legend of vox machina sets official release date for fifth and final season",
     "platinumgames suspends mia superhero game project g.g, after a \"fundamental rethink\" about how the studio makes games",
-    "arcade archives gaiapolis launches december 24"
+    "arcade archives gaiapolis launches december 24",
+    "zeverland launches in early access on february 17, 2027",
+    "serial world delayed to 2027",
+    "platinumgames suspends development on project g.g.",
+    "sony's zelda movie revealed in first full trailer, cast photos released"
   ],
   "seen_story_keys": [
-    "c30213eb7877469b42c37462de175747b57b8082",
-    "95812cb4fe2a7840ac2b1dfcdafe14f1f7ddbfa3",
-    "a52675865a50e64ab9ac96c170cce9a5fff6c391",
-    "ee312de6a8f0f39ee26bf15646fa1f53a119a01c",
     "10a25a83a508da415fab7cde7058fc02df545cb1",
     "9687d937ca8e7020abee5444bfa958be259ac06c",
     "1dd36cdb925a322a1fe3ff6715a67cb4ea264c4f",
@@ -15003,6 +14999,10 @@
     "7c47c2a4f3d9f140ac65c9362596f752530c8873",
     "224dfc3bf997f4df37bb739dc2470b1b3000945a",
     "b90000ee5b1ab72092c22c9c897240e9cf28c053",
-    "5656d527f31c1267d5dd87989bb7034aff53a986"
+    "5656d527f31c1267d5dd87989bb7034aff53a986",
+    "8d18c70ab6d2a52dbdbdf272ca13f7938078a581",
+    "92853c8bc842a7da07546c6628df9a9ad906aa09",
+    "cd2828371cad69d0e8284b58812ed60d3b569868",
+    "3c5480e28f3f2d05e424c1502d6ed493b29bc2e6"
   ]
 }
