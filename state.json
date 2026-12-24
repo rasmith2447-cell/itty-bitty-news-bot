@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.rockpapershotgun.com/this-is-gonna-break-your-mods-stellaris-is-getting-nomad-empires-aka-moving-planets-despite-paradox-previously-deeming-this-impossible",
-    "https://www.purexbox.com/news/2026/05/hell-let-loose-vietnam-finally-brings-another-vietnam-themed-fps-to-xbox-next-month",
-    "https://www.rockpapershotgun.com/lego-2k-drive-is-being-delisted-in-a-matter-of-days-despite-only-being-a-few-years-old-grab-it-before-its-bricked-over",
-    "https://www.gamesindustry.biz/unity-reveals-winners-for-its-2026-humanity-grant",
     "https://www.pcgamer.com/games/mmo/star-wars-the-old-republics-original-director-hadnt-played-a-single-mmo-before-launching-its-development-studio-how-the-hell-did-they-trust-me-with-this-much-money/",
     "https://www.polygon.com/subnautica-2-roadmap-early-access/",
     "https://gamerant.com/grand-theft-auto-5-gta5-content-update-may-2026/",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/mortal-shell-2-milestone/",
     "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
     "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-    "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
+    "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
+    "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
+    "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+    "https://gamerant.com/path-of-exile-2-poe-new-gems-unique-items-enemy-fix-immortal-ape/",
+    "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
   ],
   "seen_titles": [
-    "\"this is gonna break your mods\": stellaris is getting nomad empires, aka \"moving planets\", despite paradox previously deeming this \"impossible\"",
-    "hell let loose: vietnam finally brings another vietnam-themed fps to xbox next month",
-    "lego 2k drive is being delisted in a matter of days despite only being a few years old - grab it before it's bricked over",
-    "unity reveals winners for its 2026 humanity grant",
     "star wars: the old republic's original director hadn't played a single mmo before launching its development studio: 'how the hell did they trust me with this much money?'",
     "what is the subnautica 2 roadmap for early access?",
     "grand theft auto 5 players have brand new reasons to log in for may 2026",
@@ -10001,13 +9997,13 @@
     "mortal shell 2 just passed a major milestone",
     "'thank you for your admirable patience': truck simulator devs give update on ps5 ports",
     "resident evil requiem's grace becomes the fourth member of babymetal in ps5 dlc",
-    "haruka: beyond the stars delayed to 2027, crowdfunding campaign announced"
+    "haruka: beyond the stars delayed to 2027, crowdfunding campaign announced",
+    "wizardry selection – wizardry vi: bane of the cosmic forge (console, 1995) details new features",
+    "27 years since its launch, lego racers just got new tracks",
+    "path of exile 2 disables one enemy modifier, adds new gems and unique gear in latest patch",
+    "console archives raiden dx launches december 24"
   ],
   "seen_story_keys": [
-    "65bb2a933d0ace2ed637c2b33068bd212a8d0bb5",
-    "01640ad73e800b549ccb54dd0aff2bf9cfa5c865",
-    "c5b6041e21fa667559328b806986f0a71b2b78d5",
-    "cc13de69a1cf21c3472cced21088c1515c7df2bd",
     "2a2ecc4b8f9fbac1da11750aadd22d07f7de3ea5",
     "5699970fc4ef91b5c0b1be824e4e6a855e2139b0",
     "463a59216616af1c8679f21ef4c2a2a637c3be5e",
@@ -15003,6 +14999,10 @@
     "f2e80a59eacbc3d1c012c47f1da3ce9943ea39b1",
     "0eb55e8327a612b328e7640a551e46c6e3f327ce",
     "18a8dd65dea75df1f312de95c291161d871ab107",
-    "1ba611a1a8bc1680b07ed408e62b19804ec36e9f"
+    "1ba611a1a8bc1680b07ed408e62b19804ec36e9f",
+    "d08b19c277f148c35f8418c44b6abd2be3d8181a",
+    "d9220f79df92b43595ecec522a7b7e96ebfa52f6",
+    "f389eb00f0a52fd0cfff034f414698375574d13d",
+    "d49241209e59054551b34a5fb093b8bb7b1be6a7"
   ]
 }
