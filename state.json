@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pcgamer.com/games/mmo/star-wars-the-old-republics-original-director-hadnt-played-a-single-mmo-before-launching-its-development-studio-how-the-hell-did-they-trust-me-with-this-much-money/",
-    "https://www.polygon.com/subnautica-2-roadmap-early-access/",
-    "https://gamerant.com/grand-theft-auto-5-gta5-content-update-may-2026/",
-    "https://www.ign.com/articles/lego-2k-drive-set-to-be-delisted-next-week-with-multiplayer-shutdown-scheduled-for-2027",
     "https://www.ign.com/articles/subnautica-2-dev-reveals-early-access-roadmap-teases-new-region-new-vehicle-and-next-chapter-of-the-story",
     "https://gamerant.com/forza-horizon-6-series-1-reward-car-pass-list/",
     "https://www.gematsu.com/2026/05/roguelike-2d-platformer-pit-panic-announced-for-ps5-xbox-series-switch-2-and-pc",
@@ -4999,13 +4995,13 @@
     "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
     "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
     "https://gamerant.com/path-of-exile-2-poe-new-gems-unique-items-enemy-fix-immortal-ape/",
-    "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
+    "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24",
+    "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+    "https://www.polygon.com/the-legend-of-vox-machina-final-season-5-release-date/",
+    "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+    "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
   ],
   "seen_titles": [
-    "star wars: the old republic's original director hadn't played a single mmo before launching its development studio: 'how the hell did they trust me with this much money?'",
-    "what is the subnautica 2 roadmap for early access?",
-    "grand theft auto 5 players have brand new reasons to log in for may 2026",
-    "lego 2k drive set to be delisted next week with multiplayer shutdown scheduled for 2027",
     "subnautica 2 dev reveals early access roadmap, teases new region, new vehicle, and next chapter of the story",
     "forza horizon 6 reveals festival series 1 reward cars and car pass additions",
     "roguelike 2d platformer pit panic announced for ps5, xbox series, switch 2, and pc",
@@ -10001,13 +9997,13 @@
     "wizardry selection – wizardry vi: bane of the cosmic forge (console, 1995) details new features",
     "27 years since its launch, lego racers just got new tracks",
     "path of exile 2 disables one enemy modifier, adds new gems and unique gear in latest patch",
-    "console archives raiden dx launches december 24"
+    "console archives raiden dx launches december 24",
+    "crimson desert is coming to switch 2, and studio pearl abyss is making a brand new \"desert mmo\"",
+    "the legend of vox machina sets official release date for fifth and final season",
+    "platinumgames suspends mia superhero game project g.g, after a \"fundamental rethink\" about how the studio makes games",
+    "arcade archives gaiapolis launches december 24"
   ],
   "seen_story_keys": [
-    "2a2ecc4b8f9fbac1da11750aadd22d07f7de3ea5",
-    "5699970fc4ef91b5c0b1be824e4e6a855e2139b0",
-    "463a59216616af1c8679f21ef4c2a2a637c3be5e",
-    "0291126217edf39bf2af81d7b908d2a58195510a",
     "c30213eb7877469b42c37462de175747b57b8082",
     "95812cb4fe2a7840ac2b1dfcdafe14f1f7ddbfa3",
     "a52675865a50e64ab9ac96c170cce9a5fff6c391",
@@ -15003,6 +14999,10 @@
     "d08b19c277f148c35f8418c44b6abd2be3d8181a",
     "d9220f79df92b43595ecec522a7b7e96ebfa52f6",
     "f389eb00f0a52fd0cfff034f414698375574d13d",
-    "d49241209e59054551b34a5fb093b8bb7b1be6a7"
+    "d49241209e59054551b34a5fb093b8bb7b1be6a7",
+    "7c47c2a4f3d9f140ac65c9362596f752530c8873",
+    "224dfc3bf997f4df37bb739dc2470b1b3000945a",
+    "b90000ee5b1ab72092c22c9c897240e9cf28c053",
+    "5656d527f31c1267d5dd87989bb7034aff53a986"
   ]
 }
