@@ -1,7 +1,5 @@
 {
   "seen_urls": [
-    "https://www.pcgamer.com/gaming-industry/the-world-of-videogames-is-currently-not-well-understood-with-major-decisions-based-on-a-limited-partial-view-say-industry-organisations-ukie-and-okre/",
-    "https://gamerant.com/tomodachi-life-ltd-update-1-0-2-patch-notes/",
     "https://www.gamespot.com/articles/forza-horizon-6-crushes-franchise-record-on-steam-despite-the-need-to-pay-extra/1100-6539998/?ftag=CAD-01-10abi2f",
     "https://www.pcgamer.com/games/vr/another-metaverse-is-set-to-die-in-june/",
     "https://www.ign.com/articles/forza-horizon-6-is-only-officially-playable-now-to-those-who-bought-its-pricier-premium-edition-but-its-still-putting-up-big-numbers-on-steam",
@@ -4999,11 +4997,11 @@
     "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
     "https://www.gematsu.com/2026/12/serial-world-delayed-to-2027",
     "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
-    "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released"
+    "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released",
+    "https://gamerant.com/pearl-abyss-new-desert-mmo-crimson-desert-engine/",
+    "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
   ],
   "seen_titles": [
-    "the world of videogames is 'currently not well understood' with major decisions based on 'a limited, partial view', say industry organisations ukie and okre",
-    "tomodachi life: living the dream reveals update 1.0.2 patch notes",
     "forza horizon 6 crushes franchise record on steam despite the need to pay extra",
     "another metaverse is set to die in june",
     "forza horizon 6 is only officially playable now to those who bought its pricier premium edition, but it's still putting up big numbers on steam",
@@ -10001,11 +9999,11 @@
     "zeverland launches in early access on february 17, 2027",
     "serial world delayed to 2027",
     "platinumgames suspends development on project g.g.",
-    "sony's zelda movie revealed in first full trailer, cast photos released"
+    "sony's zelda movie revealed in first full trailer, cast photos released",
+    "pearl abyss announces new desert mmo, built on crimson desert's engine",
+    "nintendo reveals the first trailer from the legend of zelda movie"
   ],
   "seen_story_keys": [
-    "10a25a83a508da415fab7cde7058fc02df545cb1",
-    "9687d937ca8e7020abee5444bfa958be259ac06c",
     "1dd36cdb925a322a1fe3ff6715a67cb4ea264c4f",
     "f28c2b1746728226e99c3dd1fe294de2d47cccb8",
     "83915dbf0eb7d9a6872763aa2d6bc87fbd589064",
@@ -15003,6 +15001,8 @@
     "8d18c70ab6d2a52dbdbdf272ca13f7938078a581",
     "92853c8bc842a7da07546c6628df9a9ad906aa09",
     "cd2828371cad69d0e8284b58812ed60d3b569868",
-    "3c5480e28f3f2d05e424c1502d6ed493b29bc2e6"
+    "3c5480e28f3f2d05e424c1502d6ed493b29bc2e6",
+    "d93b03691c5473ef909776ab13d293658fb3e0c9",
+    "879d7603478e9369e3760312e5ccc80be0363d0d"
   ]
 }
