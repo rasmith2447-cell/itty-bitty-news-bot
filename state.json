@@ -1,8 +1,5 @@
 {
   "seen_urls": [
-    "https://www.videogameschronicle.com/news/subnautica-2-sells-2-million-in-12-hours-with-over-600k-concurrent-players/",
-    "https://www.gematsu.com/2026/05/momento-adds-xbox-series-version-launches-in-june",
-    "https://www.gamespot.com/videos/how-will-switch-2-price-hikes-really-impact-nintendo/2300-6466876/",
     "https://www.videogameschronicle.com/news/two-unannounced-xbox-controllers-surface-including-elite-series-3-and-cloud-pad/",
     "https://gamerant.com/marvel-rivals-season-8-hero-balance-update/",
     "https://gamerant.com/ps5-update-player-count-tracker/",
@@ -4999,12 +4996,12 @@
     "https://gamerant.com/warhounds-xbox-update/",
     "https://gamerant.com/steam-new-pve-survival-games-deadbit/",
     "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027",
-    "https://gamerant.com/world-of-warcraft-wow-forever-arcanum-rapidity-libram-casters-buff/"
+    "https://gamerant.com/world-of-warcraft-wow-forever-arcanum-rapidity-libram-casters-buff/",
+    "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/",
+    "https://gamerant.com/star-wars-kotor-remake-release-date-prediction-july-2028/",
+    "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31"
   ],
   "seen_titles": [
-    "subnautica 2 sells 2 million in 12 hours with over 600k concurrent players",
-    "momento adds xbox series version, launches in june",
-    "how will switch 2 price hikes really impact nintendo?",
     "two unannounced xbox controllers surface, including elite series 3 and ‘cloud’ pad",
     "marvel rivals season 8 balance update reveals major hero changes",
     "brand new ps5 update adding feature that steam users have had for years",
@@ -10001,12 +9998,12 @@
     "xbox console exclusive is completely broken at launch",
     "new co-op pve survival game on steam looks like a realistic minecraft",
     "sugar lies for switch launches april 28, 2027",
-    "world of warcraft: forever's latest hotfix indirectly buffs 14 specs"
+    "world of warcraft: forever's latest hotfix indirectly buffs 14 specs",
+    "gta 6 update quietly added hidden feature not mentioned in patch notes",
+    "when the star wars kotor remake could finally release",
+    "these six games are coming to xbox next week (december 28-31)"
   ],
   "seen_story_keys": [
-    "5450e9f92f1e43bcf8d3eb989b0545bbf6b929ab",
-    "4f27c4e58b97a0bbfd7f6356927524c1c3d359f9",
-    "e323ed2a40e3c636f547c3baca7ab9e5b56d58a4",
     "291ba457463a78d1196e8c6c48410bc22a64f63d",
     "8b3ad9754be0af7d8df556c0513f5cb3557df5fc",
     "f2d860b8957f9118d79376726227088f2f37b110",
@@ -15003,6 +15000,9 @@
     "afe9fd8b7ee35ce9b0b4f67971323d7e6e6061b9",
     "dfd86d5bff46a560f29e7ecf87091e5482d1e4bb",
     "de7690261e8545029c1d392f8d19364b9b4dbf47",
-    "73ee87a7771644d5353bfbde670dfea882cbab9d"
+    "73ee87a7771644d5353bfbde670dfea882cbab9d",
+    "2e98c47b1037bd27bad7215d2cd99d6025697939",
+    "cdbf3657f563769a7f87f874488b2502221901a5",
+    "bcf5da54ef361805e5131861a9dde25fa87c28cf"
   ]
 }
