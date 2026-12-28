@@ -1,8 +1,5 @@
 {
   "seen_urls": [
-    "https://gamerant.com/my-hero-academia-final-episode-release/",
-    "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-may-16-17",
-    "https://gamerant.com/forza-horizon-6-volvo-cars/",
     "https://gamerant.com/wistoria-wand-and-sword-season-2-episode-6-release-date/",
     "https://www.polygon.com/subnuatica-2-xbox-game-preview-experimental-branches/",
     "https://www.purexbox.com/news/2026/05/five-games-are-confirmed-for-xbox-game-pass-in-june-2026-so-far",
@@ -4999,12 +4996,12 @@
     "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
     "https://gamerant.com/persona-director-aiming-make-jrpg-3-0/",
     "https://gamerant.com/solo-leveling-arise-apology-choi-jong-in-issue/",
-    "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+    "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+    "https://gamerant.com/study-gen-ai-games-negative-backlash/",
+    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
   ],
   "seen_titles": [
-    "my hero academia announces official release date for its final episode",
-    "talking point: what are you playing this weekend? (may 16-17)",
-    "forza horizon 6 neglects 1 major car brand and fans aren't happy",
     "wistoria: wand and sword season 2 episode 6 release date",
     "subnautica 2 xbox players could eventually test new features early like steam players",
     "five games are confirmed for xbox game pass in june 2026 so far",
@@ -10001,12 +9998,12 @@
     "the lord of the rings journeys into fortnite's next update",
     "persona director is aiming to make jrpg 3.0",
     "solo leveling arise issues apology to fans after choi jong-in bug",
-    "dark fairy-tale adventure game ever fables announced for ps5, xbox series, switch 2, and pc"
+    "dark fairy-tale adventure game ever fables announced for ps5, xbox series, switch 2, and pc",
+    "video game study results are bad news for gen ai games",
+    "star wars: knights of the old republic remake dev says it would be interested in reviving mass effect",
+    "sonic racing: crossworlds 'year two' might be getting more free characters than expected"
   ],
   "seen_story_keys": [
-    "0301f6532545ff0a204f1385f39e971cc176f58e",
-    "0679398db887a95a711816e30097d9fc9fbe4912",
-    "56df8f4bacdaa5c255c693eaa4d747024fc4bc98",
     "c0dc6c9d46c0cecaa6fedba7776ddf051210dc73",
     "1b4e78b152b987596f2d6b42652a1e7f4a8da562",
     "6ad14fb1b976db54fcfa967fec5645dfe340e0fb",
@@ -15003,6 +15000,9 @@
     "d8356357961c31939046c21d88a4b52e99a81f75",
     "a4bfa10d595e2d13f39cf8dc98e864026f62d2d7",
     "11ac9788c7452ddf375e8f821fd2ff21871b5fef",
-    "598ca9a904163738a39cd953137a9f5515261bbf"
+    "598ca9a904163738a39cd953137a9f5515261bbf",
+    "36f5d6e1b44769761832d1a2b09a2751ce495173",
+    "a132b6361c0d41ba675cd9be43ebdc429b185bf3",
+    "e497c21fe072a3ba3693ba76fb3f3529e140d634"
   ]
 }
