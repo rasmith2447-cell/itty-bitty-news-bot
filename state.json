@@ -1,7 +1,5 @@
 {
   "seen_urls": [
-    "https://www.gematsu.com/2026/05/bexide-announces-3d-puzzle-game-namco-legendary-mountains-for-switch-2-switch-and-pc",
-    "https://www.videogameschronicle.com/news/nex-playground-is-finally-available-for-pre-order-in-the-uk-ireland-with-launch-slated-for-summer/",
     "https://www.gematsu.com/2026/05/into-the-unwell-delayed-to-2027-no-longer-early-access",
     "https://www.polygon.com/kpop-demon-hunters-original-concept-dark-violent/",
     "https://www.pcgamer.com/hardware/graphics-cards/advanced-shader-delivery-banishes-long-loads-and-shader-stutter-on-first-time-launch-but-only-for-certain-games-and-there-are-a-number-of-other-caveats-too/",
@@ -4999,11 +4997,11 @@
     "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
     "https://gamerant.com/xbox-game-update-cuts-file-size-82-gb/",
     "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-    "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints"
+    "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+    "https://gamerant.com/nintendo-files-ai-patent/",
+    "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag"
   ],
   "seen_titles": [
-    "bexide announces 3d puzzle game namco legendary mountains for switch 2, switch, and pc",
-    "nex playground is finally available for pre-order in the uk & ireland, with launch slated for summer",
     "into the unwell delayed to 2027, no longer early access",
     "kpop demon hunters creator reveals shocking original concept",
     "advanced shader delivery banishes long loads and shader stutter on first time launch, but only for certain games and there are a number of other caveats too",
@@ -10001,11 +9999,11 @@
     "professor layton and the new world of steam update announced for switch 1 & 2, here are the patch notes",
     "xbox game update cuts file size by 82 gb",
     "gta 6 lawsuit documents reveal rockstar emails to actor suing over boobie ike likeness",
-    "upcoming gta 6 patch could fix one of fans' biggest complaints"
+    "upcoming gta 6 patch could fix one of fans' biggest complaints",
+    "nintendo files new ai patent",
+    "rockstar adds highly requested 'vignette removal' to gta 6, but there's a snag"
   ],
   "seen_story_keys": [
-    "217e13d514bc2d993d8bab89d6325b31707d3594",
-    "4e373534365ca22e516abab92704667af4b51479",
     "09b8eff656975a584edca561de699943b88cf444",
     "e78c177ed1c54dfc0493e32e713c99667a3856d9",
     "3ee5f9010808e431328fef2cd700a4ce06dd0987",
@@ -15003,6 +15001,8 @@
     "d2d7f4ec6a6bf942344c46da32c260be6a6dca5b",
     "63207bf84dacd7f6b5852bc5a2f07973da71c056",
     "2f3e1513b57610fdc5ae2293917365e8903626a4",
-    "80ed95398a1d97159eef264f6249aeaf7747429d"
+    "80ed95398a1d97159eef264f6249aeaf7747429d",
+    "e13c741b21b066d6375e5a0b2e29ab5f59399945",
+    "57ae985f9a45ecb08746cea44bfc9c0ea58a141d"
   ]
 }
