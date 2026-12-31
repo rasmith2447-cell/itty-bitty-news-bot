@@ -1,9 +1,5 @@
 {
   "seen_urls": [
-    "https://www.polygon.com/playstation-plus-price-increase-may-2026/",
-    "https://www.ign.com/articles/sony-announces-playstation-plus-price-increases-due-to-ongoing-market-conditions",
-    "https://www.videogameschronicle.com/news/gta-6-was-supposed-to-launch-in-spring-2025/",
-    "https://www.eurogamer.net/nex-playground-uk-release-date",
     "https://www.pcgamer.com/games/survival-crafting/dont-expect-to-kill-fish-in-a-future-subnautica-2-patch-you-are-here-to-exist-on-this-planet-not-to-dominate-it/",
     "https://www.purexbox.com/news/2026/05/microsoft-announces-fan-feedback-program-xbox-player-voice-and-its-now-live",
     "https://gamerant.com/playstation-plus-price-hike-2026/",
@@ -4999,13 +4995,13 @@
     "https://gamerant.com/gta-6-key-lento-real-life-twin-largo-rusty-anchor/",
     "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
     "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
-    "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced"
+    "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+    "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+    "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+    "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship"
   ],
   "seen_titles": [
-    "playstation plus price increase rolling out for some players",
-    "sony announces playstation plus price increases 'due to ongoing market conditions'",
-    "gta 6 was supposed to launch in spring 2025",
-    "time to re-kinect? sell-out family console nex playground is about to release in the uk and ireland",
     "don't expect to kill fish in a future subnautica 2 patch: 'you are here to exist on this planet, not to dominate it'",
     "microsoft announces fan feedback program 'xbox player voice', and it's now live",
     "playstation plus receives another price hike",
@@ -10001,13 +9997,13 @@
     "gta 6's key lento has a real-life twin in key largo, rusty anchor bar included",
     "first playstation plus games for 2027 confirmed",
     "playstation plus january 2027 free games lineup officially revealed",
-    "ps plus essential games for january 2027 announced"
+    "ps plus essential games for january 2027 announced",
+    "sonic racing: crossworlds balance update announced for january",
+    "zenless zone zero version 3.5 update ‘in our times’ launches january 13, 2027",
+    "pc gamer's most-read news stories of 2026: fallout, layoffs, crime, and more fallout",
+    "gta 6 update quietly makes it harder to maintain your relationship"
   ],
   "seen_story_keys": [
-    "bba91569eb2c20ec1be6d9d86c3663c81d0c4787",
-    "dd90e14128d376f0d76910c087378456745e702c",
-    "613caa612921f9293f157eb82961a4bdff5ffac0",
-    "ad390052d29064f64f541ea21cdc8d5a547fb6af",
     "4ec0f6a757181e6337d615dd0a0708abeef0d8c2",
     "b254b6da2e624f48367d90d8c62b02c0a3cb1547",
     "6f024916693e56f279a21dbd8cfbfa36708dda80",
@@ -15003,6 +14999,10 @@
     "86b291e5749f76ba4a8b8921a48f6e4e3506c5d2",
     "c9846750752280a7ddaec75c61c2e703c3735a7d",
     "78a83ce4bdfd240f133b847c77652818344f2390",
-    "548a51127bccbc5df2153e5bd066f327447a5344"
+    "548a51127bccbc5df2153e5bd066f327447a5344",
+    "aaa9b333f530a32a9f190c68f33c2f1c878b8060",
+    "533acca21a25a5de672bd6413c2bc4c06124fc3a",
+    "7bbed0426d4469a14f7697f9c4325e2a201011ed",
+    "ab2226250a2d0c58124a1e06ca90a692a938c69b"
   ]
 }
