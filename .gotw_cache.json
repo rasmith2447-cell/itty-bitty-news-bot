@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "week": "2026-W52",
+  "date": "2027-01-01",
+  "week": "2027-W00",
   "gotw": {
-    "title": "Warhounds",
-    "description": "An XCOM-inspired turn-based tactical strategy game about an elite mercenary squad fighting for Africa's future. Command unique operators, manage your base, and engage in intense missions where every decision matters\u2014featuring true ballistics over RNG.",
-    "platform": "Available on PC (Steam), Xbox Series X|S",
-    "url": "https://store.steampowered.com/app/3929470/Warhounds/",
-    "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/3929470/header.jpg"
+    "title": "Path of Exile 2",
+    "description": "The highly anticipated action RPG finally leaves early access with a full 1.0 release featuring new acts, character classes, and over 240 active skill gems. Play free-to-play solo or with up to five friends in this dark fantasy sequel that's already attracted hundreds of thousands of concurrent players.",
+    "platform": "Available on PC (Steam, Epic Games Store, standalone), PlayStation 5, Xbox Series X/S, and macOS",
+    "url": "https://store.steampowered.com/app/2694490/",
+    "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/2694490/header.jpg"
   }
 }
